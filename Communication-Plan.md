@@ -1,4 +1,4 @@
-### Weekly primary meeting  
+# Weekly primary meeting  
 Who will participate: All members  
 Where: Discord  
 Purpose: Weekly work distribution  
