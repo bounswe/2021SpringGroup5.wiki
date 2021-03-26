@@ -1,0 +1,1 @@
+Weekly meeting: every Tuesday 22:00
