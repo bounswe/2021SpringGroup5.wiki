@@ -1,6 +1,6 @@
-### [Home](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
+### [Home](https://github.com/bounswe/2021SpringGroup5/wiki)
 
-### [Communication Plan](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
+### [Communication Plan](https://github.com/bounswe/2021SpringGroup5/wiki/Communication-Plan)
 
 ### Research
 
