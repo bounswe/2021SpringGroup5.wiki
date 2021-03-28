@@ -36,3 +36,11 @@
 
 - `git config --global user.email <emailadress>` → user email is set globally (meaning it will be seen from all repositories in the local computer) so that it can be used to make remote pushes
 -  `git config --global user.name <username>` → user name is set for the same purpose
+
+<br />
+
+... and lastly
+
+<br />
+
+![](https://miro.medium.com/max/1200/0*tmfbLDU_hIeg0B3B.jpg)
