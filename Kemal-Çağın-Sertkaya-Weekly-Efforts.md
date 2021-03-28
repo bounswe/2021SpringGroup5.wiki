@@ -1,42 +1,30 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
-* Task: First Team meeting
+* Task: First team meeting
 
-Duration: 60mins
+  Duration: 1 hour
 
-Type of Work: Meeting
+  Type of work: Discussion and job sharing
 
-Task: Sending mail to TA about uninvited team members to the repo
+* Task: Learning git
 
-Duration: 10mins
+  Duration: 1 hour
 
-Type of Work: Communication
+  Type of work: Self improvement
 
-Task: Sending mail to TA about clarification of wikipage and weekly effort uploading
+* Task: Creating Repository Research Page on Wiki
 
-Duration: 10mins
+  Duration: 15 min
 
-Type of Work: Communication
+  Type of work: Customizing
 
-Task: Creating weekly effort pages
+* Task: Searching Repos on Github
 
-Duration: 15mins
+  Duration: 1 Hours
 
-Type of Work: Documentation
+  Type of work: Searching
 
-Task: Searcing different repos
+* Task: Last team meeting
 
-Duration: 20mins
+  Duration: 30 min
 
-Type of Work: Research
-
-Task: Second Team meeting
-
-Duration: 60mins
-
-Type of Work: Meeting
-
-Task: Starting to learn git
-
-Duration: 30mins
-
-Type of Work: Research
+  Type of work: Discussion and review of completed tasks
