@@ -46,3 +46,10 @@
    Duration: 1 hour
   
    Type of work: Discussion and review of completed tasks
+
+
+8. Task: Some enhancements on the Git wiki page
+
+   Duration: 30 min
+  
+   Type of work: Documentation
