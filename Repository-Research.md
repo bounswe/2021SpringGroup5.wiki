@@ -5,10 +5,11 @@
 ### Deep Daze
 [link](https://github.com/lucidrains/deep-daze) 
 ## Zuhal Didem Aytac Repository Research
+* I wanted to include [this](https://github.com/kelseyhightower/nocode) amazing repository first. Amazing vision, must check!
 * Flask is a widely-used framework. And [here](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) is a very well-written, clean tutorial on Flask. [This](https://github.com/miguelgrinberg/microblog) repository contains the code explained in the tutorial. I think it's a very well-structured repository and might be a great guide. There are also lots of issues and contributions that show the great gains of open-source projects.
 * Full-stack development might be very challenging and confusing, I believe. There are plenty of options and [this](https://github.com/tiangolo/full-stack-fastapi-postgresql) repository I think is a great example on how to combine the options in a clean and controlled manner. [This](https://github.com/kamranahmedse/developer-roadmap) repository also offers a very good roadmap for web-developing. Might be very useful.
 * [This](https://github.com/khanhas/Spicetify) repository brings all the dreamed features of Spotify together. Spotify is the most widely used music app now and yet has very limited features. What this repository offers really amazed me.
-* 
+
 ## Berkay Bor Repository Research
 ### 
 ## Salih Bedirhan Eker Repository Research
