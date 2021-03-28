@@ -12,6 +12,9 @@
 - `git log —graph —pretty —all`
 - `git log —graph —decorate —all`
 - `git branch` → *show the branches*
+- `git branch -a` → *show all remote and local branches*
+- `git branch -d <localbranchname>` → *locally deletes **localbranchname***
+- `git push origin --delete <remotebranchname>` → *remotely deletes **remotebranchname***
 - `git branch -r`→  *show the remote branches*
 - `HEAD^^` → *get the id of two commit before HEAD*
 
@@ -31,4 +34,5 @@
 
 <br />
 
-- `git config --global user.email <emailadress>` → 
+- `git config --global user.email <emailadress>` → user email is set globally (meaning it will be seen from all repositories in the local computer) so that it can be used to make remote pushes
+-  `git config --global user.name <username>` → user name is set for the same purpose
