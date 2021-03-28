@@ -2,6 +2,8 @@
 
 ### [Communication Plan](https://github.com/bounswe/2021SpringGroup5/wiki/Communication-Plan)
 
+### [Weekly Efforts](https://github.com/bounswe/2021SpringGroup5/wiki/Weekly-Efforts)
+
 ### Research
 
 - [Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
