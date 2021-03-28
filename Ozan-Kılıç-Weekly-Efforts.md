@@ -5,13 +5,13 @@
 
    > Type of Work: Meeting  
 
-* > Task: To sent mail to TA about uninvited team members to the repo
+* > Task: Sending mail to TA about uninvited team members to the repo
 
   > Duration: 10mins
 
   > Type of Work: Communication
 
-* > Task: To sent mail to TA about clarification of wikipage and weekly effort uploading
+* > Task: Sending mail to TA about clarification of wikipage and weekly effort uploading
 
   > Duration: 10mins
 
@@ -34,4 +34,10 @@
   > Duration: 60mins
 
   > Type of Work: Meeting
+
+*  > Task: Starting to learn git
+
+   > Duration: 30mins  
+
+   > Type of Work: Research  
 
