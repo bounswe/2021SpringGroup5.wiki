@@ -1,9 +1,9 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
-* > Task: Team meeting
+* > > Task: Team meeting
 
-> Duration: 60mins  
+>   > Duration: 60mins  
 
-> Type of Work: Meeting  
+>   > Type of Work: Meeting  
 
 * > Task: To sent mail to TA about uninvited team members to the repo
 
