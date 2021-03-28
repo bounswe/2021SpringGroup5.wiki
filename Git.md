@@ -27,7 +27,7 @@
 - `git branch -r`→  *show the remote branches*
 - `HEAD^^` → *get the id of two commit before HEAD*
 - `git rm --cached filename` → *removes a file from the staging area*
-- `git rm -f filename` → *forces and deltes a file*
+- `git rm -f filename` → *forces and deletes a file*
 
 <br />
 
