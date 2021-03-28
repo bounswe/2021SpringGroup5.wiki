@@ -28,3 +28,5 @@
 - `git pull origin branchName` → *origin refers a shorthand name for the remote repository that a project was originally cloned from*
 - `git push origin branchName`
 - `git push origin —tags` → *push new tags to origin*
+<br />
+- `git config --global user.email <emailadress>` → 
