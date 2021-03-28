@@ -1,4 +1,4 @@
-# Weekly Efforts
+## Group Members' Weekly Effort Pages
 
 * [Mehmet Fatih Aksoy](https://github.com/bounswe/2021SpringGroup5/wiki/Mehmet-Fatih-Aksoy-Weekly-Efforts)
 * [Muhammed Furkan Atasoy](https://github.com/bounswe/2021SpringGroup5/wiki/Muhammed-Furkan-Atasoy-Weekly-Efforts)
