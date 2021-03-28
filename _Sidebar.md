@@ -2,9 +2,10 @@
 
 ### [Communication Plan](https://github.com/bounswe/2021SpringGroup5/wiki/Communication-Plan)
 
-### [Meeting Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes)
-
 ### [Weekly Efforts](https://github.com/bounswe/2021SpringGroup5/wiki/Weekly-Efforts)
+
+### Meeting Notes
+- [Meeting #1 Notes 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
 
 ### Research
 
