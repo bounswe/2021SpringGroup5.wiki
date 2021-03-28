@@ -21,9 +21,12 @@
 
 ## Gozde Unver Repository Research
 ### sherlock
-The link to the repository can be found[here](https://github.com/sherlock-project/sherlock)
+* The link to the repository can be found [here](https://github.com/sherlock-project/sherlock).
 This project finds all the social media accounts with a given username of a person. It supports 298 sites for search. It is a command line project. If there is an account with such name it provides the link, otherwise it states that it is not found. 
-A traditional picture of Sherlock Holmes and a gif of the application output can be seen on the README.md page. I think that if it is a small project, it is a great idea to provide a gif of how the application works. Visuals always attract other people. How the application is installed and what are its options are also stated in the same page so it is very easy to learn how to use the application. 
-Issues are marked with not more than two labels. Definition of the issue topics and label names are very brief and clear. For most of the issues, first a checklist and then the description of the issue is presented. The lines in the checklist is mostly the same among issues and it contains lines such as “I have already searched for an answer in other sites”,”This is an issue referring to this many social media sites” etc. I believe they used this checklist to save a programmer’s time by first looking at the checklist. 
-Lastly, there is a wiki page for the list of links to similar projects like sherlock. I think it is nice to see that they credit similar projects and not just blindly promote themselves.
+
+* A traditional picture of Sherlock Holmes and a gif of the application output can be seen on the README.md page. I think that if it is a small project, it is a great idea to provide a gif of how the application works. Visuals always attract other people. How the application is installed and what are its options are also stated in the same page so it is very easy to learn how to use the application. 
+
+* Issues are marked with not more than two labels. Definition of the issue topics and label names are very brief and clear. For most of the issues, first a checklist and then the description of the issue is presented. The lines in the checklist is mostly the same among issues and it contains lines such as “I have already searched for an answer in other sites”,”This is an issue referring to this many social media sites” etc. I believe they used this checklist to save a programmer’s time by first looking at the checklist. 
+
+* Lastly, there is a wiki page for the list of links to similar projects like sherlock. I think it is nice to see that they credit similar projects and not just blindly promote themselves.
 
