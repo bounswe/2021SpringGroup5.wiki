@@ -1,1 +1,17 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
+* > Task: Team meeting
+  > Duration: 60mins
+  > Type of Work: Meeting
+* > Task: To sent mail to TA about uninvited team members to the repo
+  > Duration: 10mins
+  > Type of Work: Communication
+* > Task: To sent mail to TA about clarification of wikipage and weekly effort uploading
+  > Duration: 10mins
+  > Type of Work: Communication
+* > Task: Creating weekly effort pages
+  > Duration: 15mins
+  > Type of Work: Documentation
+* > Task: Searcing different repos
+  > Duration: 20mins
+  > Type of Work: Research
+
