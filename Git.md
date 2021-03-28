@@ -5,6 +5,8 @@
 - `git commit -m "message"` → *create commit object (basically give an id to added files) (stage the files)*
 - `git tag tagName commitID` → *add a tag to specific commit*
 
+![](https://miro.medium.com/max/1294/1*7oToLmyPzxE02a9TzXG9ow.png)
+
 <br />
 
 - `git status` → *take the status of the git*
@@ -44,3 +46,9 @@
 <br />
 
 ![](https://miro.medium.com/max/1200/0*tmfbLDU_hIeg0B3B.jpg)
+
+<br />
+
+# References
+* https://www.freecodecamp.org/news/how-to-delete-a-git-branch-both-locally-and-remotely/
+* 
