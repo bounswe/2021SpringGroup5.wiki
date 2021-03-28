@@ -4,7 +4,8 @@
 ## Muhammed Furkan Atasoy Repository Research
 ### 
 ## Zuhal Didem Aytac Repository Research
-### 
+* Flask is a widely-used framework. And [here](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) is a very well-written, clean tutorial on Flask. [This](https://github.com/miguelgrinberg/microblog) repository contains the code explained in the tutorial. I think it's a very well-structured repository and might be a great guide.
+* Full-stack development might be very challenging and confusing, I believe. There are plenty of options and [this](https://github.com/tiangolo/full-stack-fastapi-postgresql) repository I think is a great example on how to combine the options in a clean and controlled manner.
 ## Berkay Bor Repository Research
 ### 
 ## Salih Bedirhan Eker Repository Research
