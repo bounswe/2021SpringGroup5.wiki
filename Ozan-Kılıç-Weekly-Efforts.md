@@ -41,3 +41,9 @@
 
    Type of Work: Research  
 
+*  Task: Sending mail to TA to open discussion part in wikipage
+
+   Duration: 2mins
+
+   Type of Work: Communication 
+
