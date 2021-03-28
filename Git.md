@@ -19,8 +19,8 @@
 
 - `git branch branchName` → *create a branch*
 - `git checkout branchName` → *switch to the branch (move head to that branch) (commit will apply to that branch)*
-- `git merge branchName` → merge the branch to head branch
-- `git reset —hard commitID` → move the branch and head to previous commit
+- `git merge branchName` → *merge the branch to head branch*
+- `git reset —hard commitID` → *move the branch and head to previous commit*
 
 <br />
 
