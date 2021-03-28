@@ -1,5 +1,5 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
-*  > Task: Team meeting
+*  > Task: First Team meeting
 
    > Duration: 60mins  
 
@@ -28,4 +28,10 @@
   > Duration: 20mins
 
   > Type of Work: Research
+
+* > Task: Second Team meeting
+
+  > Duration: 60mins
+
+  > Type of Work: Meeting
 
