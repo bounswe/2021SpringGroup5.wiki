@@ -1,1 +1,32 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
+
+1. Task: First team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion and job sharing<br/>
+
+2. Task: Creating wiki and adding communication plan<br/>
+   Duration: 15 min<br/>
+   Type of work: Editing<br/>
+
+3. Task: Repository research<br/>
+   Duration: 1 hour<br/>
+   Type of work: Research<br/>
+
+4. Task: Last team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion and review of completed tasks<br/>
+
+## Links to the issues I created
+1. [Issue 14](https://github.com/bounswe/2021SpringGroup5/issues/14)
+
+## Link to the git wiki page
+[Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
+
+## Repository research: 
+* [nuclear](https://github.com/nukeop/nuclear)
+* [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite)
+* [Pokedex](https://github.com/skydoves/Pokedex)
+
+
+
+
