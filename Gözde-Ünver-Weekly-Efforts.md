@@ -14,7 +14,7 @@
    Type of work: Self improvement<br/>
 
 
-4. Task: Creating issues and assigning them to the corresponding team members<br/>
+4. Task: Creating issues and assigning them to the team members(including myself) that are responsible for that task<br/>
    Duration: 15 min<br/>
    Type of work: Task assigning<br/>
 
