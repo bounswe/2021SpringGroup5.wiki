@@ -29,7 +29,7 @@
   Duration: 15 minutes <br/>
   Type of work: Documentation <br/>
 
-* Task: Creating a Template for Meeting Notes [issue#15](https://github.com/bounswe/2021SpringGroup5/issues/15) 
+* Task: Creating a Template for Meeting Notes [issue#15](https://github.com/bounswe/2021SpringGroup5/issues/15) </br>
   Duration: 20 minutes <br/>
   Type of work : Documentation <br/>
 
@@ -42,6 +42,7 @@
 * [Meeting #2 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 * [Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
+* [Weekly Efforts](https://github.com/bounswe/2021SpringGroup5/wiki/Zuhal-Didem-Ayta%C3%A7-Weekly-Efforts)
 
 ## Resources - References
 * [Git Learning](https://guides.github.com/introduction/git-handbook/)
