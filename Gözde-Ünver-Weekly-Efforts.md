@@ -40,7 +40,7 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
    Duration: 30 min<br/>
    Type of work: Documentation<br/>
 
-# Links to the issues I created
+## Links to the issues I created
 1. [Issue 13](https://github.com/bounswe/2021SpringGroup5/issues/13)<br/>
 2. [Issue 11](https://github.com/bounswe/2021SpringGroup5/issues/11)<br/>
 3. [Issue 9](https://github.com/bounswe/2021SpringGroup5/issues/9)<br/>
@@ -49,10 +49,10 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
 6. [Issue 2](https://github.com/bounswe/2021SpringGroup5/issues/2)<br/>
 7. [Issue 1](https://github.com/bounswe/2021SpringGroup5/issues/1)<br/>
 
-# Link to the labels
+## Link to the labels
 [Labels](https://github.com/bounswe/2021SpringGroup5/labels)
 
-# Link to the git wiki page
+## Link to the git wiki page
 [Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
 
 # References
