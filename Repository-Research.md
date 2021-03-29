@@ -15,6 +15,17 @@
 * [This](https://github.com/margaretmz/awesome-tensorflow-lite) is great list of TensorFlow Lite models, optimized for running deep learning applications in mobile devices. It has a list of models, references and helpful links.
 * [This](https://github.com/skydoves/Pokedex) has a great readme page with charts, gifs and links. It is short and effective.
 ## Salih Bedirhan Eker Repository Research
+* I wanted to add here [Tensorflow](https://github.com/tensorflow/tensorflow) repository.
+* I examined the readme file and issues in that repository.
+* In readme file, they briefly summarize the project
+and explained what it is used for. Also they added a install guidance
+that is very easy to understand.
+* In issues, I examined labels. Because this repository has 27000 closed
+and near 4000 open issues, repository needs to have very clear labels.
+They classify according to size, status, version. I understand that labeling
+is very important to understand and one can easily get lost without paying attention
+to labels in such a huge repository.
+
 ### 
 ## Umut Gun Repository Research
 ### 
