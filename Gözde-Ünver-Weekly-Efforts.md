@@ -1,4 +1,4 @@
-# Weekly effort (22.03.2021 - 28.03.2021)
+# Weekly effort (22.03.2021 - 29.03.2021)
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and job sharing<br/>
