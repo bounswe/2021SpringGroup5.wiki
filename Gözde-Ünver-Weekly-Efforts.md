@@ -26,7 +26,7 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
 
 
 6. Task: Repository research and writing down observations<br/>
-   Duration: 1 hour<br/>
+   Duration: 1,5 hour<br/>
    Type of work: Research<br/>
 
 
