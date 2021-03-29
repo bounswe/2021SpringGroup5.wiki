@@ -11,7 +11,9 @@
 * [This](https://github.com/khanhas/Spicetify) repository brings all the dreamed features of Spotify together. Spotify is the most widely used music app now and yet has very limited features. What this repository offers really amazed me.
 
 ## Berkay Bor Repository Research
-### 
+* [This](https://github.com/nukeop/nuclear) is an great example of an open source project maintained in github. It is a music player which streams from different sources. It also has a dedicated page for electron framework haters.
+* [This](https://github.com/margaretmz/awesome-tensorflow-lite) is great list of TensorFlow Lite models, optimized for running deep learning applications in mobile devices. It has a list of models, references and helpful links.
+* [This](https://github.com/skydoves/Pokedex) has a great readme page with charts, gifs and links. It is short and effective.
 ## Salih Bedirhan Eker Repository Research
 ### 
 ## Umut Gun Repository Research
