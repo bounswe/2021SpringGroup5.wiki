@@ -76,3 +76,8 @@ This project finds all the social media accounts with a given username of a pers
 * Link to the repository can be found [here](https://github.com/public-apis/public-apis). 
 * I chose to analyse this repository because even though they didn't create any wiki page for the project, the README.md file is very large and explanotary for the project. There is a long list of categories of API topics and when we click one of them, we are taken to a table of API's of that category in the same page. This table is very simple and sufficient. Descriptions, whether or not it has an api key, uses https and cors are stated for all API's. It is very time saving design.
 
+## Umut Gün Repository Research
+I researched web projects. I focud mainly how projects manage all process via github and how to handle their issues. 
+* [magento](https://github.com/magento/magento2) is a open source e-commerce project. Many companies use that framework and improve it according to their project. 
+* [wordpress](https://github.com/WordPress/WordPress) is a open source CMS which is Content Management System. Similar to Magento, it can be used for e-commerce with some plugins. However, it is used blog websites mainly.
+* [bootsgrap](https://github.com/twbs/bootstrap) is the most popular CSS Framework for developing responsive and mobile-first websites. The framework can help for developers to improve their projects easier.
