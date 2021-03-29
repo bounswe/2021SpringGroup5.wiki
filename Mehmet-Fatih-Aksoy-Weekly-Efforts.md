@@ -30,3 +30,13 @@ Task: Last team meeting
 Duration: 1 hour
 
 Type of work: Discussion and review of completed tasks
+
+
+## Links to issues I created
+[issue 6](https://github.com/bounswe/2021SpringGroup5/issues/6)
+
+## Link to the git wiki page
+[git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
+
+
+
