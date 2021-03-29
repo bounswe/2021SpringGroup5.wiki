@@ -7,22 +7,22 @@
 
 *  Task: Learning git
 
-  Duration: 60mins
+   Duration: 60mins
 
-  Type of work: Self improvement
+   Type of work: Self improvement
 
 *  Task: Making Readme File
 
-  Duration: 60mins
+   Duration: 60mins
 
-  Type of work: Task assigning
+   Type of work: Task assigning
 
 
-* Task: Searching Repos on Github
+*  Task: Searching Repos on Github
 
-  Duration: 30mins
+   Duration: 30mins
 
-  Type of work: Research
+   Type of work: Research
 
 
 *  Task: Second Team meeting
