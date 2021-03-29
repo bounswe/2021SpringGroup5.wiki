@@ -1,1 +1,25 @@
-Welcome to the 2021SpringGroup5 wiki!
+# Welcome to the 2021 Spring Group 5 Wiki!
+
+## About Us
+We are junior students at Boğaziçi University. We are CMPE 352 Group 5.
+
+
+## Research
+[Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Repository-Research)\
+[Git Research](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
+
+## Team Members
+* [Berkay Bör](https://github.com/berkaybor)
+* [Gözde Ünver](https://github.com/GozdeUnver)
+* [Kemal Çağın Sertkaya](https://github.com/cagin24)
+* [Mehmet Fatih Aksoy](https://github.com/e7hdk)
+* [Muhammed Furkan Atasoy](https://github.com/atasoyfurkan)
+* [Ozan Kılıç](https://github.com/Oozankilic)
+* [Salih Bedirhan Eker](https://github.com/salih997)
+* [Umut Gün](https://github.com/umutgun17)
+* [Zuhal Didem Aytaç](https://github.com/zudiay)
+
+## Weekly Meeting Notes
+* [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
+* [Meeting 2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
+
