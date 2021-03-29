@@ -19,7 +19,12 @@
 ## Umut Gun Repository Research
 ### 
 ## Ozan Kilic Repository Research
-### 
+### Coding Interview University
+* Coding interview university is a repo in which lots of stuff to prepare coding interviews in any kind of software company from Google to Facebook. The URL is [Here](https://github.com/jwasham/coding-interview-university). I think this repository can be as helpful as what we learnt in university. It's like studying for university enterance exam. The knowledge we get from teachers should be sharpened in such ways.
+
+### DeepFaceLab
+* DeepFaceLab is the project that programmer can manipulate faces with AI. While new faces can be produced by that way, it is also possible to fake the faces in videos. Most videos using for fun with politicians are made using DeepFaceLab. Link is [Here](https://github.com/iperov/DeepFaceLab)  
+
 ## Kemal Cagin Sertkaya Repository Research
 ### Flutter
 * Flutter is Google's SDK developer that allows programmers to create iOS, Android and Web applications from one codebase. The thing I like most with Flutter is the fundamental idea behind it. Developers can create user interfaces by adding widgets to the pages which makes Flutter easy to use. Also, its documentation is well-organized and understandable. Thus, it is simple and easy to learn. You can reach Flutter's docs [here](https://flutter.dev/docs).
