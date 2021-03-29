@@ -1,4 +1,4 @@
-### Completed Tasks 
+## Completed Tasks 
 
 * Task: First team meeting <br/>
   Duration: 1 hour <br/>
@@ -36,13 +36,13 @@
   Duration: 20 minutes <br/>
   Type of Work: Documentation <br/>
 
-### Related Wiki Pages
+## Related Wiki Pages
 * [Meeting #1 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
 * [Meeting #2 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 * [Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 
-### Resources - References
+## Resources - References
 * [Git Learning](https://guides.github.com/introduction/git-handbook/)
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
 * [GitHub Documenting](https://guides.github.com/features/wikis/)
