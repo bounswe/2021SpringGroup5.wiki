@@ -70,7 +70,9 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
 5. [how to break lines](https://gist.github.com/shaunlebron/746476e6e7a4d698b373)
 
 ## Repository research: 
-[sherlock](https://github.com/sherlock-project/sherlock )
+* [sherlock](https://github.com/sherlock-project/sherlock)
+* [public-apis](https://github.com/public-apis/public-apis)
+* [awesome](https://github.com/sindresorhus/awesome)
 
 
 
