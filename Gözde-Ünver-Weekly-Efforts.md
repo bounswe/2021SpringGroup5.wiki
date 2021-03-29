@@ -40,6 +40,10 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
    Duration: 30 min<br/>
    Type of work: Documentation<br/>
 
+
+9. Task: I wrote a funny quote to our footer segment<br/>
+   Duration: 1 min<br/>
+   Type of work: Design<br/>
 ## Links to the issues I created
 1. [Issue 13](https://github.com/bounswe/2021SpringGroup5/issues/13)<br/>
 2. [Issue 11](https://github.com/bounswe/2021SpringGroup5/issues/11)<br/>
