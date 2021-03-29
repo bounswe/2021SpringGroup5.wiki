@@ -7,6 +7,7 @@
 ### Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
 - [Meeting #2 Notes - 28.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
+- [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 
 ### Research
 
