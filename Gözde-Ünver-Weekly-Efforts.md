@@ -1,55 +1,76 @@
-## Week 1 (22.03.2021 - 28.03.2021)
-1. Task: First team meeting
-
-   Duration: 1 hour
-
-   Type of work: Discussion and job sharing
+# Weekly effort (22.03.2021 - 28.03.2021)
+1. Task: First team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion and job sharing<br/>
 
 
-2. Task: Learning git
-
-   Duration: 1 hour
-
-   Type of work: Self improvement
+2. Task: Learning git<br/>
+   Duration: 2 hours<br/>
+   Type of work: Self improvement<br/>
 
 
-3. Task: Learning overall github functionalities
-
-   Duration: 1 hour
-
-   Type of work: Self improvement
+3. Task: Learning overall github functionalities<br/>
+   Duration: 1 hour<br/>
+   Type of work: Self improvement<br/>
 
 
-4. Task: Creating issues and assigning them to the corresponding team members
-
-   Duration: 10 min
-
-   Type of work: Task assigning
+4. Task: Creating issues and assigning them to the corresponding team members<br/>
+   Duration: 15 min<br/>
+   Type of work: Task assigning<br/>
 
 
-5. Task: Creating custom labels with appropriate colors and descriptions to use them in issue descriptions
-
-   Duration: 10 min
-
-   Type of work: Customizing
-
-
-6. Task: Repository research and writing down observations
-   
-   Duration: 1 hour
-  
-   Type of work: Research
+5. Task: Creating custom labels (their names are: good for you, low, medium, urgent, weekly task)<br/>
+with appropriate colors and descriptions to use them in issue descriptions<br/>
+   Duration: 10 min<br/>
+   Type of work: Customizing<br/>
 
 
-7. Task: Last team meeting
-  
-   Duration: 1 hour
-  
-   Type of work: Discussion and review of completed tasks
+6. Task: Repository research and writing down observations<br/>
+   Duration: 1 hour<br/>
+   Type of work: Research<br/>
 
 
-8. Task: Some enhancements on the Git wiki page
+7. Task: Last team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion and review of completed tasks<br/>
 
-   Duration: 30 min
-  
-   Type of work: Documentation
+
+8. Task: I made some enhancements on the Git wiki page. I added pictures, new commands and<br/>
+   links to the references where I studied.<br/>
+   Duration: 30 min<br/>
+   Type of work: Documentation<br/>
+
+# Links to the issues I created
+1. https://github.com/bounswe/2021SpringGroup5/issues/13 <br/>
+2. https://github.com/bounswe/2021SpringGroup5/issues/11<br/>
+3. https://github.com/bounswe/2021SpringGroup5/issues/9<br/>
+4. https://github.com/bounswe/2021SpringGroup5/issues/4<br/>
+5. https://github.com/bounswe/2021SpringGroup5/issues/3 <br/>
+6. https://github.com/bounswe/2021SpringGroup5/issues/2<br/>
+7. https://github.com/bounswe/2021SpringGroup5/issues/1<br/>
+
+# Link to the labels
+https://github.com/bounswe/2021SpringGroup5/labels
+
+# Link to the git wiki page
+https://github.com/bounswe/2021SpringGroup5/wiki/Git
+
+# References
+## Git learning: 
+1. https://www.freecodecamp.org/news/how-to-delete-a-git-branch-both-locally-and-remotely/
+2. https://www.datacamp.com/community/tutorials/git-push-pull?utm_source=adwords_ppc&utm_campaignid=1455363063&utm_adgroupid=65083631748&utm_device=c&utm_keyword=&utm_matchtype=b&utm_network=g&utm_adpostion=&utm_creative=278443377095&utm_targetid=aud-299261629574:dsa-429603003980&utm_loc_interest_ms=&utm_loc_physical_ms=1012782&gclid=Cj0KCQjw0oCDBhCPARIsAII3C_HiRI_vqFb68ubE5WDllqUuxsaWJqMsJjuyPV0aSaqWKc9CsMy4QbsaAnJvEALw_wcB
+3. https://www.atlassian.com/git/tutorials/syncing/git-fetch
+4. http://guides.beanstalkapp.com/version-control/common-git-commands.html
+
+## Github learning:
+1. https://www.youtube.com/watch?v=YshvUGgF_3o
+2. https://www.youtube.com/watch?v=ukYSRu4k0gs
+3. https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions
+4. https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables
+
+## Repository research: 
+https://github.com/sherlock-project/sherlock 
+
+
+
+
