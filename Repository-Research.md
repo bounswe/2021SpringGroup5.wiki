@@ -3,7 +3,28 @@
 ### 
 ## Muhammed Furkan Atasoy Repository Research
 ### Deep Daze
-[link](https://github.com/lucidrains/deep-daze) 
+
+I will talk about [this](https://github.com/lucidrains/deep-daze) repository. The project is combining Deep Learning and creativity amazingly so that the product is very interesting to mess around. The idea is generating an image from the input text. Its base model is Generative Adversarial Networks (GAN), and it is using the OpenAI framework (specifically [CLIP](https://github.com/openai/CLIP) and [Siren](https://arxiv.org/abs/2006.09661)). There are three things I really like about the project:
+
+1. The idea is good and results are unpredictable so it is fun to work with the product and see what you get.
+2. It is well-implemented so that understanding the code is very easy.
+3. It is so easy to use that anyone can easily try this amazing repository.
+
+**How to run**
+
+There are two basic steps to run the repository easily.
+
+1. Open [Google Colab](http://colab.research.google.com) and Change runtime to GPU (Navigation Bar → Runtime → Change runtime type → Select GPU)
+2. Run these commands on Colab and results will be saved to files.
+
+    ```python
+    !pip install deep-daze
+    !imagine "dancing cat on the moon"
+    ```
+
+For more information please visit [repository page](https://github.com/lucidrains/deep-daze).
+
+
 ## Zuhal Didem Aytac Repository Research
 * I wanted to include [this](https://github.com/kelseyhightower/nocode) amazing repository first. Amazing vision, must check!
 * Flask is a widely-used framework. And [here](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) is a very well-written, clean tutorial on Flask. [This](https://github.com/miguelgrinberg/microblog) repository contains the code explained in the tutorial. I think it's a very well-structured repository and might be a great guide. There are also lots of issues and contributions that show the great gains of open-source projects.
