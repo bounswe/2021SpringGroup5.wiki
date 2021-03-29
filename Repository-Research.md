@@ -80,4 +80,4 @@ This project finds all the social media accounts with a given username of a pers
 I researched web projects. I focud mainly how projects manage all process via github and how to handle their issues. 
 * [magento](https://github.com/magento/magento2) is a open source e-commerce project. Many companies use that framework and improve it according to their project. 
 * [wordpress](https://github.com/WordPress/WordPress) is a open source CMS which is Content Management System. Similar to Magento, it can be used for e-commerce with some plugins. However, it is used blog websites mainly.
-* [bootsgrap](https://github.com/twbs/bootstrap) is the most popular CSS Framework for developing responsive and mobile-first websites. The framework can help for developers to improve their projects easier.
+* [bootstrap](https://github.com/twbs/bootstrap) is the most popular CSS Framework for developing responsive and mobile-first websites. The framework can help for developers to improve their projects easier.
