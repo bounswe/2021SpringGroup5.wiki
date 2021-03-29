@@ -1,0 +1,54 @@
+### Completed Tasks 
+
+* Task: First team meeting <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: Setting up a Discord channel [issue#2](https://github.com/bounswe/2021SpringGroup5/issues/2) <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Communication <br/>
+
+* Task: Arranging Meeting #1 Notes & Uploading to Wiki page [issue#2](https://github.com/bounswe/2021SpringGroup5/issues/2) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: Repository research [issue#5](https://github.com/bounswe/2021SpringGroup5/issues/5) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Self improvement <br/>
+
+* Task: Overviewing Git (since I already knew, just a quick overview) [issue#3](https://github.com/bounswe/2021SpringGroup5/issues/3) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Self improvement <br/>
+
+* Task: Second team meeting <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: Arranging Meeting #2 Notes & Uploading to Wiki page [issue#12](https://github.com/bounswe/2021SpringGroup5/issues/12) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: Creating a Template for Meeting Notes [issue#15](https://github.com/bounswe/2021SpringGroup5/issues/15) 
+  Duration: 20 minutes <br/>
+  Type of work : Documentation <br/>
+
+* Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
+  Duration: 20 minutes <br/>
+  Type of Work: Documentation <br/>
+
+### Related Wiki Pages
+* [Meeting #1 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
+* [Meeting #2 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
+* [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
+* [Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
+
+### Resources - References
+* [Git Learning](https://guides.github.com/introduction/git-handbook/)
+* [Git Handbook](https://guides.github.com/introduction/git-handbook/)
+* [GitHub Documenting](https://guides.github.com/features/wikis/)
+* [Best GitHub repo](https://github.com/kelseyhightower/nocode)
+* [Flask tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+* [Flask repository example](https://github.com/miguelgrinberg/microblog)
+* [Full-stack repository example](https://github.com/tiangolo/full-stack-fastapi-postgresql)
+* [Developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
+* [Interesting Spotify repository](https://github.com/khanhas/Spicetify)
