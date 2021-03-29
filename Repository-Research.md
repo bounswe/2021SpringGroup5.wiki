@@ -29,6 +29,10 @@
 * xxx
 
 ## Gozde Unver Repository Research
+### awesome
+* Link to the repository can be found [here](https://github.com/sindresorhus/awesome). Like the name says it is an awesome repository because it has links to almost every aspect of programming. From books, platforms, programming languages and what to develop/study with them, game programming resources and links to much more can be found there. Starring this repository is a must for any programmer. Also anyone can contribute to a list or even create a new one only if it is something that you would really recommend that or would want to be recommended by it, simply it has to be awesome enough.
+
+
 ### sherlock
 * The link to the repository can be found [here](https://github.com/sherlock-project/sherlock).
 This project finds all the social media accounts with a given username of a person. It supports 298 sites for search. It is a command line project. If there is an account with such name it provides the link, otherwise it states that it is not found. 
