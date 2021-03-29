@@ -11,7 +11,7 @@
 
    Type of work: Self improvement
 
-*  Task: Making Readme File
+*  Task: Preparing Readme File
 
    Duration: 60mins
 
