@@ -31,7 +31,7 @@
 |-------------|------------|------------|
 |Ozan|Communicate the TA about the Discussion section|30.03.2021 23.59|
 |Didem|Upload the meeting notes|30.03.2021 23.59|
-|Everyone|Upload Assignment 1 to Moodle|30.03.2021 23.59|
+|Everyone|Upload Assignment 1 to Moodle|29.03.2021 23.59|
 |Everyone|Get prepared to the photoshoot for the next meeting! |30.03.2021 22.00|
 
 
