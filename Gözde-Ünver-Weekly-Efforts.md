@@ -67,6 +67,8 @@ https://github.com/bounswe/2021SpringGroup5/wiki/Git
 2. https://www.youtube.com/watch?v=ukYSRu4k0gs
 3. https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions
 4. https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables
+5. https://gist.github.com/shaunlebron/746476e6e7a4d698b373
+6. https://docs.github.com/en/discussions
 
 ## Repository research: 
 https://github.com/sherlock-project/sherlock 
