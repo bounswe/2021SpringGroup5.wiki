@@ -1,6 +1,4 @@
 # Repositories
-## Mehmet Fatih Aksoy Repository Research
-### 
 ## Muhammed Furkan Atasoy Repository Research
 ### Deep Daze
 
@@ -47,9 +45,7 @@ They classify according to size, status, version. I understand that labeling
 is very important to understand and one can easily get lost without paying attention
 to labels in such a huge repository.
 
-### 
-## Umut Gun Repository Research
-### 
+
 ## Ozan Kilic Repository Research
 ### Coding Interview University
 * Coding interview university is a repo in which lots of stuff to prepare coding interviews in any kind of software company from Google to Facebook. The URL is [Here](https://github.com/jwasham/coding-interview-university). I think this repository can be as helpful as what we learnt in university. It's like studying for university enterance exam. The knowledge we get from teachers should be sharpened in such ways.
