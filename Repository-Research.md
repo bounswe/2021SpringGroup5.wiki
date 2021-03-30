@@ -81,3 +81,13 @@ I researched web projects. I focud mainly how projects manage all process via gi
 * [magento](https://github.com/magento/magento2) is a open source e-commerce project. Many companies use that framework and improve it according to their project. 
 * [wordpress](https://github.com/WordPress/WordPress) is a open source CMS which is Content Management System. Similar to Magento, it can be used for e-commerce with some plugins. However, it is used blog websites mainly.
 * [bootstrap](https://github.com/twbs/bootstrap) is the most popular CSS Framework for developing responsive and mobile-first websites. The framework can help for developers to improve their projects easier.
+
+## Mehmet Fatih Aksoy Repository Research
+You can find the repositories I find interesting below
+### [localstack](https://github.com/localstack/localstack)
+
+* LocalStack provides the same functionality and APIs as the real AWS cloud environment on your local machine, and therefore it allows apps using AWS for free.
+* The "Readme" of the repository is well written and explanatory enough.
+### [FastAPI](https://github.com/tiangolo/fastapi)
+
+* It has many tutorials, and examples of usage of it.
