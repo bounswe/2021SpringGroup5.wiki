@@ -2,6 +2,7 @@
 * Date: 28.03.2021
 * Time: 22.00
 * Platform: Discord
+* Note-taker: Didem
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
