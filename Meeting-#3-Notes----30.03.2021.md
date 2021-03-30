@@ -26,7 +26,7 @@
 
 * Group picture
     * [Here it is!!](https://ibb.co/7ydThSg)
-![or here](https://imgur.com/undefined)
+    * [image](https://imgur.com/xLktrNF)
 
 * Next meeting
    * We decided to discuss the new assignment after our project is assigned.
