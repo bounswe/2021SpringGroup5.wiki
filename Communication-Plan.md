@@ -10,4 +10,4 @@ Where: Discord
 Purpose: Progress update  
 When: every Saturday at 22:00  
 
-### Discord group is used for communication, for real urgent issues Whatsapp group is used for notification.
+### Discord group is used for communication, for urgent issues Whatsapp group is used for notification.
