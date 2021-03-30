@@ -2,6 +2,7 @@
 * Date: 26.03.2021
 * Time: 22.00
 * Platform: Zoom
+* Note-taker: Didem
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
