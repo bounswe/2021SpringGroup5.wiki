@@ -25,8 +25,7 @@
     * We ranked projects, Ozan will send out the result to the TA.
 
 * Group picture
-    * [Here it is!!](https://ibb.co/7ydThSg)
-    * [image](https://imgur.com/xLktrNF)
+    * [Here it is!!](https://user-images.githubusercontent.com/48058901/113057934-56b96c80-91b6-11eb-964e-4f14743a93a3.png)
 
 * Next meeting
    * We decided to discuss the new assignment after our project is assigned.
