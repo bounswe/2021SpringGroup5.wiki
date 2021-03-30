@@ -2,7 +2,8 @@ Title: Meeting #<meeting_number> Notes   <DD.MM.YYYY>
 ##  Meeting Details
 * Date: <DD.MM.YYYY>
 * Time: <HH.MM>
-* Platform: Zoom
+* Platform: Discord
+* Note-taker: <note_taker>
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
