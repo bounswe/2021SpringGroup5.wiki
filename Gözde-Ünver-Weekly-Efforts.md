@@ -1,3 +1,18 @@
+# Weekly effort (30.03.2021 - 06.04.2021)
+1. Task: Team meeting to decide the project<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion and deciding the project<br/>
+
+
+2. Task: Inspecting more repositories and adding more advanced labels<br/>
+   Duration: 1 hour <br/>
+   Type of work: Research and design<br/>
+
+# References 
+## Repositories that I inspected
+1. [Catch2](https://github.com/catchorg/Catch2/labels)
+
+
 # Weekly effort (22.03.2021 - 29.03.2021)
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
