@@ -43,4 +43,6 @@
 |---------------------|------------------|--------------------|
 |Ozan |Communicate the TA about our project preferences |31.03.2021 12.00 |
 |Didem |Upload meeting notes |31.03.2021 23.59 |
+|Everyone |Think about new assignment after the project is given |02.04.2021 21.59 |
+
 
