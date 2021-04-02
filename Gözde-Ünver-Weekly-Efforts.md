@@ -15,7 +15,7 @@
 
 
 4. Task: Writing down report of the meeting we had on 02.04.2021<br/>
-   Duration: 1 hour<br/>
+   Duration: 1,5 hour<br/>
    Type of work: Documentation<br/>
 
 
