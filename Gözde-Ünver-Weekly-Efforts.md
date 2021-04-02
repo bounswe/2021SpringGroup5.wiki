@@ -1,4 +1,4 @@
-# Weekly effort (30.03.2021 - 06.04.2021)
+# Weekly effort (30.03.2021 - 08.04.2021)
 1. Task: Team meeting to decide the project<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and deciding the project<br/>
@@ -8,10 +8,27 @@
    Duration: 1 hour <br/>
    Type of work: Research and design<br/>
 
+
+3. Task: Team meeting to split the tasks about writing down project requirements<br/>
+   Duration: 1 hour<br/>
+   Type of work: Discussion<br/>
+
+
+4. Task: Writing down report of the meeting we had on 02.04.2021<br/>
+   Duration: 1 hour<br/>
+   Type of work: Documentation<br/>
+
+
+5. Task: Creating issues and assigning them to the people that are responsible for them<br/>
+   Duration: 20 min<br/>
+   Type of work: Job sharing and documentation<br/>
+
 # References 
 ## Repositories that I inspected
 1. [Catch2](https://github.com/catchorg/Catch2/labels)
 
+
+***
 
 # Weekly effort (22.03.2021 - 29.03.2021)
 1. Task: First team meeting<br/>
