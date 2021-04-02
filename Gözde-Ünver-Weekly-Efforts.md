@@ -20,7 +20,7 @@
 
 
 5. Task: Creating issues and assigning them to the people that are responsible for them<br/>
-   Duration: 20 min<br/>
+   Duration: 30 min<br/>
    Type of work: Job sharing and documentation<br/>
 
 # References 
