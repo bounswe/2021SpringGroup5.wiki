@@ -21,7 +21,7 @@
   Duration: 30 minutes <br/>
   Type of work: Self improvement <br/>
 
-* Task: Second team meeting <br/>
+* Task: Team meeting #2 <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 
@@ -54,3 +54,28 @@
 * [Full-stack repository example](https://github.com/tiangolo/full-stack-fastapi-postgresql)
 * [Developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [Interesting Spotify repository](https://github.com/khanhas/Spicetify)
+
+## Week 2 (29.03.2021 - 04.04.2021)
+### Completed Tasks 
+
+* Task: Team meeting #3 <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: Analysis of Assigned Project and Requirements <br/>
+  Duration: 1 hour <br/>
+  Type of work: Research <br/>
+
+* Task: Team meeting #4 <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: System requirement analysis [issue#23](https://github.com/bounswe/2021SpringGroup5/issues/23) [issue#24](https://github.com/bounswe/2021SpringGroup5/issues/24)<br/> 
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/>
+
+* Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
+  Duration: 20 minutes <br/>
+  Type of Work: Documentation <br/>
+
+
