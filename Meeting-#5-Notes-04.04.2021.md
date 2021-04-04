@@ -1,4 +1,4 @@
-Title: Meeting #<meeting_number> Notes   <DD.MM.YYYY>
+Title: Meeting #5 Notes 04.04.2021
 ##  Meeting Details
 * Date: 04.04.2021
 * Time: 20.00
