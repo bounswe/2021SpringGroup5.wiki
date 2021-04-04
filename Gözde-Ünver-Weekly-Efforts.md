@@ -23,6 +23,11 @@
    Duration: 30 min<br/>
    Type of work: Job sharing and documentation<br/>
 
+
+6. Task: Writing user profile, user types requirements and glossary for the keywords used in these requirements.<br/>
+   Duration: 3,5 hours<br/>
+   Type of work: Documentation<br/>
+
 # References 
 ## Repositories that I inspected
 1. [Catch2](https://github.com/catchorg/Catch2/labels)
