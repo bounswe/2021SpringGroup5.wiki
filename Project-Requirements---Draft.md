@@ -1,145 +1,174 @@
 # 1.Functional Requirements
+
 ## 1.1.User Requirements
+
 ### 1.1.1 User profile <br>
-* 1.1.1.1 Every user shall have a profile page <br>
-* 1.1.1.2 All users shall be able to make selected information private or public. These information are : ??? <br>
-* 1.1.1.3 All users shall be able to add profile picture. There is a default profile picture. <br>
-* 1.1.1.4 Active users shall be able to show or hide badges that other users sent to them. <br>
-* 1.1.1.5 Active users shall be able to show their interested sports. <br>
-* 1.1.1.6 Active users shall be able to show the events they previously joined. <br>
-* 1.1.1.7 Event creators shall be able to show the events they previously created. <br>
-* 1.1.1.8 Analytics for individuals shall be documented: sports field owners. Age, region, season, ratio of participating <br>
+
+- ***1.1.1.1*** Every user shall have a profile page <br>
+- ***1.1.1.2*** All users shall be able to make selected information private or public. These information are : ??? <br>
+- ***1.1.1.3*** All users shall be able to add profile picture. There is a default profile picture. <br>
+- ***1.1.1.4*** Active users shall be able to show or hide badges that other users sent to them. <br>
+- ***1.1.1.5*** Active users shall be able to show their interested sports. <br>
+- ***1.1.1.6*** Active users shall be able to show the events they previously joined. <br>
+- ***1.1.1.7*** Event creators shall be able to show the events they previously created. <br>
+- ***1.1.1.8*** Analytics for individuals shall be documented: sports field owners. Age, region, season, ratio of participating <br>
 
 ### 1.1.2 Users <br>
-   1.1.2.1 Common user features <br>
-* 1.1.2.1.1 User shall be able to register to the system. <br>
-* 1.1.2.1.2 Users shall discover potential sports events of interest. <br>
-   * 1.1.2.1.2.1 This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
-   * 1.1.2.1.2.2 Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>	
-* 1.1.2.1.3 Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
-* 1.1.2.1.4 Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by typing user name, user age, interests, location. <br>
-* 1.1.2.1.5 Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system.  <br>
-* 1.1.2.1.6 Users can customize the notifications. <br>
-* 1.1.2.1.7 Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-* 1.1.2.1.8 Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event.  <br>
-		
-1.1.2.2 User types <br>
-   1.1.2.2.1 General user <br>
-* 1.1.2.2.1.1 General users shall be able to participate in events and receive badges. <br>
-* 1.1.2.2.1.2 Some general users may simply be spectators and never participate in events. These users shall still be able to discover and follow events, receive notifications and recommendations. <br>
-   1.1.2.2.2 Event Creator <br>
-* 1.1.2.2.2.1 Event creators shall create events and make them available for other users to participate. <br>
-* 1.1.2.2.2.2 When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. <br>
-* 1.1.2.2.2.3 Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
-* 1.1.2.2.2.4 Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-* 1.1.2.2.2.5 Event creators shall define badges for their events. They shall be able to customize them. ??? <br>
-* 1.1.2.2.2.6 When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-* 1.1.2.2.2.7 Event creators shall be able to see users near the location of the event they created. <br>
 
+***1.1.2.1 Common user features*** <br>
+
+- ***1.1.2.1.1*** User shall be able to register to the system. <br>
+- ***1.1.2.1.2*** Users shall discover potential sports events of interest. <br>
+    - ***1.1.2.1.2.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
+    - ***1.1.2.1.2.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
+- ***1.1.2.1.3*** Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
+- ***1.1.2.1.4*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by typing user name, user age, interests, location. <br>
+- ***1.1.2.1.5*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
+- ***1.1.2.1.6*** Users can customize the notifications. <br>
+- ***1.1.2.1.7*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
+- ***1.1.2.1.8*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
+
+***1.1.2.2*** ***User types*** <br>
+***1.1.2.2.1*** ***General user*** <br>
+
+- ***1.1.2.2.1.1*** General users shall be able to participate in events and receive badges. <br>
+- ***1.1.2.2.1.2*** Some general users may simply be spectators and never participate in events. These users shall still be able to discover and follow events, receive notifications and recommendations. <br>
+***1.1.2.2.2*** Event Creator <br>
+- ***1.1.2.2.2.1*** Event creators shall create events and make them available for other users to participate. <br>
+- ***1.1.2.2.2.2*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. <br>
+- ***1.1.2.2.2.3*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
+- ***1.1.2.2.2.4*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
+- ***1.1.2.2.2.5*** Event creators shall define badges for their events. They shall be able to customize them. ??? <br>
+- ***1.1.2.2.2.6*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.2.2.7*** Event creators shall be able to see users near the location of the event they created. <br>
 
 ### 1.1.3 Sign Up <br>
-* 1.1.3.1 Users shall be able to sign up as a general user or event creator.
-* 1.1.3.2 Users should input their name, surname, phone numberi username and password. (email is later added by user to profile) ??? <br>
-* 1.1.3.3 Users shall be able to sign up with their social accounts (Google, Facebook etc.) <br>
-* 1.1.3.4 Users should accept the terms & conditions. <br>
+
+- ***1.1.3.1*** Users shall be able to sign up as a general user or event creator.
+- ***1.1.3.2*** Users should input their name, surname, phone numberi username and password. (email is later added by user to profile) ??? <br>
+- ***1.1.3.3*** Users shall be able to sign up with their social accounts (Google, Facebook etc.) <br>
+- ***1.1.3.4*** Users should accept the terms & conditions. <br>
 
 ### 1.1.5 Sign In <br>
-* 1.1.5.1 Users shall be able to sign in with their username (or email) and password. <br>
-* 1.1.5.2 Users shall be able to sign in with their social accounts (Google, Facebook etc.) <br>
-* 1.1.5.3 There will be an option for forgotten passwords. <br>
+
+- ***1.1.5.1*** Users shall be able to sign in with their username (or email) and password. <br>
+- ***1.1.5.2*** Users shall be able to sign in with their social accounts (Google, Facebook etc.) <br>
+- ***1.1.5.3*** There will be an option for forgotten passwords. <br>
 
 ## 1.2.System Requirements <br>
+
 ### 1.2.1 Authentication <br>
-1.2.1.1 Sign Up <br>
-* 1.2.1.1.1 Sign up shall require the user to enter their phone number. <br>
-* 1.2.1.1.2 The phone number shall be non-registered before <br>
-* 1.2.1.1.3 Phone number shall be verified via an SMS code. <br>
-* 1.2.1.1.4 After successful sign up, the system shall go on the next step after the user agrees the terms & conditions contracts and specify a password and a username. <br>
-* 1.2.1.1.5 The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
-* 1.2.1.1.6 The username shall be non-taken <br>
-* 1.2.1.1.7 Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
-* 1.2.1.1.8 Password shall be asked twice <br>
-* 1.2.1.1.9 After registration steps are completed, users shall enter the kinds of sports they are interested in and specify their skill levels <br>
-1.2.1.2 Sign In  <br>
-* 1.2.1.2.1 Sign In shall require a phone number, and password.
-* 1.2.1.2.2 System shall block users who entered password wrong 3 consecutive times. What happens ???
+
+***1.2.1.1* *Sign Up*** <br>
+
+- ***1.2.1.1.1*** Sign up shall require the user to enter their phone number. <br>
+- ***1.2.1.1.2*** The phone number shall be non-registered before <br>
+- ***1.2.1.1.3*** Phone number shall be verified via an SMS code. <br>
+- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step after the user agrees the terms & conditions contracts and specify a password and a username. <br>
+- ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
+- ***1.2.1.1.6*** The username shall be non-taken <br>
+- ***1.2.1.1.7*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
+- ***1.2.1.1.8*** Password shall be asked twice <br>
+- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in and specify their skill levels <br>
+
+***1.2.1.2*** ***Sign In*** <br>
+- ***1.2.1.2.1*** Sign In shall require a phone number, and password.
+- ***1.2.1.2.2*** System shall block users who entered password wrong 3 consecutive times. What happens ???
 
 ### 1.2.2 Sports Constraints <br>
-* 1.2.2.1 The system shall support different kinds of amateur spots. <br>
-* 1.2.2.2 Each sport shall have some specifications, which are: <br>
-   * 1.2.2.2.1 number of people who can participate (can be limitless) <br>
-   * 1.2.2.2.2 general rules <br>
-   * 1.2.2.2.3 equipment requirement <br>
-   * 1.2.2.2.4 special location requirement <br>
+
+- ***1.2.2.1*** The system shall support different kinds of amateur spots. <br>
+- ***1.2.2.2*** Each sport shall have some specifications, which are: <br>
+    - ***1.2.2.2.1*** number of people who can participate (can be limitless) <br>
+    - ***1.2.2.2.2*** general rules <br>
+    - ***1.2.2.2.3*** equipment requirement <br>
+    - ***1.2.2.2.4*** special location requirement <br>
+
 ### 1.2.3 Events <br>
-* 1.2.3.1.1 Events shall be discoverable by users that are of their interests and that are nearby. <br>
-* 1.2.3.1.2 Events shall be applicable by users that satisfy the skill set constraint. <br>
-* 1.2.3.1.3 Events shall be shown to the users in a feed. <br>
-* 1.2.3.1.4 In the feed, the following information about the event shall be shown: <br>
-   * 1.2.3.1.4.1 event’s date <br>
-   * 1.2.3.1.4.2 location <br>
-   * 1.2.3.1.4.3 sport type <br>
-   * 1.2.3.1.4.4 skill level requirement <br>
-   * 1.2.3.1.4.5 quota of the sport <br>
-   * 1.2.3.1.4.6 participant count <br>
-   * 1.2.3.1.4.7 status (upcoming, live or passed / full or open to application) <br>
-   * 1.2.3.1.4.8 fee ??? <br>
-   * 1.2.3.1.4.9 caption of the event <br>
-		
+
+- ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
+- ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
+- ***1.2.3.1.3*** Events shall be shown to the users in a feed. <br>
+- ***1.2.3.1.4*** In the feed, the following information about the event shall be shown: <br>
+    - ***1.2.3.1.4.1*** event’s date <br>
+    - ***1.2.3.1.4.2*** location <br>
+    - ***1.2.3.1.4.3*** sport type <br>
+    - ***1.2.3.1.4.4*** skill level requirement <br>
+    - ***1.2.3.1.4.5*** quota of the sport <br>
+    - ***1.2.3.1.4.6*** participant count <br>
+    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
+    - ***1.2.3.1.4.8*** fee ??? <br>
+    - ***1.2.3.1.4.9*** caption of the event <br>
+
 ### 1.2.4 Search
-1.2.4.1 User <br>
-* 1.2.4.1.1 The system shall allow users to be able to search for other users according to the sports that the user is interested in, user ages, genders, attended event counts and user rates.  <br>
-* 1.2.4.2 Game/Event <br>
-   * 1.2.4.2.1 The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+
+***1.2.4.1*** ***User*** <br>
+
+- ***1.2.4.1.1*** The system shall allow users to be able to search for other users according to the sports that the user is interested in, user ages, genders, attended event counts and user rates. <br>
+
+***1.2.4.2*** ***Game/Event*** <br>
+
+- 1.2.4.2.1 The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
 
 ### 1.2.5 Recommendation <br>
-1.2.5.1 By User ??? <br>
-   * 1.2.5.1 Event creators should recommend their events to users <br>
-   * 1.2.5.2 Event creators should invite users <br>
+
+***1.2.5.1 By User*** ??? <br>
+
+- ***1.2.5.1*** Event creators should recommend their events to users <br>
+- ***1.2.5.2*** Event creators should invite users <br>
 1.2.5.2 By Systems <br>
-   * 1.2.5.2.1 System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
+- ***1.2.5.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
 
 ### 1.2.6 Notifications <br>
-* 1.2.6.1 People who are selected and not selected for an event shall be notified by the event creator.  <br>
-* 1.2.6.2 People shall be notified about system recommendation (events, people, sports related content)  <br>
-* 1.2.6.3 Users shall be able to customize the type of notifications they will receive. <br>
+
+- ***1.2.6.1*** People who are selected and not selected for an event shall be notified by the event creator. <br>
+- ***1.2.6.2*** People shall be notified about system recommendation (events, people, sports related content) <br>
+- ***1.2.6.3*** Users shall be able to customize the type of notifications they will receive. <br>
 
 ### 1.2.7 Location Services <br>
-* 1.2.7.1 Users shall be able to see sports events near a specified region by searching.  <br>
-* 1.2.7.2 Event creators specify whether the events take in a special place and the system shall highlight these places.  <br>
-	
+
+- ***1.2.7.1*** Users shall be able to see sports events near a specified region by searching. <br>
+- ***1.2.7.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
+
 ### 1.2.8 Filtering ??? <br>
-* 1.2.8.1 Event feed should be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event <br>
-* 1.2.8.2 Default feed sorting should be changeable by the user to different options (such as but not limited to: nearest location, nearest date or increasing fee)  <br>
+
+- ***1.2.8.1*** Event feed should be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event <br>
+- ***1.2.8.2*** Default feed sorting should be changeable by the user to different options (such as but not limited to: nearest location, nearest date or increasing fee) <br>
 
 # 2.Non-Functional Requirements <br>
+
 ## 2.1. Security <br>
-* 2.1.1 Passwords shall be encrypted.? <br>
-* 2.1.2 Users should be sent a verification mail when they want to change their passwords. Until the users click the link in the mail, their passwords should not be changed.? <br>
-* 2.1.3 The website interactions shall use SSL. <br>
+
+- ***2.1.1*** Passwords shall be encrypted.? <br>
+- ***2.1.2*** Users should be sent a verification mail when they want to change their passwords. Until the users click the link in the mail, their passwords should not be changed.? <br>
+- ***2.1.3*** The website interactions shall use SSL. <br>
 
 ## 2.2. Availability <br>
-* 2.2.1 The system shall have a web application. <br>
-* 2.2.2 The system shall have an android application. <br>
-* 2.2.3 Direct messaging feature implemented between different user types shall be in real-time. ??? <br>
+
+- ***2.2.1*** The system shall have a web application. <br>
+- ***2.2.2*** The system shall have an android application. <br>
+- ***2.2.3*** Direct messaging feature implemented between different user types shall be in real-time. ??? <br>
 
 ## 2.3. Privacy <br>
-* 2.3.1 The system shall respect the user privacy laws. <br>
-* 2.3.2 System shall provide notifications about user feeds and updates on projects and events.  <br>
-* 2.3.3 GDPR and KVKK, encryption, hash sha ??? <br>
+
+- ***2.3.1*** The system shall respect the user privacy laws. <br>
+- ***2.3.2*** System shall provide notifications about user feeds and updates on projects and events. <br>
+- ***2.3.3*** GDPR and KVKK, encryption, hash sha ??? <br>
 
 ## 2.4. Deployment <br>
-* to be continued ??? <br>
+
+- to be continued ??? <br>
 
 ## 2.5. Protocol <br>
-* 2.5.1.The system shall use the W3C Activity Stream standard 2.0 standard. Subscriptions and notifications shall follow this standard. <br>
-* 2.5.2.The semantic taggings shall be supported with Wikidata.org. <br>
+
+- ***2.5.1*** The system shall use the W3C Activity Stream standard 2.0 standard. Subscriptions and notifications shall follow this standard. <br>
+- ***2.5.2*** The semantic taggings shall be supported with [Wikidata.org](http://wikidata.org/). <br>
 
 ## 2.6. Performance <br>
-* 2.6.1. The system shall respond to 100 requests per second. ???  <br>
-* 2.6.2. Maximum response time shall be at most 500 ms. ???  <br>
 
-## 2.7 Language  <br>
-* to be continued ??? <br>
+- ***2.6.1*** The system shall respond to 100 requests per second. ??? <br>
+- ***2.6.2*** Maximum response time shall be at most 500 ms. ??? <br>
 
+## 2.7 Language <br>
 
+- to be continued ??? <br>
