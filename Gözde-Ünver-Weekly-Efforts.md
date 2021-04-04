@@ -28,6 +28,11 @@
    Duration: 3,5 hours<br/>
    Type of work: Documentation<br/>
 
+
+7. Task: We had a meeting to review the requirements and customer questions we have done. We made some changes to them<br/>
+   Duration: 2 hours<br/>
+   Type of work: Meeting, documentation<br/>
+
 # References 
 ## Repositories that I inspected
 1. [Catch2](https://github.com/catchorg/Catch2/labels)
