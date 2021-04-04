@@ -1,4 +1,6 @@
-## Week 1 (22.03.2021 - 28.03.2021)
+<details>
+<summary><b>Week 1 (22.03.2021 - 28.03.2021)</b></summary>
+
 
 1. Task: Preparing to team meeting (taking notes about assignments)
  <br/>  Duration: 1 hour
@@ -56,3 +58,60 @@
 - [https://youtu.be/1ffBJ4sVUb4](https://youtu.be/1ffBJ4sVUb4)
 - [https://github.com/lucidrains/deep-daze](https://github.com/lucidrains/deep-daze)
 - [https://gist.github.com/rxaviers/7360908](https://gist.github.com/rxaviers/7360908)
+</details>
+
+<details>
+<summary><b>Week 2 (30.03.2021 - 08.04.2021)</b></summary>
+
+
+1. Task: Team meeting to decide the project <br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion
+
+
+2. Task: Team meeting to decide requirements <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion
+
+
+3. Task: Creating issues for the tasks <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation
+
+
+4. Task: Decide to system requirements and complete subrequirements (Authentication, Notifications) <br/>
+Duration: 1.5 hour <br/>
+Type of work: Documentation
+
+
+5. Task: Examine related software systems <br/>
+Duration: 2.5 hour <br/>
+Type of work: Research
+
+
+6. Task: Team meeting to complete requirements <br/>
+Duration: 2 hour <br/>
+Type of work: Meeting and Discussion
+
+
+7. Task: Writing down report of the meeting we had on 04.04.2021 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation
+
+
+### Related Pages
+
+- [Meeting #5 Notes 04.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%235-Notes-04.04.2021)
+- [Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
+- REQUIREMENTS
+
+### Link to issues
+
+- FILL THIS
+
+### References
+
+- [https://chember.co/index_tr.html](https://chember.co/index_tr.html)
+- [https://www.linkedin.com/company/chember](https://www.linkedin.com/company/chember/?originalSubdomain=tr)
+</details>
+
