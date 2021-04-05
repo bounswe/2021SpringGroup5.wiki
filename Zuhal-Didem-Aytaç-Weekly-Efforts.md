@@ -78,8 +78,7 @@
   Duration: 30 minutes <br/>
   Type of work: Documentation  <br/>
 
-* Task: Team meeting #5 (reviewing requirements analysis, glossary and customer questions) [issue#32](https://github.com/bounswe/2021SpringGroup5/issues/32) [issue#34](https://github.com/bounswe/2021SpringGroup5/issues/34) 
-[issue#37](https://github.com/bounswe/2021SpringGroup5/issues/34) <br/>
+* Task: Team meeting #5 (reviewing requirements analysis, glossary and customer questions) [issue#32](https://github.com/bounswe/2021SpringGroup5/issues/32) [issue#34](https://github.com/bounswe/2021SpringGroup5/issues/34) [issue#37](https://github.com/bounswe/2021SpringGroup5/issues/34) <br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/>
 
