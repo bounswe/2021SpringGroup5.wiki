@@ -58,7 +58,7 @@
 ## Week 2 (29.03.2021 - 04.04.2021)
 ### Completed Tasks 
 
-* Task: Team meeting #3 <br/>
+* Task: Team meeting #3 (on deciding the project) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 
@@ -66,13 +66,26 @@
   Duration: 1 hour <br/>
   Type of work: Research <br/>
 
-* Task: Team meeting #4 <br/>
+* Task: Team meeting #4 (on task splitting and requirements analysis) <br/> [#issue19](https://github.com/bounswe/2021SpringGroup5/issues/19)
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 
 * Task: System requirement analysis [issue#23](https://github.com/bounswe/2021SpringGroup5/issues/23) [issue#24](https://github.com/bounswe/2021SpringGroup5/issues/24)<br/> 
   Duration: 1 hour <br/>
   Type of work: Documentation <br/>
+
+* Task: Writing customer questions <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation  <br/>
+
+* Task: Team meeting #5 (reviewing requirements analysis, glossary and customer questions) <br/> [issue#32](https://github.com/bounswe/2021SpringGroup5/issues/32)[issue#34](https://github.com/bounswe/2021SpringGroup5/issues/34) [issue#37](Add glossary)
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/>
+
+* Task: Creating Wiki pages for requirements, glossary and customer questions & arrangements <br/> [issue#36](https://github.com/bounswe/2021SpringGroup5/issues/36)
+  Duration: 1.5 hours <br/>
+  Type of work: Documentation <br/>
+
 
 * Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
   Duration: 20 minutes <br/>
