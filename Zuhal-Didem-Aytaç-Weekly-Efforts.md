@@ -29,7 +29,7 @@
   Duration: 15 minutes <br/>
   Type of work: Documentation <br/>
 
-* Task: Creating a Template for Meeting Notes [issue#15](https://github.com/bounswe/2021SpringGroup5/issues/15) </br>
+* Task: Creating a Template for Meeting Notes [issue#15](https://github.com/bounswe/2021SpringGroup5/issues/15)<br/>
   Duration: 20 minutes <br/>
   Type of work : Documentation <br/>
 
@@ -78,11 +78,12 @@
   Duration: 30 minutes <br/>
   Type of work: Documentation  <br/>
 
-* Task: Team meeting #5 (reviewing requirements analysis, glossary and customer questions) <br/> [issue#32](https://github.com/bounswe/2021SpringGroup5/issues/32)[issue#34](https://github.com/bounswe/2021SpringGroup5/issues/34) [issue#37](Add glossary)
+* Task: Team meeting #5 (reviewing requirements analysis, glossary and customer questions) [issue#32](https://github.com/bounswe/2021SpringGroup5/issues/32) [issue#34](https://github.com/bounswe/2021SpringGroup5/issues/34) 
+[issue#37](https://github.com/bounswe/2021SpringGroup5/issues/34) <br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/>
 
-* Task: Creating Wiki pages for requirements, glossary and customer questions & arrangements <br/> [issue#36](https://github.com/bounswe/2021SpringGroup5/issues/36)
+* Task: Creating Wiki pages for requirements, glossary and customer questions & arrangements [issue#36](https://github.com/bounswe/2021SpringGroup5/issues/36) <br/>
   Duration: 1.5 hours <br/>
   Type of work: Documentation <br/>
 
