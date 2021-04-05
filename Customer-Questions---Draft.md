@@ -32,4 +32,4 @@
 32. Does the system itself create weekly events for users to participate?
 33. Are the events free or some of them should be paid (to the system or the event creator?)?
 34. Can the recommendations made also by event creators about their own event to other users?
-35. Which browsers does the application support? (Chrome-firefox)
+35. Which browsers does the application support? (Chrome, firefox etc.)
