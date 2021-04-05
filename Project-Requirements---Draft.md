@@ -33,7 +33,8 @@
 
 - ***1.1.2.2.1.1*** General users shall be able to participate in events and receive badges. <br>
 - ***1.1.2.2.1.2*** Some general users may simply be spectators and never participate in events. These users shall still be able to discover and follow events, receive notifications and recommendations. <br>
-***1.1.2.2.2*** Event Creator <br>
+
+***1.1.2.2.2*** ***Event Creator*** <br>
 - ***1.1.2.2.2.1*** Event creators shall create events and make them available for other users to participate. <br>
 - ***1.1.2.2.2.2*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. <br>
 - ***1.1.2.2.2.3*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
