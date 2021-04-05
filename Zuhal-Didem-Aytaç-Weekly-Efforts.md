@@ -66,7 +66,7 @@
   Duration: 1 hour <br/>
   Type of work: Research <br/>
 
-* Task: Team meeting #4 (on task splitting and requirements analysis) <br/> [#issue19](https://github.com/bounswe/2021SpringGroup5/issues/19)
+* Task: Team meeting #4 (on task splitting and requirements analysis) [#issue19](https://github.com/bounswe/2021SpringGroup5/issues/19) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 
