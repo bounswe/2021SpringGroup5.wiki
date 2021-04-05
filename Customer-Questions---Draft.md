@@ -23,7 +23,7 @@ Who is going to add the sports (not events)? Are they system-defined?
 * Do the web and android interfaces support different colored themes? 
 * Are there a list of badges that a user has received in his/her profile?
 * Which information can the user make public/private in the user profile page?
-* Are the semantic tags customizable?
+* Are the semantic tags customizable? Do they come default and the user selects some of them by clicking or user is free to write his/her own tags?
 * Is there an admin that reviews event posts?
 * Is a sports field owner a general user or event creator or a totally different user?
 * Who can send badges to whom? Are there different kinds of badges/awards/stickers that users can send to each other but not because of winning a competition? Or maybe after a certain amount of participation the system gives badges to users?
