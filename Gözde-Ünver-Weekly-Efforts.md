@@ -33,6 +33,14 @@
    Duration: 2 hours<br/>
    Type of work: Meeting, documentation<br/>
 
+8. Task: I created my personal wiki page.<br/>
+   Duration: 5 min<br/>
+   Type of work: Documentation<br/>
+
+9. Task: I created 25 issues<br/>
+   Duration: 30 min
+   Type of work: Task assigning<br/>
+
 # References 
 ## Repositories that I inspected
 1. [Catch2](https://github.com/catchorg/Catch2/labels)
