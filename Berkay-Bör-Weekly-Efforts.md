@@ -1,4 +1,18 @@
-## Week 1 (22.03.2021 - 28.03.2021)
+# Week 2 (30.03.2021 - 08.04.2021)
+
+1. Task: First team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Project selection and requirements research<br/>
+
+2. Task: Second team meeting<br/>
+   Duration: 1 hour<br/>
+   Type of work: Split the job for writing requirements and started writing them<br/>
+
+3. Task: Third team meeting<br/>
+   Duration: 2 hour<br/>
+   Type of work: Review of the requirements and writing customer questions<br/>
+
+# Week 1 (22.03.2021 - 28.03.2021)
 
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
@@ -16,13 +30,13 @@
    Duration: 1 hour<br/>
    Type of work: Discussion and review of completed tasks<br/>
 
-## Links to the issues I created
+### Links to the issues I created
 1. [Issue 14](https://github.com/bounswe/2021SpringGroup5/issues/14)
 
-## Link to the git wiki page
+### Link to the git wiki page
 [Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
 
-## Repository research: 
+### Repository research: 
 * [nuclear](https://github.com/nukeop/nuclear)
 * [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite)
 * [Pokedex](https://github.com/skydoves/Pokedex)
