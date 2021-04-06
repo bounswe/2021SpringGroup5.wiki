@@ -1,3 +1,6 @@
+## Comparison Table 
+
+
 |Amateur Sports Coordination Platform| Chember| Sweatersapp|
 | -------------    |-------------   | -----|
 | Connect people who are interested in any kind of amateur sports        | Connect people who are interested in especially to streetball    | Connect people who are interested in any kind of amateur sports |
