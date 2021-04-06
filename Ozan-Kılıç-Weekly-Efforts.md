@@ -1,4 +1,5 @@
-## Week 1 (22.03.2021 - 28.03.2021)
+<details>
+<summary>**Week 1 (22.03.2021 - 28.03.2021)**</summary>
 *   Task: First Team meeting
 
     Duration: 60mins  
