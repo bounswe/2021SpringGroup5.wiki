@@ -1,8 +1,13 @@
 * Subscription:
 * Applicant:
-* Event Creator: User that creates sports events on the application so that other users can apply to that event.
+* Event Creator: User that creates sports events on the application so that users can apply to that event.
 * Event:
-* General user: A regular user that has a profile, discovers sports, events and other users.
+* Spectator: Users that don't play in events but like to participate as a spectator and follow events, receive notifications and <br/>
+recommendations from the system.<br/>
 * Wikidata:
 * Tag:
-* Badge: 
+* Badge: Rewards received by users from other users, system or event creator.
+* Notification: 
+* Recommendation:
+* Blocking: 
+* Follow: 
