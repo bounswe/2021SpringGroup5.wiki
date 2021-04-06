@@ -39,7 +39,8 @@
 - ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - ***1.1.2.16*** Event creators shall be able to see users near the location of the event they created. <br>
 - **1.1.2.17** Users shall be able to block other users. <br/>
-- **1.1.2.18** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- **1.1.2.18** Users shall be able to report posts and other users.<br/>
+- **1.1.2.19** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
