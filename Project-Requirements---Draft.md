@@ -11,7 +11,7 @@
 - ***1.1.1.5*** Active users shall be able to show their interested sports. <br>
 - ***1.1.1.6*** Active users shall be able to show the events they previously joined. <br>
 - ***1.1.1.7*** Event creators shall be able to show the events they previously created. <br>
-- ***1.1.1.8*** Analytics for individuals shall be documented: sports field owners. Age, region, season, ratio of participating <br>
+- ***1.1.1.8*** All users shall be able to change the informations given at sign in. <br>
 
 ### 1.1.2 Users <br>
 
