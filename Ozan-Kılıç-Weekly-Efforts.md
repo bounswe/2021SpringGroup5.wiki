@@ -1,5 +1,6 @@
 <details>
-<summary>**Week 1 (22.03.2021 - 28.03.2021)**</summary>
+<summary>Week 1 (22.03.2021 - 28.03.2021)</summary>
+
 *   Task: First Team meeting
 
     Duration: 60mins  
@@ -48,5 +49,46 @@
 
    Type of Work: Communication 
 
-## Week 1 (22.03.2021 - 28.03.2021)
+</details>
 
+<details>
+<summary>Week 2 (29.03.2021 - 04.03.2021)</summary>
+
+*  Task: Team meeting for choosing the project
+
+   Duration: 60 min
+
+   Type of Work: Meeting
+
+*  Task: Team meeting for requirement spesification and division of labor
+
+   Duration: 60 min
+
+   Type of Work: Communication 
+
+*  Task: Searvhing and analyzing similar projects (Sweaters app)
+
+   Duration: 80 min
+
+   Type of Work: Search and Analysis
+
+*  Task: Writing user page requirements of the project
+
+   Duration: 45 min
+
+   Type of Work: Documentation
+
+*  Task: Team meeting for go through what we have done in terms of requirement spesification. We add misplaces and determine questions to ask to the customer.
+
+   Duration: 120 min
+
+   Type of Work: Communication 
+
+*  Task: Contacting with TA for answering the questions determined at requirement spesification stage
+
+   Duration: 10 min
+
+   Type of Work: Communication 
+
+
+</details>
