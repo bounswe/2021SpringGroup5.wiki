@@ -20,7 +20,8 @@
 - **1.1.2.3**Users receive badges.<br/>
     - **1.1.2.3.1** Users that participate in events shall be able to receive badges from event creators.<br/>
     - **1.1.2.3.2** Users shall be able to receive badges from the system after participating number of events.<br/>
-    - **1.1.2.3.3** Users shall be able to receive badges from other users as ie. badges of being a kind or a good player.<br/>
+    - **1.1.2.3.3** Users shall be able to receive badges from other users that participated in the same event. These badges might be<br/> 
+      for being a kind or a good player.<br/>
 - ***1.1.2.4*** Users shall discover potential sports events of interest. <br>
     - ***1.1.2.4.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
     - ***1.1.2.4.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
