@@ -1,19 +1,19 @@
 ## Week 1 (22.03.2021 - 28.03.2021)
 *   Task: First Team meeting
 
-    Duration: 60mins  
+    Duration: 1 hour
 
     Type of Work: Meeting  
 
 *  Task: Learning git
 
-   Duration: 60mins
+   Duration: 1 hour
 
    Type of work: Self improvement
 
 *  Task: Preparing Readme File
 
-   Duration: 60mins
+   Duration: 1 hour
 
    Type of work: Task assigning
 
@@ -27,7 +27,7 @@
 
 *  Task: Second Team meeting
 
-   Duration: 60mins
+   Duration: 1 hour
 
    Type of Work: Meeting
 
@@ -37,3 +37,38 @@
    Duration: 15mins
 
    Type of Work: Documentation
+
+
+
+## Week 2 (30.03.2021 - 08.04.2021)
+
+*  Task: Team meeting to decide the project
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+*  Task: Team meeting to decide requirements
+
+   Duration: 1.5 hour
+
+   Type of work: Meeting
+
+*  Task: Decide to system requirements and complete subrequirements (Search, Recommendation, Non-Functional Requirements)
+
+   Duration: 1.5 hour
+
+   Type of work: Documentation
+
+
+*  Task: Team meeting to complete requirements
+
+   Duration: 2 hour
+
+   Type of work: Meeting
+
+*  Task: Documenting personal weekly efforts
+
+   Duration: 20 mins
+
+   Type of work: Documentation
