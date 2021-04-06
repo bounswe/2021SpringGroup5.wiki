@@ -12,6 +12,10 @@
    Duration: 2 hour<br/>
    Type of work: Review of the requirements and writing customer questions<br/>
 
+3. Task: Discord server text channel arrangements<br/>
+   Duration: 10 minutes<br/>
+   Type of work: Editing<br/>
+
 # Week 1 (22.03.2021 - 28.03.2021)
 
 1. Task: First team meeting<br/>
