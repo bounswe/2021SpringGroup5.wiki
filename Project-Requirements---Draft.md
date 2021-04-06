@@ -15,33 +15,31 @@
 
 ### 1.1.2 Users <br>
 
-***1.1.2.1 Common user features*** <br>
-
-- ***1.1.2.1.1*** User shall be able to register to the system. <br>
-- ***1.1.2.1.2*** Users shall discover potential sports events of interest. <br>
-    - ***1.1.2.1.2.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
-    - ***1.1.2.1.2.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
-- ***1.1.2.1.3*** Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
-- ***1.1.2.1.4*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by typing user name, user age, interests, location. <br>
-- ***1.1.2.1.5*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
-- ***1.1.2.1.6*** Users can customize the notifications. <br>
-- ***1.1.2.1.7*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-- ***1.1.2.1.8*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
-
-***1.1.2.2*** ***User types*** <br>
-***1.1.2.2.1*** ***General user*** <br>
-
-- ***1.1.2.2.1.1*** General users shall be able to participate in events and receive badges. <br>
-- ***1.1.2.2.1.2*** Some general users may simply be spectators and never participate in events. These users shall still be able to discover and follow events, receive notifications and recommendations. <br>
-
-***1.1.2.2.2*** ***Event Creator*** <br>
-- ***1.1.2.2.2.1*** Event creators shall create events and make them available for other users to participate. <br>
-- ***1.1.2.2.2.2*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. <br>
-- ***1.1.2.2.2.3*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
-- ***1.1.2.2.2.4*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-- ***1.1.2.2.2.5*** Event creators shall define badges for their events. They shall be able to customize them. ??? <br>
-- ***1.1.2.2.2.6*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- ***1.1.2.2.2.7*** Event creators shall be able to see users near the location of the event they created. <br>
+- ***1.1.2.1*** User shall be able to register to the system. <br>
+- **1.1.2.2** Users that create events are called event creators. All users including the user that created the event shall be able to participate in events.<br>
+- **1.1.2.3**Users receive badges.<br/>
+    - **1.1.2.3.1** Users that participate in events shall be able to receive badges from event creators.<br/>
+    - **1.1.2.3.2** Users shall be able to receive badges from the system after participating number of events.<br/>
+    - **1.1.2.3.3** Users shall be able to receive badges from other users as ie. badges of being a kind or a good player.<br/>
+- ***1.1.2.4*** Users shall discover potential sports events of interest. <br>
+    - ***1.1.2.4.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
+    - ***1.1.2.4.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
+- ***1.1.2.5*** Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
+- ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by typing user name, user age, interests, location. <br>
+- ***1.1.2.7*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
+- ***1.1.2.6*** Users can customize the notifications. <br>
+- ***1.1.2.7*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
+- ***1.1.2.8*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
+- ***1.1.2.9*** Users shall be able to communicate through posts.<br/>
+- ***1.1.2.10*** Some users may simply be spectators and never play in events. These users shall still be able to discover, follow and attend events as spectators, receive notifications and recommendations. <br>
+- ***1.1.2.11*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
+- ***1.1.2.12*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
+- ***1.1.2.13*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
+- ***1.1.2.14*** Event creators shall define badges for their events. They shall be able to customize them. ??? <br>
+- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.16*** Event creators shall be able to see users near the location of the event they created. <br>
+- **1.1.2.17** Users shall be able to block other users. <br/>
+- **1.1.2.18** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
