@@ -24,7 +24,7 @@
    Type of work: Job sharing and documentation<br/>
 
 
-6. Task: Writing user profile, user types requirements and glossary for the keywords used in these requirements.<br/>
+6. Task: Writing user requirements and glossary for the keywords used in these requirements.<br/>
    Duration: 3,5 hours<br/>
    Type of work: Documentation<br/>
 
