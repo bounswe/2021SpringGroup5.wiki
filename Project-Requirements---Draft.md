@@ -37,7 +37,7 @@
 - ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
 - ***1.1.2.15*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
 - ***1.1.2.16*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-- ***1.1.2.17*** Event creators shall define badges for their events. They shall be able to customize them. ??? <br>
+- ***1.1.2.17*** Event creators shall define badges for their events. They shall be able to customize them.<br>
 - ***1.1.2.18*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - ***1.1.2.19*** Event creators shall be able to see users near the location of the event they created. <br>
 - **1.1.2.20** Users shall be able to block other users. <br/>
