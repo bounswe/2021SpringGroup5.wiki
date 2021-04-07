@@ -43,7 +43,6 @@
 - **1.1.2.20** Users shall be able to block other users. <br/>
 - **1.1.2.21** Users shall be able to report posts and other users.<br/>
 - **1.1.2.22** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
--
 ### 1.1.3 Sign Up <br>
 
 - ***1.1.3.1*** Users shall be able to sign up as a general user or event creator.
