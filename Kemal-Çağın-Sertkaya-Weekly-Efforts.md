@@ -28,3 +28,30 @@
   Duration: 30 min
 
   Type of work: Discussion and review of completed tasks
+
+## Week 2 (29.03.2021 - 05.03.2021)
+
+
+* Task: Team meeting for choosing the project
+
+  Duration: 60 min
+
+  Type of Work: Meeting
+
+* Task: Team meeting for requirement spesification
+
+  Duration: 60 min
+
+  Type of Work: Communication
+
+* Task: Team meeting for customer questions & and requirement spesification
+
+  Duration: 120 min
+
+  Type of Work: Communication
+
+* Task: Writing some user page requirements
+
+  Duration: 45 min
+
+  Type of Work: Communication
