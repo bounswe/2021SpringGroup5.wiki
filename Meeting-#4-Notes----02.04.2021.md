@@ -44,15 +44,15 @@ Title: Meeting #4 Notes 02.04.2021
 |Gozde Unver <br/> Ozan Kilic <br/> Kemal Cagin Sertkaya| Writing down user requirements|04.04.2021 at 20.00|
 |Muhammed Furkan Atasoy<br/> Zuhal Didem Aytac<br/> Mehmet Fatih Aksoy<br/> Umut Gun|Writing down system requirements|04.04.2021 at 20.00|
 |Berkay Bor<br/> Salih Bedirhan Eker<br/> Umut Gun|Writing down non-functional requirements|04.04.2021 at 20.00|
-|Gozde Unver| Writing down specific requirements for 3 different user types|04.04.2021 at 20.00|
+|Gozde Unver| Writing down requirements for user features|04.04.2021 at 20.00|
 |Ozan Kilic|Writing down user profile requirements|04.04.2021 at 20.00|
-|Kemal Cagin Sertkaya|Writing down  sign up and log in/out for user requirements|04.04.2021 at 20.00|
+|Kemal Cagin Sertkaya|Writing down sign in and sign up user requirements|04.04.2021 at 20.00|
 |Zuhal Didem Aytac| Sports constraints and Event Participation & Constraints for system requirements|04.04.2021 at 20.00|
 |Muhammed Furkan Atasoy|Notifications for system requirements|04.04.2021 at 20.00|
 |Mehmet Fatih Aksoy|Location Services for system requirements|04.04.2021 at 20.00|
 |Umut Gun|Search and Recommendation requirements for system requirements|04.04.2021 at 20.00|
 |Ozan Kilic<br/> Muhammed Furkan Atasoy|Discovering similar software systems and creating a comparison table|04.04.2021 at 20.00|
 |Everyone|Finding questions to ask to customers|04.04.2021 at 20.00|
-|Everyone|Writing definitions to keywords in glossary section|04.04.2021 at 20.00|
+|Everyone|Writing definitions to keywords in glossary section|08.04.2021 at 23.59|
 |Everyone|Creating issues required for this week's task|08.04.2021 at 23.59|
 
