@@ -34,7 +34,7 @@
    Type of work: Meeting, documentation<br/>
 
 
-8. Task: I created my personal wiki (page)[https://github.com/bounswe/2021SpringGroup5/wiki/G%C3%B6zde-%C3%9Cnver].<br/>
+8. Task: I created my personal wiki [page](https://github.com/bounswe/2021SpringGroup5/wiki/G%C3%B6zde-%C3%9Cnver).<br/>
    Duration: 10 min<br/>
    Type of work: Documentation<br/>
 
