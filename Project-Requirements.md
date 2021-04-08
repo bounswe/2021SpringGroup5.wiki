@@ -121,8 +121,8 @@ recommendations from the system.<br/>
 
 - ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
 - ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
-- ***1.2.3.1.3*** Events shall be shown to the users in a feed. <br>
-- ***1.2.3.1.4*** In the feed, the following information about the event shall be shown: <br>
+- ***1.2.3.1.3*** Events shall be shown to the users via the search functionality. (See 1.2.4) <br>
+- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
     - ***1.2.3.1.4.1*** event’s date <br>
     - ***1.2.3.1.4.2*** location <br>
     - ***1.2.3.1.4.3*** sport type <br>
