@@ -98,16 +98,25 @@ Type of work: Meeting and Discussion
 Duration: 30 mins <br/>
 Type of work: Documentation
 
+8. Task: Write Personal wiki page <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation
 
 ### Related Pages
 
 - [Meeting #5 Notes 04.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%235-Notes-04.04.2021)
 - [Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
-- REQUIREMENTS
+- [Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 
 ### Link to issues
 
-- FILL THIS
+- [#38](https://github.com/bounswe/2021SpringGroup5/issues/38)
+- [#32](https://github.com/bounswe/2021SpringGroup5/issues/32)
+- [#22](https://github.com/bounswe/2021SpringGroup5/issues/22)
+- [#21](https://github.com/bounswe/2021SpringGroup5/issues/21)
+- [#19](https://github.com/bounswe/2021SpringGroup5/issues/19)
+- [#52](https://github.com/bounswe/2021SpringGroup5/issues/52)
+- [#40](https://github.com/bounswe/2021SpringGroup5/issues/40)
 
 ### References
 
