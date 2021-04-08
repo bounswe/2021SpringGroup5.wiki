@@ -13,12 +13,12 @@ recommendations from the system.<br/>
 * **Report**: Users are able to report posts or other users when they post or write inappropriately. System administrators may punish these accounts.
 * **Follow**: A user can follow another users to be informed of the events they create.
 * **Verification mail**:
-* **Encrypted**:
+* **Encrypted**: Encryption is the process of encoding information. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext.
 * **SSL**:
-* **Direct message**:
+* **Direct message**: Private message channel or private communication channel between users.
 * **Notification**:
 * **GDPR**:
-* **KVKK**:
+* **KVKK**: The Turkish Data Protection Authority is a government organization in Turkey which provides the protection of personal data and works.
 * **SHA**:
 * **W3C Activity Stream**:
 * **Semantic tagging**:
@@ -198,9 +198,8 @@ recommendations from the system.<br/>
 
 ## 2.6. Performance <br>
 
-- ***2.6.1*** The system shall respond to 100 requests per second. ??? <br>
-- ***2.6.2*** Maximum response time shall be at most 500 ms. ??? <br>
+- ***2.6.1*** Performance details will be announced. <br>
 
 ## 2.7 Language <br>
 
-- to be continued ??? <br>
+- Details will be announced. <br>
