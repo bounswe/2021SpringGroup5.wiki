@@ -50,8 +50,14 @@
 
   Type of Work: Communication
 
-* Task: Writing some user page requirements
+* Task: Writing user requirements (sign-up and sign in) and adding some definitions to the glossory.
 
   Duration: 45 min
 
-  Type of Work: Communication
+  Type of Work: Documentation
+
+* Task: Creating personal wiki page
+
+  Duration: 10 min
+
+  Type of Work: Documentation
