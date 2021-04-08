@@ -43,7 +43,7 @@ recommendations from the system.<br/>
 
 - ***1.1.2.1*** User shall be able to register to the system. <br>
 - **1.1.2.2** Users that create events are called event creators. All users including the user that created the event shall be able to participate in events.<br>
-- **1.1.2.3** Users receive badges.<br/>
+- **1.1.2.3** Users shall receive badges. Users shall be able to customize badges.<br/>
     - **1.1.2.3.1** Users that participate in events shall be able to receive badges from event creators.<br/>
     - **1.1.2.3.2** Users shall be able to receive badges from the system after participating number of events.<br/>
     - **1.1.2.3.3** Users shall be able to receive badges from other users that participated in the same event. These badges might be 
@@ -63,12 +63,11 @@ recommendations from the system.<br/>
 - ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
 - ***1.1.2.15*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
 - ***1.1.2.16*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-- ***1.1.2.17*** Event creators shall define badges for their events. They shall be able to customize them.<br>
-- ***1.1.2.18*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- ***1.1.2.19*** Event creators shall be able to see users near the location of the event they created. <br>
-- **1.1.2.20** Users shall be able to block other users. <br/>
-- **1.1.2.21** Users shall be able to report posts and other users.<br/>
-- **1.1.2.22** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- ***1.1.2.17*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.18*** Event creators shall be able to see users near the location of the event they created. <br>
+- **1.1.2.19** Users shall be able to block other users. <br/>
+- **1.1.2.20** Users shall be able to report posts and other users.<br/>
+- **1.1.2.21** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
