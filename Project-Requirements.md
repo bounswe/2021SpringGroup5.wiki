@@ -132,6 +132,7 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
     - ***1.2.3.1.4.8*** fee ??? <br>
     - ***1.2.3.1.4.9*** caption of the event <br>
+- ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 
 ### 1.2.4 Search
 
