@@ -26,11 +26,11 @@ Title: Meeting #4 Notes 02.04.2021
     * User requirements group: Gozde Unver, Ozan Kilic, Kemal Cagin Sertkaya
     * System Requirements group: Muhammed Furkan Atasoy, Zuhal Didem Aytac, Mehmet Fatih Aksoy, Umut Gun
     * Non-functional Requirements group: Berkay Bor, Salih Bedirhan Eker, Umut Gun
-* Ozan Kilic and Muhammed Furkan Atasoy will explore some similar software systems and create a table that states common and <br/>
+* Ozan Kilic and Muhammed Furkan Atasoy will explore some similar software systems and create a table that states common and
   different features between them and our project.
 * We will create a glossary section to our requirements page explaining some keywords we use in requirement definitions. <br/>
   Each subgroup will add their keywords and definitions to this section.
-* We decided to have a meeting on 04.04.2021 at 20.00 to review what we will have done so that we can ask customer questions<br/>
+* We decided to have a meeting on 04.04.2021 at 20.00 to review what we will have done so that we can ask customer questions
   to TAs next day, thus all the main tasks must be completed by sunday.
 * During the meeting Ozan Kilic opened voice channels and Berkay Bor opened text channels for subgroups.
 * Subgroups also split some tasks within themselves.
