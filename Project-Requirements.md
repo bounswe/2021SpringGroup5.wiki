@@ -22,6 +22,8 @@ recommendations from the system.<br/>
 * **SHA**:
 * **W3C Activity Stream**:
 * **Semantic tagging**:
+* **Profile page**: A page accessible to the public, which provides personal information about the user
+* **Badge: An emblem given to the user from other user.
 
 # 1.Functional Requirements
 
