@@ -6,7 +6,7 @@
 * **Spectator**: Users that don't play in events but like to participate as a spectator and follow events, receive notifications and
 recommendations from the system.<br/>
 * **Wikidata**:
-* **Badge**: Rewards received by users from other users, system or event creator.
+* **Badge**: An emblem received by users from other users, system or event creator.
 * **Notification**: Remarks/messages about the application that users receive automatically. They can happen when the user is both in or out of the application. 
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
 * **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
@@ -22,8 +22,7 @@ recommendations from the system.<br/>
 * **SHA**:
 * **W3C Activity Stream**:
 * **Semantic tagging**:
-* **Profile page**: A page accessible to the public, which provides personal information about the user
-* **Badge: An emblem given to the user from other user.
+* **Profile page**: A page accessible to the public, which provides personal information about the user.
 
 # 1.Functional Requirements
 
