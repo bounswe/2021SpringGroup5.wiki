@@ -104,8 +104,9 @@ recommendations from the system.<br/>
 - ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in and specify their skill levels <br>
 
 ***1.2.1.2*** ***Sign In*** <br>
-- ***1.2.1.2.1*** Sign In shall require a phone number, and password.
-- ***1.2.1.2.2*** System shall block users who entered password wrong 3 consecutive times. What happens ???
+- ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
+- ***1.2.1.2.2*** System shall block users who entered password wrong 3 consecutive times and shall ask the user to reset their password using their verified e-mail address.
+- ***1.2.1.2.3*** System shall provide reset password functionality using the verified e-mail address
 
 ### 1.2.2 Sports Constraints <br>
 
