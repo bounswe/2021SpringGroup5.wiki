@@ -19,6 +19,7 @@
 
 ### 💻 Project
 -  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
+-  [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
 
 ### 🧪 Research
 
