@@ -150,7 +150,9 @@ recommendations from the system.<br/>
 
 - ***1.2.5.1*** Event creators should recommend their events to users <br>
 - ***1.2.5.2*** Event creators should invite users <br>
-1.2.5.2 By Systems <br>
+
+***1.2.5.2 By Systems*** <br>
+
 - ***1.2.5.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
 
 ### 1.2.6 Notifications <br>
@@ -181,7 +183,6 @@ recommendations from the system.<br/>
 
 - ***2.2.1*** The system shall have a web application. <br>
 - ***2.2.2*** The system shall have an android application. <br>
-- ***2.2.3*** Direct messaging feature implemented between different user types shall be in real-time. ??? <br>
 
 ## 2.3. Privacy <br>
 
@@ -191,7 +192,7 @@ recommendations from the system.<br/>
 
 ## 2.4. Deployment <br>
 
-- Deployement details will be announced. <br>
+- Deployment details will be announced. <br>
 
 ## 2.5. Protocol <br>
 
