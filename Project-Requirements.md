@@ -72,11 +72,10 @@ recommendations from the system.<br/>
 
 ### 1.1.3 Sign Up <br>
 
-- ***1.1.3.1*** Users shall be able to sign up as a general user or event creator.
-- ***1.1.3.2*** Users should input their name, surname, email, username and password. 
-- ***1.1.3.3*** Users shall be able to sign up with their social accounts (Google, Facebook etc.)
-- ***1.1.3.4*** Users should accept the terms & conditions.
-- ***1.1.3.5*** After successful sign up, users will be able to provide detailed information such as age, gender, location, favourite sports etc. on their profile page.
+- ***1.1.3.1*** Users should input their name, surname, email, username and password. 
+- ***1.1.3.2*** Users shall be able to sign up with their social accounts (Google, Facebook etc.)
+- ***1.1.3.3*** Users should accept the terms & conditions.
+- ***1.1.3.4*** After successful sign up, users will be able to provide detailed information such as age, gender, location, favourite sports etc. on their profile page.
 
 
 ### 1.1.4 Sign In <br>
