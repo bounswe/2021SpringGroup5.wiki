@@ -15,7 +15,7 @@
 
 
 4. Task: Writing down report of the meeting we had on 02.04.2021<br/>
-   Duration: 1,5 hour<br/>
+   Duration: 1,5 hours<br/>
    Type of work: Documentation<br/>
 
 
@@ -33,17 +33,20 @@
    Duration: 2 hours<br/>
    Type of work: Meeting, documentation<br/>
 
+
 8. Task: I created my personal wiki page.<br/>
    Duration: 5 min<br/>
    Type of work: Documentation<br/>
+
 
 9. Task: I created 25 issues<br/>
    Duration: 30 min<br/>
    Type of work: Task assigning<br/>
 
+
 10.Task: I added the links to the requirements and customer questions wiki pages to the sidebar and added the glossary to the
 top of the requirement page. I deleted the glossary wiki page.<br/>
-   Duration: 10 min br/>
+   Duration: 10 min <br/>
    Type of work: Design <br/>
 
 # References 
