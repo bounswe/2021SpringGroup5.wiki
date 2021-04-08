@@ -186,11 +186,11 @@ recommendations from the system.<br/>
 
 - ***2.3.1*** The system shall respect the user privacy laws. <br>
 - ***2.3.2*** System shall provide notifications about user feeds and updates on projects and events. <br>
-- ***2.3.3*** GDPR and KVKK, encryption, hash sha ??? <br>
+- ***2.3.3*** System shall follow rules defined by GPDR and KVKK. <br>
 
 ## 2.4. Deployment <br>
 
-- to be continued ??? <br>
+- Deployement details will be announced. <br>
 
 ## 2.5. Protocol <br>
 
@@ -199,8 +199,8 @@ recommendations from the system.<br/>
 
 ## 2.6. Performance <br>
 
-- ***2.6.1*** Performance details will be announced. <br>
+- Performance details will be announced. <br>
 
 ## 2.7 Language <br>
 
-- Details will be announced. <br>
+- Language details will be announced. <br>
