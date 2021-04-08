@@ -43,7 +43,7 @@ recommendations from the system.<br/>
 
 ### 1.1.2 Users <br>
 
-- ***1.1.2.1*** User shall be able to register to the system. <br>
+- ***1.1.2.1*** User shall sign up to the system. <br>
 - **1.1.2.2** Users that create events are called event creators. All users including the user that created the event shall be able to participate in events.<br>
 - **1.1.2.3** Users shall receive badges. Users shall be able to customize badges.<br/>
     - **1.1.2.3.1** Users that participate in events shall be able to receive badges from event creators.<br/>
