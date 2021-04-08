@@ -44,10 +44,10 @@
    Type of work: Task assigning<br/>
 
 
-10.Task: I added the links to the requirements and customer questions wiki pages to the sidebar and added the glossary to the
+10. Task: I added the links to the requirements and customer questions wiki pages to the sidebar and added the glossary to the
 top of the requirement page. I deleted the glossary wiki page.<br/>
-   Duration: 10 min <br/>
-   Type of work: Design <br/>
+    Duration: 10 min <br/>
+    Type of work: Design <br/>
 
 # References 
 ## Repositories that I inspected
