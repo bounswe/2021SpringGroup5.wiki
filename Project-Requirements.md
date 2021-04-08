@@ -93,9 +93,9 @@ recommendations from the system.<br/>
 
 ***1.2.1.1* *Sign Up*** <br>
 
-- ***1.2.1.1.1*** Sign up shall require the user to enter their phone number. <br>
-- ***1.2.1.1.2*** The phone number shall be non-registered before <br>
-- ***1.2.1.1.3*** Phone number shall be verified via an SMS code. <br>
+- ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address. <br>
+- ***1.2.1.1.2*** The e-mail address shall be non-registered before <br>
+- ***1.2.1.1.3*** E-mail shall be verified via a code. <br>
 - ***1.2.1.1.4*** After successful sign up, the system shall go on the next step after the user agrees the terms & conditions contracts and specify a password and a username. <br>
 - ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
 - ***1.2.1.1.6*** The username shall be non-taken <br>
