@@ -10,6 +10,7 @@ recommendations from the system.<br/>
 * **Notification**: Recommendation remarks that users receive while they are not in the application.
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
 * **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
+* **Report**: Users are able to report posts or other users when they post or write inappropriately. System administrators may punish these accounts.
 * **Follow**: A user can follow another users to be informed of the events they create.
 * **Verification mail**:
 * **Encrypted**:
@@ -38,6 +39,7 @@ recommendations from the system.<br/>
 - ***1.1.1.7*** Users who created an event before shall be able to show the events they previously created. <br>
 - ***1.1.1.8*** Users shall be able to change the informations given at sign in. <br>
 - ***1.1.1.9*** Coming events the user created or will be participated shall be seen on the profile page. <br>
+- **1.1.1.10** Users shall be able to show their nationality/country information.<br/>
 
 ### 1.1.2 Users <br>
 
