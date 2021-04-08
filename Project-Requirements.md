@@ -1,13 +1,13 @@
 # Glossary
 * **Subscription**:
-* **Applicants to an event**: Users who want to be participants to an event as players. They may or may not be chosen as participants to the event by the event creator.
+* **Applicants to an event**: Users who want to be participants to an event as players thus they apply to the event post. They may or may not be chosen as participants to the event by the event creator.
 * **Event Creator**: User that creates sports events on the application so that users can apply to that event.
 * **Event**:
 * **Spectator**: Users that don't play in events but like to participate as a spectator and follow events, receive notifications and
 recommendations from the system.<br/>
 * **Wikidata**:
 * **Badge**: Rewards received by users from other users, system or event creator.
-* **Notification**: 
+* **Notification**: Recommendation remarks that users receive while they are not in the application.
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
 * **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
 * **Follow**: A user can follow another users to be informed of the events they create.
