@@ -1,5 +1,5 @@
 # Weekly effort (30.03.2021 - 08.04.2021)
-1. Task: Team meeting to decide the project<br/>
+1. Task: Team meeting to decide the project. We discussed the projects and made a poll to decide our list of choices.<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and deciding the project<br/>
 
@@ -24,7 +24,7 @@
    Type of work: Job sharing and documentation<br/>
 
 
-6. Task: Writing user requirements and glossary for the keywords used in these requirements.<br/>
+6. Task: Writing user requirements (section 1.1.2 in the requirements [page](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)) and definition of 9 keywords (applicants to an event, event creator, spectator, badge, notification, recommendation, blocking, report, follow) used in these requirements to the glossary.<br/>
    Duration: 3,5 hours<br/>
    Type of work: Documentation<br/>
 
@@ -35,7 +35,7 @@
 
 
 8. Task: I created my personal wiki page.<br/>
-   Duration: 5 min<br/>
+   Duration: 10 min<br/>
    Type of work: Documentation<br/>
 
 
