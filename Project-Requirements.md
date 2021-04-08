@@ -21,7 +21,6 @@ recommendations from the system.<br/>
 * **KVKK**:
 * **SHA**:
 * **W3C Activity Stream**:
-* **Subscription**:
 * **Semantic tagging**:
 
 # 1.Functional Requirements
