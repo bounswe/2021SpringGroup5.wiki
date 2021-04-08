@@ -14,12 +14,12 @@ recommendations from the system.<br/>
 * **Follow**: A user can follow another users to be informed of the events they create.
 * **Verification mail**:
 * **Encrypted**: Encryption is the process of encoding information. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext.
-* **SSL**:
+* **SSL**: is Secure Sockets Layer which is a protocol for establishing authenticated and encrypted links between networked computers.
 * **Direct message**: Private message channel or private communication channel between users.
 * **Notification**:
-* **GDPR**:
+* **GDPR**: is General Data Protection Regulation which is a regulation in EU law on data protection and privacy in the European Union and the European Economic Area.
 * **KVKK**: The Turkish Data Protection Authority is a government organization in Turkey which provides the protection of personal data and works.
-* **SHA**:
+* **SHA**: is Secure Hash Algorithm which is a cryptographic hash function which takes an input and produces a 160-bit (20-byte) hash value.  
 * **W3C Activity Stream**:
 * **Semantic tagging**:
 * **Profile page**: A page accessible to the public, which provides personal information about the user.
