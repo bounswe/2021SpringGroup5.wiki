@@ -17,6 +17,9 @@
 - [Meeting #5 Notes - 04.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%235-Notes-04.04.2021)
 - [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 
+### 💻 Project
+-  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
+
 ### 🧪 Research
 
 - [Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
