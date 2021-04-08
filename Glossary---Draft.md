@@ -11,3 +11,8 @@ recommendations from the system.<br/>
 * Recommendation: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
 * Blocking: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
 * Follow: A user can follow another users to be informed of the events they create.
+* Sign in:
+* Sign up:
+* User:
+* Profil page:
+* Username:
