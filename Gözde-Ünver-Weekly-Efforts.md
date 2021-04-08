@@ -24,7 +24,7 @@
    Type of work: Job sharing and documentation<br/>
 
 
-6. Task: Writing user requirements (section 1.1.2 in the requirements [page](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)), one user profile requirement (1.1.1.10) and definition of 9 keywords (applicants to an event, event creator, spectator, badge, notification, recommendation, blocking, report, follow) used in the user requirements to the glossary. I removed 1 availability requirement in section 2.2 because it was no longer relevant to our project according to the customer answers.<br/>
+6. Task: I wrote user requirements (section 1.1.2 in the requirements [page](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)), one user profile requirement (1.1.1.10) and definition of 9 keywords (applicants to an event, event creator, spectator, badge, notification, recommendation, blocking, report, follow) used in the user requirements to the glossary. I removed 1 availability requirement in section 2.2 because it was no longer relevant to our project according to the customer answers.<br/>
    Duration: 4 hours<br/>
    Type of work: Documentation<br/>
 
