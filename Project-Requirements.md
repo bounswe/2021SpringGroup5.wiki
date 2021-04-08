@@ -7,7 +7,7 @@
 recommendations from the system.<br/>
 * **Wikidata**:
 * **Badge**: Rewards received by users from other users, system or event creator.
-* **Notification**: Recommendation remarks that users receive while they are not in the application.
+* **Notification**: Remarks/messages about the application that users receive automatically. They can happen when the user is both in or out of the application. 
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
 * **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
 * **Report**: Users are able to report posts or other users when they post or write inappropriately. System administrators may punish these accounts.
