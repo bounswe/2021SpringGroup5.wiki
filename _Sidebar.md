@@ -8,6 +8,7 @@
 - [Gözde Ünver](https://github.com/bounswe/2021SpringGroup5/wiki/G%C3%B6zde-%C3%9Cnver)
 - [Zuhal Didem Aytaç](https://github.com/bounswe/2021SpringGroup5/wiki/Zuhal-Didem-Ayta%C3%A7)
 - [Ozan Kılıç](https://github.com/bounswe/2021SpringGroup5/wiki/Ozan-K%C4%B1l%C4%B1%C3%A7)
+- [Berkay Bör](https://github.com/bounswe/2021SpringGroup5/wiki/Berkay-B%C3%B6r)
 
 ### 📔 Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
