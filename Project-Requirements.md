@@ -146,11 +146,6 @@ recommendations from the system.<br/>
 
 ### 1.2.5 Recommendation <br>
 
-***1.2.5.1 By User*** ??? <br>
-
-- ***1.2.5.1*** Event creators should recommend their events to users <br>
-- ***1.2.5.2*** Event creators should invite users <br>
-
 ***1.2.5.2 By Systems*** <br>
 
 - ***1.2.5.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
