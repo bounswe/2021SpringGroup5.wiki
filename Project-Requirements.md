@@ -2,7 +2,7 @@
 * **Subscription**:
 * **Applicants to an event**: Users who want to be participants to an event as players thus they apply to the event post. They may or may not be chosen as participants to the event by the event creator.
 * **Event Creator**: User that creates sports events on the application so that users can apply to that event.
-* **Event**:
+* **Event**: An amateur sport incident, created on the platform by an event-creator that has a specified time&location
 * **Spectator**: Users that don't play in events but like to participate as a spectator and follow events, receive notifications and
 recommendations from the system.<br/>
 * **Wikidata**:
