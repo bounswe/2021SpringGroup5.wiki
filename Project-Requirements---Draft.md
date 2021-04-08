@@ -4,14 +4,15 @@
 
 ### 1.1.1 User profile <br>
 
-- ***1.1.1.1*** Every user shall have a profile page <br>
-- ***1.1.1.2*** All users shall be able to make selected information private or public. These information are : ??? <br>
-- ***1.1.1.3*** All users shall be able to add profile picture. There is a default profile picture. <br>
-- ***1.1.1.4*** Active users shall be able to show or hide badges that other users sent to them. <br>
-- ***1.1.1.5*** Active users shall be able to show their interested sports. <br>
-- ***1.1.1.6*** Active users shall be able to show the events they previously joined. <br>
-- ***1.1.1.7*** Event creators shall be able to show the events they previously created. <br>
-- ***1.1.1.8*** All users shall be able to change the informations given at sign in. <br>
+- ***1.1.1.1*** Users shall have a profile page. <br>
+- ***1.1.1.2*** Users shall be able to make selected information private or public. These information are all informations other than name and profile picture. <br>
+- ***1.1.1.3*** Users shall be able to add profile picture. There is a default profile picture. <br>
+- ***1.1.1.4*** Users shall be able to show or hide badges that other users sent to them. <br>
+- ***1.1.1.5*** Users shall be able to show their interested sports. <br>
+- ***1.1.1.6*** Users shall be able to show the events they previously joined. <br>
+- ***1.1.1.7*** Users who created an event before shall be able to show the events they previously created. <br>
+- ***1.1.1.8*** Users shall be able to change the informations given at sign in. <br>
+- ***1.1.1.9*** Coming events the user created or will be participated shall be seen on the profile page. <br>
 
 ### 1.1.2 Users <br>
 
