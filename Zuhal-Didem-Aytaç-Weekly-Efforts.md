@@ -1,4 +1,4 @@
-## Week 1 (22.03.2021 - 28.03.2021)
+## Sprint 1 (22.03.2021 - 28.03.2021)
 ### Completed Tasks 
 
 * Task: First team meeting <br/>
@@ -55,7 +55,7 @@
 * [Developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [Interesting Spotify repository](https://github.com/khanhas/Spicetify)
 
-## Week 2 (29.03.2021 - 04.04.2021)
+## Sprint 2 (29.03.2021 - 08.04.2021)
 ### Completed Tasks 
 
 * Task: Team meeting #3 (on deciding the project) <br/>
@@ -86,9 +86,19 @@
   Duration: 1.5 hours <br/>
   Type of work: Documentation <br/>
 
+* Task: Creating a personal Wiki page [issue#47](https://github.com/bounswe/2021SpringGroup5/issues/47) <br/>
+  Duration: 45 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: Rearranging requirements and glossary according to customer meeting outputs [issue#35](https://github.com/bounswe/2021SpringGroup5/issues/35) [issue#37](https://github.com/bounswe/2021SpringGroup5/issues/37) <br/>
+  Duration: 45 minutes <br/>
+  Type of work: Documentation <br/>
 
 * Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
   Duration: 20 minutes <br/>
   Type of Work: Documentation <br/>
 
-
+### Related Wiki Pages
+* [My personal Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Zuhal-Didem-Ayta%C3%A7)
+* [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
+* [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
