@@ -5,7 +5,7 @@ I am Computer Engineering student at Boğaziçi University. I am interested in a
 # Languages
 
 * C++
-* Pyhton
+* Python
 * Java
 
 # Contact
