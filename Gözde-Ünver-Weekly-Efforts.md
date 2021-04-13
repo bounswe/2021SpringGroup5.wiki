@@ -1,4 +1,15 @@
-# Weekly effort (30.03.2021 - 08.04.2021)
+<details>
+<summary>Weekly effort (13.04.2021 - 20.04.2021)</summary>
+
+1. Task: We had a team meeting about how we should create scenarios and mock-ups. We came up with questions to ask our TA about the project.<br>
+   Duration: 2 hours<br>
+   Type of work: Team meeting<br>
+</details>
+
+
+<details>
+<summary>Weekly effort (30.03.2021 - 08.04.2021)</summary>
+
 1. Task: Team meeting to decide the project. We discussed the projects and made a poll to decide our list of choices.<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and deciding the project<br/>
@@ -14,7 +25,7 @@
    Type of work: Discussion<br/>
 
 
-4. Task: Writing down report of the meeting we had on 02.04.2021<br/>
+4. Task: Writing down report of the meeting we had on [02.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%234-Notes----02.04.2021)<br/>
    Duration: 1,5 hours<br/>
    Type of work: Documentation<br/>
 
@@ -54,9 +65,12 @@ top of the requirement page. I deleted the glossary wiki page.<br/>
 1. [Catch2](https://github.com/catchorg/Catch2/labels)
 
 
-***
+</details>
 
-# Weekly effort (22.03.2021 - 29.03.2021)
+
+<details>
+<summary>Weekly effort (22.03.2021 - 29.03.2021)</summary>
+
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and job sharing<br/>
@@ -136,6 +150,6 @@ with appropriate colors and descriptions to use them in issue descriptions<br/>
 * [public-apis](https://github.com/public-apis/public-apis)
 * [awesome](https://github.com/sindresorhus/awesome)
 
-
+</detail>
 
 
