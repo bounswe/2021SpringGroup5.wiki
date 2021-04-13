@@ -124,3 +124,22 @@ Type of work: Documentation
 - [https://www.linkedin.com/company/chember](https://www.linkedin.com/company/chember/?originalSubdomain=tr)
 </details>
 
+<details>
+<summary><b>Week 3 (09.04.2021 - 16.04.2021)</b></summary>
+
+
+1. Task: Team meeting <br/>
+Duration: 2 hour <br/>
+Type of work: Meeting and Discussion
+
+### Related Pages
+
+-
+
+### Link to issues
+
+-
+
+### References
+
+-
