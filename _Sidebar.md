@@ -13,6 +13,7 @@
 - [Kemal Çağın Sertkaya](https://github.com/bounswe/2021SpringGroup5/wiki/Kemal-%C3%87a%C4%9F%C4%B1n-Sertkaya)
 - [Umut Gün](https://github.com/bounswe/2021SpringGroup5/wiki/Umut-G%C3%BCn)
 - [Salih Bedirhan Eker](https://github.com/bounswe/2021SpringGroup5/wiki/Salih-Bedirhan-Eker)
+- [Mehmet Fatih Aksoy](https://github.com/bounswe/2021SpringGroup5/wiki/Mehmet-Fatih-Aksoy)
 
 ### 📔 Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
