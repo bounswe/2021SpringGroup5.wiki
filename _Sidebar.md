@@ -15,6 +15,12 @@
 - [Salih Bedirhan Eker](https://github.com/bounswe/2021SpringGroup5/wiki/Salih-Bedirhan-Eker)
 - [Mehmet Fatih Aksoy](https://github.com/bounswe/2021SpringGroup5/wiki/Mehmet-Fatih-Aksoy)
 
+### 💻 Project
+-  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
+-  [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
+-  Scenarios & Mockups
+   * [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3)
+
 ### 📔 Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
 - [Meeting #2 Notes - 28.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
@@ -22,10 +28,6 @@
 - [Meeting #4 Notes - 02.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%234-Notes----02.04.2021)
 - [Meeting #5 Notes - 04.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%235-Notes-04.04.2021)
 - [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
-
-### 💻 Project
--  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
--  [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
 
 ### 🧪 Research
 
