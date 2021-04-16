@@ -38,7 +38,7 @@ recommendations from the system.<br/>
 - ***1.1.1.7*** Users who created an event before shall be able to show the events they previously created. <br>
 - ***1.1.1.8*** Users shall be able to change the informations given at sign in. <br>
 - ***1.1.1.9*** Coming events the user created or will be participated shall be seen on the profile page. <br>
-- **1.1.1.10** Users shall be able to show their nationality/country information.<br/>
+- **1.1.1.10** Users shall be able to show their nationality/country/location information.<br/>
 
 ### 1.1.2 Users <br>
 
@@ -132,6 +132,7 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
     - ***1.2.3.1.4.8*** fee ??? <br>
     - ***1.2.3.1.4.9*** caption of the event <br>
+    - **1.2.3.1.4.10 comment section** <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 - **1.2.3.1.6 There shall be section on the event posts where users can interact via commenting.** 
 
@@ -148,7 +149,11 @@ recommendations from the system.<br/>
 
 ***1.2.4.2*** ***Game/Event*** <br>
 
-- 1.2.4.2.1 The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+- **1.2.4.2.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+- **1.2.4.2.2 Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.**
+- **1.2.4.2.3** If a location information in an event search is not specifically stated, then user's location information in his profile is used thus events that will take place near the user's location will be listed as a feed.**
+- ***1.2.4.2.4 Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.** <br>
+- ***1.2.4.2.5 Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee)** <br>
 
 **1.2.4.3 Sports equipments**
 
@@ -170,11 +175,6 @@ recommendations from the system.<br/>
 
 - ***1.2.7.1*** Users shall be able to see sports events near a specified region by searching. <br>
 - ***1.2.7.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
-
-### 1.2.9 Filtering ??? <br>
-
-- ***1.2.8.1*** Event feed should be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event <br>
-- ***1.2.8.2*** Default feed sorting should be changeable by the user to different options (such as but not limited to: nearest location, nearest date or increasing fee) <br>
 
 # 2.Non-Functional Requirements <br>
 
