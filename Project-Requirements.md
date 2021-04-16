@@ -117,7 +117,7 @@ recommendations from the system.<br/>
     - ***1.2.2.2.3*** equipment requirement <br>
     - ***1.2.2.2.4*** special location requirement <br>
 
-### 1.2.3 Events <br>
+### 1.2.3 Event posts <br>
 
 - ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
 - ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
@@ -133,10 +133,11 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.8*** fee ??? <br>
     - ***1.2.3.1.4.9*** caption of the event <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
+- **1.2.3.1.6 There shall be section on the event posts where users can interact via commenting.** 
 
 ### **1.2.4 Sports equipment posts**
 
-- **1.2.4.1 In the posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested. **
+- **1.2.4.1 In the posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.**
 - **1.2.4.2 The posts about sports equipments shall contain a link to a site. When the link is clicked, a new page to the site shall open.**
 
 ### 1.2.5 Search
@@ -149,9 +150,9 @@ recommendations from the system.<br/>
 
 - 1.2.4.2.1 The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
 
-**1.2.4.3 Sports equipments
+**1.2.4.3 Sports equipments**
 
-- 1.2.4.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
+- **1.2.4.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
 
 ### 1.2.6 Recommendation <br>
 
