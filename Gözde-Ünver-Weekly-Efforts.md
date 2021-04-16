@@ -14,6 +14,11 @@
    Duration: 40 mins<br>
    Type of work: Requirement elicitation and updating.
 
+4. Task: Berkay and I had a meeting to write [scenario 1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)<br>
+   Duration: 1 hour<br>
+   Type of work: Scenario creation, documentation, meeting <br>
+
+
 </details>
 
 
