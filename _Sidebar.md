@@ -19,7 +19,7 @@
 -  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 -  [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
 -  Scenarios & Mockups
-   * [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3)
+   * [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
 
 ### 📔 Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
