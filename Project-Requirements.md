@@ -55,22 +55,23 @@ recommendations from the system.<br/>
     - ***1.1.2.4.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
 - ***1.1.2.5*** Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
 - ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by searching a user name, user age, interests, location. <br>
-- **1.1.2.7** Users shall be able to search sports equipments. Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
-- ***1.1.2.8*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
-- ***1.1.2.9*** Users can customize the notifications. <br>
-- ***1.1.2.10*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-- ***1.1.2.11*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
-- ***1.1.2.12*** Users shall be able to communicate through posts.<br/>
-- ***1.1.2.13*** Some users may simply be spectators and never play in events. These users shall still be able to discover, follow and attend events as spectators, receive notifications and recommendations. <br>
-- ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
-- ***1.1.2.15*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
-- ***1.1.2.16*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-- ***1.1.2.17*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- ***1.1.2.18*** Event creators shall be able to see users near the location of the event they created. <br>
-- **1.1.2.19 Event creators shall be able to create an event that will happen on the same day and at the same hour every day of a week for a specified amount of weeks at a time.**
-- **1.1.2.20** Users shall be able to block other users. <br/>
-- **1.1.2.21** Users shall be able to report posts and other users.<br/>
-- **1.1.2.22** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- **1.1.2.7** Users shall be able to search sports equipments. 
+- **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
+- ***1.1.2.9*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
+- ***1.1.2.10*** Users can customize the notifications. <br>
+- ***1.1.2.11*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
+- ***1.1.2.13*** Users shall be able to communicate through posts.<br/>
+- ***1.1.2.14*** Some users may simply be spectators and never play in events. These users shall still be able to discover, follow and attend events as spectators, receive notifications and recommendations. <br>
+- ***1.1.2.15*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
+- ***1.1.2.16*** Event creators shall inform both the accepted and rejected applicants about the result of the selection. <br>
+- ***1.1.2.17*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
+- ***1.1.2.18*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.19*** Event creators shall be able to see users near the location of the event they created. <br>
+- **1.1.2.20 Event creators shall be able to create an event that will happen on the same day and at the same hour every day of a week for a specified amount of weeks at a time.**
+- **1.1.2.21** Users shall be able to block other users. <br/>
+- **1.1.2.22** Users shall be able to report posts and other users.<br/>
+- **1.1.2.23** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
