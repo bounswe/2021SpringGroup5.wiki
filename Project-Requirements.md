@@ -143,38 +143,38 @@ recommendations from the system.<br/>
 
 ### 1.2.5 Search
 
-***1.2.4.1*** ***User*** <br>
+***1.2.5.1*** ***User*** <br>
 
-- ***1.2.4.1.1*** The system shall allow users to be able to search for other users according to the sports that the user is interested in, user ages, genders, attended event counts and user rates. <br>
+- ***1.2.5.1.1*** The system shall allow users to be able to search for other users according to the sports that the user is interested in, user ages, genders, attended event counts and user rates. <br>
 
-***1.2.4.2*** ***Game/Event*** <br>
+***1.2.5.2*** ***Game/Event*** <br>
 
-- **1.2.4.2.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
-- **1.2.4.2.2 Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.**
-- **1.2.4.2.3** If a location information in an event search is not specifically stated, then user's location information in his profile is used thus events that will take place near the user's location will be listed as a feed.**
-- ***1.2.4.2.4 Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.** <br>
-- ***1.2.4.2.5 Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee)** <br>
+- **1.2.5.2.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+- **1.2.5.2.2 Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.**
+- **1.2.5.2.3** If a location information in an event search is not specifically stated, then user's location information in his profile is used thus events that will take place near the user's location will be listed as a feed.**
+- ***1.2.5.2.4 Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.** <br>
+- ***1.2.5.2.5 Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee)** <br>
 
-**1.2.4.3 Sports equipments**
+**1.2.5.3 Sports equipments**
 
-- **1.2.4.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
+- **1.2.5.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
 
 ### 1.2.6 Recommendation <br>
 
-***1.2.5.2 By Systems*** <br>
+***1.2.6.2 By Systems*** <br>
 
-- ***1.2.5.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
+- ***1.2.6.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
 
 ### 1.2.7 Notifications <br>
 
-- ***1.2.6.1*** People who are selected and not selected for an event shall be notified by the event creator. <br>
-- ***1.2.6.2*** People shall be notified about system recommendation (events, people, sports related content) <br>
-- ***1.2.6.3*** Users shall be able to customize the type of notifications they will receive. <br>
+- ***1.2.7.1*** People who are selected and not selected for an event shall be notified by the event creator. <br>
+- ***1.2.7.2*** People shall be notified about system recommendation (events, people, sports related content) <br>
+- ***1.2.7.3*** Users shall be able to customize the type of notifications they will receive. <br>
 
 ### 1.2.8 Location Services <br>
 
-- ***1.2.7.1*** Users shall be able to see sports events near a specified region by searching. <br>
-- ***1.2.7.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
+- ***1.2.8.1*** Users shall be able to see sports events near a specified region by searching. <br>
+- ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
 
 # 2.Non-Functional Requirements <br>
 
