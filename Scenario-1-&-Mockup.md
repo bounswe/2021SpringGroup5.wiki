@@ -1,9 +1,10 @@
+# Kadir Hallederoğlu
 ![](https://images-ext-2.discordapp.net/external/Ggs0MGUkvsjMlz0ewa0Sy2uO0FFdH5-X8zTuacGfVIc/https/images.bursadabugun.com/haber/2020/06/12/1300525-uzm-dr-rodoplu-kendini-kotu-hisseden-kisiye-hali-saha-maci-icin-israrci-olmayin-5ee31795d0b3e.jpg)
 
 ### Persona
 - Kadir Hallederoğlu
 - 40 years old, male
-- Astroturf
+- Astroturf and a fotball shop owner in Ataşehir/İstanbul
 - Very ambitious, greedy
 
 ### User Story
