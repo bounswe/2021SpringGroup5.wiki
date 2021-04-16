@@ -1,11 +1,48 @@
+![](https://images-ext-2.discordapp.net/external/Ggs0MGUkvsjMlz0ewa0Sy2uO0FFdH5-X8zTuacGfVIc/https/images.bursadabugun.com/haber/2020/06/12/1300525-uzm-dr-rodoplu-kendini-kotu-hisseden-kisiye-hali-saha-maci-icin-israrci-olmayin-5ee31795d0b3e.jpg)
+
 ### Persona
+- Kadir Hallederoğlu
+- 40 years old, male
+- Astroturf
+- Very ambitious, greedy
 
 ### User Story
+Kadir Hallederoğlu is a 40 year old astroturf. He owns a sentetic football field called "Yeşil Halı Saha" and near the fields there is a shop that sport equipments are sold. There is a website of this shop where people can also buy equipments online. This place resides in Ataşehir/İstanbul. Kadir is very ambitious to promote his business. He discovered this web site and wants to create an account so that users in this application can see and visit his field and maybe also buy some equipments in his shop. 
 
 ### Goals
+- He wants to sign up the application using his business' name Yeşil Halı Saha. 
+- He wants to customize his business' profile.
+- He wants to post links to his sports equipments that he sells in his shop's website.
 
 ### Pre-Conditions
+- He doesn't already have an account. 
+- He is signing up to the application from its website.
 
 ### Scenario
+1. He enters the url of the site. The home page is shown.
+2. He clicks the sign up button then the sign up page shows up.
+3. He types his name, surname, email to the corresponding blanks.
+4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
+5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
+6. The site shows his profile page. 
+7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
+He states his sports interest as football. 
+8. He customizes his notifications. He turns on all notifications. 
+9. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
 
 ### Acceptance Criteria
+- ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
+- ***1.2.1.1.2*** The e-mail address shall be non-registered before <br>
+- ***1.2.1.1.3*** E-mail shall be verified via a code. <br>
+- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
+- ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
+- ***1.2.1.1.6*** The username shall be non-taken <br>
+- ***1.2.1.1.7*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
+- ***1.2.1.1.8*** Password shall be asked twice <br>
+- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
+- ***1.1.1.1*** Users shall have a profile page. <br>
+- ***1.1.1.3*** Users shall be able to add profile picture. There is a default profile picture. <br>
+- ***1.1.1.5*** Users shall be able to show their interested sports. <br>
+- ***1.1.2.9*** Users can customize the notifications. <br>
+- **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
+
