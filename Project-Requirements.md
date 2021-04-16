@@ -66,25 +66,25 @@ recommendations from the system.<br/>
 - ***1.1.2.16*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
 - ***1.1.2.17*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - ***1.1.2.18*** Event creators shall be able to see users near the location of the event they created. <br>
-- **1.1.2.19** Event creators shall be able to create an event that will happen on the same day and at the same hour every day of a week for a specified amount of weeks at a time.
+- **1.1.2.19 Event creators shall be able to create an event that will happen on the same day and at the same hour every day of a week for a specified amount of weeks at a time.**
 - **1.1.2.20** Users shall be able to block other users. <br/>
 - **1.1.2.21** Users shall be able to report posts and other users.<br/>
 - **1.1.2.22** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
-- ***1.1.3.1*** Users should input their name, surname, email, username and password. 
+- ***1.1.3.1*** Users shall input their name, surname, email, username and password. 
 - ***1.1.3.2*** Users shall be able to sign up with their social accounts (Google, Facebook etc.)
-- ***1.1.3.3*** Users should accept the terms & conditions.
-- ***1.1.3.4*** After successful sign up, users will be able to provide detailed information such as age, gender, location, favourite sports etc. on their profile page.
+- ***1.1.3.3*** Users shall accept the terms & conditions.
+- ***1.1.3.4*** After successful sign up, users shall be able to provide detailed information such as age, gender, location, favourite sports etc. on their profile page.
 
 
 ### 1.1.4 Sign In <br>
 
 - ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
 - ***1.1.4.2*** Users shall be able to sign in with their social accounts (Google, Facebook etc.)
-- ***1.1.4.3*** There will be an option for forgotten passwords. User could change the password in such a case.
-- ***1.1.4.4*** There will be a “remember me” option on the sign in page.
+- ***1.1.4.3*** There shall be an option for forgotten passwords. User could change the password in such a case.
+- ***1.1.4.4*** There shall be a “remember me” option on the sign in page.
 
 
 ## 1.2.System Requirements <br>
@@ -134,7 +134,12 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.9*** caption of the event <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 
-### 1.2.4 Search
+### **1.2.4 Sports equipment posts**
+
+- **1.2.4.1 In the posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested. **
+- **1.2.4.2 The posts about sports equipments shall contain a link to a site. When the link is clicked, a new page to the site shall open.**
+
+### 1.2.5 Search
 
 ***1.2.4.1*** ***User*** <br>
 
@@ -144,24 +149,28 @@ recommendations from the system.<br/>
 
 - 1.2.4.2.1 The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
 
-### 1.2.5 Recommendation <br>
+**1.2.4.3 Sports equipments
+
+- 1.2.4.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
+
+### 1.2.6 Recommendation <br>
 
 ***1.2.5.2 By Systems*** <br>
 
 - ***1.2.5.2.1*** System shall recommend related events, other users, sports gears, tools, merchandise to users automatically according to a users’ interests. <br>
 
-### 1.2.6 Notifications <br>
+### 1.2.7 Notifications <br>
 
 - ***1.2.6.1*** People who are selected and not selected for an event shall be notified by the event creator. <br>
 - ***1.2.6.2*** People shall be notified about system recommendation (events, people, sports related content) <br>
 - ***1.2.6.3*** Users shall be able to customize the type of notifications they will receive. <br>
 
-### 1.2.7 Location Services <br>
+### 1.2.8 Location Services <br>
 
 - ***1.2.7.1*** Users shall be able to see sports events near a specified region by searching. <br>
 - ***1.2.7.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
 
-### 1.2.8 Filtering ??? <br>
+### 1.2.9 Filtering ??? <br>
 
 - ***1.2.8.1*** Event feed should be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event <br>
 - ***1.2.8.2*** Default feed sorting should be changeable by the user to different options (such as but not limited to: nearest location, nearest date or increasing fee) <br>
