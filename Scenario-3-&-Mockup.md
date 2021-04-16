@@ -1,12 +1,12 @@
 ![](https://image.freepik.com/free-photo/male-student-using-mobile-phone-college_13339-270708.jpg)
 ## Persona
-- Ali Korkmaz
+- Ali Öztürk
 - 19 years old, male
 - Freshman in computer engineering, recently moved to İstanbul from Antalya due to his university
 - Wants to make new friends in this foreign city and continue participating sports events of his interest
 
 ## User Story
-Ali Korkmaz is a 19 years old freshman in computer engineering. He is very well aware of the benefits that technology provides humans. He likes to meet new people from this app where people with similar sport interest can meet and engage in a fun activity with just couple of clicks. He is not professionally practicing a sport but likes playing basketball, football, hiking and mountain climbing occasionally. He has been using this app for a year in Antalya to expand his social circle and to do something healthy. He recently moved to Üsküdar/İstanbul to pursue his higher education. He is now in a city where he doesn't know anyone thus feels kind of alone. He decides to use this application to get used to this city by meeting new people of similar age and interest and also doing something fun. First, he will need to update his location information in his profile and then he will search sports events. He has always wanted to see Kadıköy and he believes that it would be easy to find a basketball game so he prefers a basketball game that will take place in Kadıköy.
+Ali Öztürk is a 19 years old freshman in computer engineering. He is very well aware of the benefits that technology provides humans. He likes to meet new people from this app where people with similar sport interest can meet and engage in a fun activity with just couple of clicks. He is not professionally practicing a sport but likes playing basketball, football, hiking and mountain climbing occasionally. He has been using this app for a year in Antalya to expand his social circle and to do something healthy. He recently moved to Üsküdar/İstanbul to pursue his higher education. He is now in a city where he doesn't know anyone thus feels kind of alone. He decides to use this application to get used to this city by meeting new people of similar age and interest and also doing something fun. First, he will need to update his location information in his profile and then he will search sports events. He has always wanted to see Kadıköy and he believes that it would be easy to find a basketball game so he prefers a basketball game that will take place in Kadıköy.
 
 ## Goals
 - Discovering a sports event of his interest, in Kadıköy so that he will be able to engage in the sport he would like with new friends who are also interested in the same type of sport.
