@@ -1,10 +1,18 @@
 <details>
 <summary>Weekly effort (13.04.2021 - 20.04.2021)</summary>
 
-1. Task: We had a team meeting about how we should create scenarios and mock-ups. <br>
-   We came up with questions to ask our TA about the project.<br>
-   Duration: 2 hours<br>
-   Type of work: Team meeting<br>
+1. Task: We had a team meeting about how we should create scenarios and mock-ups. <br/>
+   We came up with questions to ask our TA about the project.<br/>
+   Duration: 2 hours<br/>
+   Type of work: Team meeting<br/>
+
+2. Task: I wrote [scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)<br>
+   Duration: 1,5 hours <br>
+   Type of work: Scenario creation and documentation<br>
+
+3. Task: I updated shall-should structure of 1.1.4 sign in requirements, I deleted filtering requirements and added the requirements (1.2.4.2.4 and 1.2.4.2.5) to the 1.2.4.2 game/events section. I created 1.2.4 sports requirement posts section, 1.2.5.3 sports equipments section and added 1.2.3.1.6 events requirement.<br>
+   Duration: 40 mins<br>
+   Type of work: Requirement elicitation and updating.
 
 </details>
 
