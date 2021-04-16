@@ -9,7 +9,7 @@ Ali Korkmaz is a 19 years old freshman in computer engineering. He is very well 
 ## Goals
 - Discovering a sports event of his interest, close to where he resides in Istanbul so that he will be able to engage in the sport he would like with new friends who are also interested in the same type of sport
 ## Preconditions
-- He already has an account in the application. He has been participating in sports events using this application back in Ankara to meet new people and have a healthy habit. 
+- He already has an account in the application. He has been participating in sports events using this application back in Antalya to meet new people and have a healthy habit. 
 - He is logging in the application from his Android phone.
 ## Scenario
 1. Ali clicks the application then the home page is shown on the screen.
