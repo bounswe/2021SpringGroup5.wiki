@@ -34,11 +34,12 @@ recommendations from the system.<br/>
 - ***1.1.1.3*** Users shall be able to add profile picture. There is a default profile picture. <br>
 - ***1.1.1.4*** Users shall be able to show or hide badges that other users sent to them. <br>
 - ***1.1.1.5*** Users shall be able to show their interested sports. <br>
-- ***1.1.1.6*** Users shall be able to show the events they previously joined. <br>
-- ***1.1.1.7*** Users who created an event before shall be able to show the events they previously created. <br>
-- ***1.1.1.8*** Users shall be able to change the informations given at sign in. <br>
-- ***1.1.1.9*** Coming events the user created or will be participated shall be seen on the profile page. <br>
-- **1.1.1.10** Users shall be able to show their nationality/country/location information.<br/>
+- **1.1.1.6** Users shall be able to add/modify their skill levels in sports that they are interested in.<br>
+- ***1.1.1.7*** Users shall be able to show the events they previously joined. <br>
+- ***1.1.1.8*** Users who created an event before shall be able to show the events they previously created. <br>
+- ***1.1.1.9*** Users shall be able to change the informations given at sign in. <br>
+- ***1.1.1.10*** Coming events the user created or will be participated shall be seen on the profile page. <br>
+- **1.1.1.11** Users shall be able to show their nationality/country/location information.<br/>
 
 ### 1.1.2 Users <br>
 
@@ -93,15 +94,15 @@ recommendations from the system.<br/>
 
 ***1.2.1.1* *Sign Up*** <br>
 
-- ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address. <br>
+- ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
 - ***1.2.1.1.2*** The e-mail address shall be non-registered before <br>
 - ***1.2.1.1.3*** E-mail shall be verified via a code. <br>
-- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step after the user agrees the terms & conditions contracts and specify a password and a username. <br>
+- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
 - ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
 - ***1.2.1.1.6*** The username shall be non-taken <br>
 - ***1.2.1.1.7*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
 - ***1.2.1.1.8*** Password shall be asked twice <br>
-- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in and specify their skill levels <br>
+- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
 
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
