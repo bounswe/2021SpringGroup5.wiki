@@ -140,7 +140,7 @@ recommendations from the system.<br/>
 
 ### **1.2.4 Sports equipment posts**
 
-- **1.2.4.1 In the posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.**
+- **1.2.4.1 In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.**
 - **1.2.4.2 The posts about sports equipments shall contain a link to a site. When the link is clicked, a new page to the site shall open.**
 
 ### 1.2.5 Search
@@ -186,6 +186,7 @@ recommendations from the system.<br/>
 
 - ***2.2.1*** The system shall have a web application. <br>
 - ***2.2.2*** The system shall have an android application. <br>
+- **2.2.3** The system shall support English language.<br>
 
 ## 2.3. Privacy <br>
 
