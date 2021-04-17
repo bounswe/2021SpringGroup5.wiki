@@ -17,10 +17,9 @@ Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a footb
 
 ### Pre-Conditions
 - He doesn't already have an account. 
-- He is signing up to the application from its website.
 
 ### Scenario
-1. He enters the url of the site. The home page is shown.
+1. He enters system. The home page is shown.
 2. He clicks the sign up button then the sign up page shows up.
 3. He types his name, surname, email to the corresponding blanks.
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
@@ -28,8 +27,7 @@ Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a footb
 6. The site shows his profile page. 
 7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
 He states his sports interest as football. 
-8. He customizes his notifications. He turns on all notifications. 
-9. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
+8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
 
 ### Acceptance Criteria
 - ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
@@ -47,6 +45,6 @@ He states his sports interest as football.
 - ***1.1.2.9*** Users can customize the notifications. <br>
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - **1.2.4.1 In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.**
-- **1.2.4.2 The posts about sports equipments shall contain a link to a site. When the link is clicked, a new page to the site shall open.**
+- **1.2.4.2 In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.**
 
 
