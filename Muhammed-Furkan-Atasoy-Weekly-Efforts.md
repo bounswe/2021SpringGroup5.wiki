@@ -132,6 +132,14 @@ Type of work: Documentation
 Duration: 2 hour <br/>
 Type of work: Meeting and Discussion
 
+2. Task: Create mockups <br/>
+Duration: 4 hour <br/>
+Type of work: Development and Documentation
+
+3. Task: Customer Meeting <br/>
+Duration: 2 hour <br/>
+Type of work: Meeting and Discussion
+
 ### Related Pages
 
 -
