@@ -18,6 +18,14 @@
    Duration: 1 hour<br>
    Type of work: Scenario creation, documentation, meeting <br>
 
+5. Task: We had a meeting with our TA and we went over our project requirements, scenarios and mockups. We took notes to make updates.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting with TA<br>
+
+6. Task: I updated the requirements according to the feedbacks that our TA gave and the detailed description can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/68).<br>
+   Duration: 15 mins<br>
+   Type of work: Updates on project requirements<br>
+
 
 </details>
 
