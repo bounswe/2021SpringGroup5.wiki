@@ -10,7 +10,7 @@
    Duration: 1,5 hours <br>
    Type of work: Scenario creation and documentation<br>
 
-3. Task: I updated shall-should structure of 1.1.4 sign in requirements, I deleted filtering requirements and added the requirements (1.2.4.2.4 and 1.2.4.2.5) to the 1.2.4.2 game/events section. I created 1.2.4 sports requirement posts section, 1.2.5.3 sports equipments section and added 1.2.3.1.6 events requirement.<br>
+3. Task: I updated shall-should structure of 1.1.4 sign in requirements, I deleted filtering requirements and added the requirements (1.2.4.2.4 and 1.2.4.2.5) to the 1.2.4.2 game/events section. I created 1.2.4 sports requirement posts section, 1.2.5.3 sports equipments section, added 1.2.3.1.6 and 1.1.3.1.7 to events requirements and 2.3.3 to availability requirements.<br>
    Duration: 40 mins<br>
    Type of work: Requirement elicitation and updating.
 
