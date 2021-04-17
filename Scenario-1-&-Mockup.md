@@ -8,7 +8,7 @@
 - Very ambitious, greedy
 
 ### User Story
-Kadir Hallederoğlu is a 40 year old, very greedy football field and a football equipments shop owner. He owns a sentetic football field called "Yeşil Halı Saha" and next to the field there is a shop that sport equipments are sold. There is a website of this shop where people can also buy equipments online. This place resides in Ataşehir/İstanbul. Kadir is very ambitious to promote his business. He discovered this web site and wants to create an account so that users in this application can see and visit his field and maybe also buy some equipments from his shop's website. 
+Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a football equipments shop owner. He owns a sentetic football field called "Yeşil Halı Saha" and next to the field there is a shop that sport equipments are sold. There is a website of this shop where people can also buy equipments online. This place resides in Ataşehir/İstanbul. Kadir is very ambitious to promote his business. He discovered this web site and wants to create an account so that users in this application can see and visit his field and maybe also buy some equipments from his shop's website. 
 
 ### Goals
 - He wants to sign up the application using his business' name Yeşil Halı Saha. 
