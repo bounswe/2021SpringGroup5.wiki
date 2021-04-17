@@ -96,14 +96,13 @@ recommendations from the system.<br/>
 ***1.2.1.1* *Sign Up*** <br>
 
 - ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
-- ***1.2.1.1.2*** The e-mail address shall be non-registered before <br>
-- ***1.2.1.1.3*** E-mail shall be verified via a code. <br>
-- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
-- ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
-- ***1.2.1.1.6*** The username shall be non-taken <br>
-- ***1.2.1.1.7*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
-- ***1.2.1.1.8*** Password shall be asked twice <br>
-- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
+- ***1.2.1.1.2*** E-mail shall be verified via a code. <br>
+- ***1.2.1.1.3*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
+- ***1.2.1.1.4*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
+- ***1.2.1.1.5*** The username shall be non-taken <br>
+- ***1.2.1.1.6*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
+- ***1.2.1.1.7*** Password shall be asked twice <br>
+- ***1.2.1.1.8*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
 
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
@@ -132,9 +131,8 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.5*** quota of the sport <br>
     - ***1.2.3.1.4.6*** participant count <br>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
-    - ***1.2.3.1.4.8*** fee ??? <br>
-    - ***1.2.3.1.4.9*** caption of the event <br>
-    - **1.2.3.1.4.10 comment section** <br>
+    - ***1.2.3.1.4.8*** caption of the event <br>
+    - ***1.2.3.1.4.9*** comment section** <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 - **1.2.3.1.6 There shall be section on the event posts where users can interact via commenting.** 
 - **1.2.3.1.7 If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.**
