@@ -54,7 +54,7 @@ recommendations from the system.<br/>
     - ***1.1.2.4.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
     - ***1.1.2.4.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.1.2.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
 - ***1.1.2.5*** Users shall be able to show their interests in participating events and be recommended to related event creators by providing their locations and schedule even though they don’t plan to participate in a specific event. <br>
-- ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by searching a user name, user age, interests, location. <br>
+- ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by viewing the participant list of the event that they participate.. <br>
 - **1.1.2.7** Users shall be able to search sports equipments. 
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - ***1.1.2.9*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
@@ -145,21 +145,17 @@ recommendations from the system.<br/>
 
 ### 1.2.5 Search
 
-***1.2.5.1*** ***User*** <br>
+***1.2.5.1*** ***Game/Event*** <br>
 
-- ***1.2.5.1.1*** The system shall allow users to be able to search for other users according to the sports that the user is interested in, user ages, genders, attended event counts and user rates. <br>
+- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+- **1.2.5.1.2 Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.**
+- **1.2.5.1.3** If a location information in an event search is not specifically stated, then user's location information in his profile is used thus events that will take place near the user's location will be listed as a feed.**
+- ***1.2.5.1.4 Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.** <br>
+- ***1.2.5.1.5 Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee)** <br>
 
-***1.2.5.2*** ***Game/Event*** <br>
+**1.2.5.2 Sports equipments**
 
-- **1.2.5.2.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
-- **1.2.5.2.2 Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.**
-- **1.2.5.2.3** If a location information in an event search is not specifically stated, then user's location information in his profile is used thus events that will take place near the user's location will be listed as a feed.**
-- ***1.2.5.2.4 Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.** <br>
-- ***1.2.5.2.5 Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee)** <br>
-
-**1.2.5.3 Sports equipments**
-
-- **1.2.5.3.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
+- **1.2.5.2.1 On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.**
 
 ### 1.2.6 Recommendation <br>
 
