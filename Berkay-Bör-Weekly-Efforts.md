@@ -1,4 +1,17 @@
-# Week 2 (30.03.2021 - 08.04.2021)
+# (09.04.2021 - 18.04.2021)
+1. Task: Team meeting about scenarios and mock-ups <br/>
+   Duration: 2 hours<br/>
+   Type of work: Team meeting<br/>
+
+2. Task: I wrote [scenario 2](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-2-&-Mockup)<br>
+   Duration: 1 hour <br>
+   Type of work: Scenario creation and documentation<br>
+
+3. Task: Gözde and I created [scenario 1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)
+   Duration: 1 hour <br>
+   Type of work: Scenario creation, documentation, meeting <br>
+
+# (29.03.2021 - 08.04.2021)
 
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
@@ -16,7 +29,7 @@
    Duration: 10 minutes<br/>
    Type of work: Editing<br/>
 
-# Week 1 (22.03.2021 - 28.03.2021)
+# (22.03.2021 - 28.03.2021)
 
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
@@ -36,6 +49,7 @@
 
 ### Links to the issues I created
 1. [Issue 14](https://github.com/bounswe/2021SpringGroup5/issues/14)
+2. [Issue 59](https://github.com/bounswe/2021SpringGroup5/issues/59)
 
 ### Link to the git wiki page
 [Git](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
