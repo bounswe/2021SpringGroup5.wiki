@@ -137,7 +137,8 @@ recommendations from the system.<br/>
     - **1.2.3.1.4.10 comment section** <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 - **1.2.3.1.6 There shall be section on the event posts where users can interact via commenting.** 
-- **1.1.3.1.7 If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.**
+- **1.2.3.1.7 If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.**
+- **1.2.3.1.8** If there is no default type in the system for an event that a user wants to create, there shall be an "other" option as the type of the sport.<br>
 
 ### **1.2.4 Sports equipment posts**
 
@@ -174,6 +175,9 @@ recommendations from the system.<br/>
 
 - ***1.2.8.1*** Users shall be able to see sports events near a specified region by searching. <br>
 - ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
+
+### 1.2.9 Badges
+- **1.2.9.1** System shall provide a number of badge options that users are able to choose one of them and semantically tag them.<br>
 
 # 2.Non-Functional Requirements <br>
 
