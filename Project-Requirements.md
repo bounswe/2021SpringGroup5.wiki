@@ -129,7 +129,7 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.6*** participant count <br>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
     - ***1.2.3.1.4.8*** caption of the event <br>
-    - ***1.2.3.1.4.9*** comment section** <br>
+    - ***1.2.3.1.4.9*** comment section <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.<br>
 - **1.2.3.1.6** There shall be section on the event posts where users can interact via commenting.<br>
 - **1.2.3.1.7** If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.<br>
@@ -146,8 +146,8 @@ recommendations from the system.<br/>
 
 - **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
 - **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.<br>
-- ***1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event. <br>
-- ***1.2.5.1.4** Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee). <br>
+- **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event. <br>
+- **1.2.5.1.4** Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee). <br>
 
 **1.2.5.2 Sports equipments**
 
