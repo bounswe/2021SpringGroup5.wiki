@@ -68,10 +68,9 @@ recommendations from the system.<br/>
 - ***1.1.2.17*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
 - ***1.1.2.18*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - ***1.1.2.19*** Event creators shall be able to see users near the location of the event they created. <br>
-- **1.1.2.20 Event creators shall be able to create an event that will happen on the same day and at the same hour every day of a week for a specified amount of weeks at a time.**
-- **1.1.2.21** Users shall be able to block other users. <br/>
-- **1.1.2.22** Users shall be able to report posts and other users.<br/>
-- **1.1.2.23** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- **1.1.2.20** Users shall be able to block other users. <br/>
+- **1.1.2.21** Users shall be able to report posts and other users.<br/>
+- **1.1.2.22** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
@@ -137,6 +136,7 @@ recommendations from the system.<br/>
     - **1.2.3.1.4.10 comment section** <br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.
 - **1.2.3.1.6 There shall be section on the event posts where users can interact via commenting.** 
+- **1.1.3.1.7 If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.**
 
 ### **1.2.4 Sports equipment posts**
 
