@@ -119,7 +119,7 @@
   Duration: 2 hours <br/>
   Type of work: Meeting <br/>
 
-* Task: Creating Android mock-ups for event analytics pages that the event creator sees  <br/> [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65)
+* Task: Creating Android mock-ups for event analytics pages that the event creator sees  issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65)<br/> [
   Duration: 3 hours <br/>
   Type of work: Design <br/>
 
@@ -131,15 +131,15 @@
   Duration: 10 minutes <br/>
   Type of work: Documentation <br/>
 
-* Task: Updating Android mock-ups after the team meeting <br/> [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65)
+* Task: Updating Android mock-ups after the team meeting  [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65)<br/>
   Duration: 1 hour <br/>
   Type of work: Design <br/>
 
-* Task: Creating a new scenario about participant selection <br/> [issue#67](https://github.com/bounswe/2021SpringGroup5/issues/67)
+* Task: Creating a new scenario about participant selection  [issue#67](https://github.com/bounswe/2021SpringGroup5/issues/67)<br/>
   Duration: 1.5 hours <br/>
   Type of work: Documentation <br/>
 
-* Task: Creating Web mock-ups for event analytics pages that the event creator sees  <br/> [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65)
+* Task: Creating Web mock-ups for event analytics pages that the event creator sees  [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65) <br/>
   Duration: 1.5 hours <br/>
   Type of work: Design <br/>
 
