@@ -26,7 +26,7 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 1. She opens the app.
 2. She logs in to her account by entering e-mail and password.
 3. She pushes "+" button on the homepage to enter the event creation screen.
-4. Now, she starts to create her event.
+4. Now, she starts to create her event. <br>
 4.1 Selects the kind of the sport she wish to create. If she cannot find what she is looking for, she can also type below. She selects Basketball. <br>
 4.2 Writes the location down and pins the exact point on the map. <br>
 4.3 Chooses event's date and time. <br>
