@@ -44,7 +44,7 @@ profile pictures, names and usernames. He sees that all 3 applicants are his old
 
 2. He clicks the View Details button of the event called "Drew's Streetball".
 <img width="300" alt="Screen Shot 2021-04-18 at 14 06 06" src="https://user-images.githubusercontent.com/48058901/115143558-bf2a9980-a050-11eb-8077-32c0b1d977b6.png">
-<img width="550" alt="Screen Shot 2021-04-18 at 21 03 16" src="https://user-images.githubusercontent.com/48058901/115155788-17ca5880-a08a-11eb-986d-6538f4687caa.png">
+<img width="600" alt="Screen Shot 2021-04-18 at 21 03 16" src="https://user-images.githubusercontent.com/48058901/115155788-17ca5880-a08a-11eb-986d-6538f4687caa.png">
 
 3. He views the event details here. There is nothing he wishes to change but he scrolls down to check if there are any problems. (There is no scroll for web, all details are shown in a single page)
 <img width="300" alt="Screen Shot 2021-04-18 at 14 06 19" src="https://user-images.githubusercontent.com/48058901/115143571-d6698700-a050-11eb-921d-e9c34aa567ff.png">
