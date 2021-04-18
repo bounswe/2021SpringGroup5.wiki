@@ -60,16 +60,15 @@ recommendations from the system.<br/>
 - ***1.1.2.9*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
 - ***1.1.2.10*** Users can customize the notifications. <br>
 - ***1.1.2.11*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, types of participants, equipment required for an event, time, detailed location information and rules of an event. <br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, types of participants, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
 - ***1.1.2.13*** Users shall be able to communicate through posts.<br/>
 - ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
-- ***1.1.2.15*** Event creators shall provide sufficient information about the events that they created; type of the event, time, location, number of participants, rules, required equipment, rules, badges that might be given at the end of the event. <br>
-- ***1.1.2.16*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- ***1.1.2.17*** Event creators shall be able to see users near the location of the event they created. <br>
-- **1.1.2.18** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
-- **1.1.2.19** Users shall be able to block other users. <br/>
-- **1.1.2.20** Users shall be able to report posts and other users.<br/>
-- **1.1.2.21** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.16*** Event creators shall be able to see users near the location of the event they created. <br>
+- **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
+- **1.1.2.18** Users shall be able to block other users. <br/>
+- **1.1.2.19** Users shall be able to report posts and other users.<br/>
+- **1.1.2.20** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 
 ### 1.1.3 Sign Up <br>
 
@@ -121,7 +120,7 @@ recommendations from the system.<br/>
 - ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
 - ***1.2.3.1.3*** Events shall be shown to the users via the search functionality. (See 1.2.4) <br>
 - ***1.2.3.1.4*** The following information about the event shall be shown: <br>
-    - ***1.2.3.1.4.1*** event’s date <br>
+    - ***1.2.3.1.4.1*** event’s date and time <br>
     - ***1.2.3.1.4.2*** location <br>
     - ***1.2.3.1.4.3*** sport type <br>
     - ***1.2.3.1.4.4*** skill level requirement <br>
@@ -130,6 +129,10 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
     - ***1.2.3.1.4.8*** caption of the event <br>
     - ***1.2.3.1.4.9*** comment section <br>
+    - **1.2.3.1.4.10** required equipment<br>
+    - **1.2.3.1.4.11** rules<br>
+    - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
+    - **1.2.3.1.4.13** name of the event<br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.<br>
 - **1.2.3.1.6** There shall be section on the event posts where users can interact via commenting.<br>
 - **1.2.3.1.7** If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.<br>
