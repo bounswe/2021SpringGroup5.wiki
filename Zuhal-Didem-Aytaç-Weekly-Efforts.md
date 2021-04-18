@@ -111,7 +111,7 @@
 </details>
 
 <details>
-<summary>Sprint 3 (09.04.2021 - 10.04.2021)</summary>
+<summary>Sprint 3 (09.04.2021 - 19.04.2021)</summary>
 
 ### Completed Tasks 
 
