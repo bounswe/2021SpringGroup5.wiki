@@ -19,8 +19,15 @@ Hiranur is an avid fan of court tennis and used the app to organize a few events
 ### Scenario
 1. She opens the app.
 2. She logs in to her account by entering e-mail and password.
-7. She pushes "+" button on the homepage to enter the event creation screen.
-8. She enters event’s name, date and time, location, sport type, skill level requirement, quota, participant count, required equipment, badges, sets the status as open to application and writes a caption for the event and submits.
+3. She pushes "+" button on the homepage to enter the event creation screen.
+4. She enters event’s name, date and time, location, sport type, skill level requirement, quota, participant count, required equipment, badges, sets the status as open to application and writes a caption for the event and submits.
+
+### Mockup
+1. She opens the app.
+2. She logs in to her account by entering e-mail and password.
+3. She pushes "+" button on the homepage to enter the event creation screen.
+4. She selects or types the sport type. Then, writes location down and pins the exact location on the map.
+![](https://user-images.githubusercontent.com/47904355/115160080-fd4eaa00-a09e-11eb-90f8-776c5a8e50c6.png)
 
 ### Acceptance Criteria
 - ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
