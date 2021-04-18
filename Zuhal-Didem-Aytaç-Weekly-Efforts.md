@@ -102,3 +102,30 @@
 * [My personal Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Zuhal-Didem-Ayta%C3%A7)
 * [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 * [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
+
+## Sprint 3 (09.04.2021 - 10.04.2021)
+### Completed Tasks 
+
+* Task: Team meeting #6 (on scenarios and mockups)  <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/>
+
+* Task: Creating Android mock-ups for event analytics pages that the event creator sees  <br/>
+  Duration: 3 hours <br/>
+  Type of work: Design <br/>
+
+* Task: Team meeting #7 (with the customer, on project requirements, scenarios and mock-ups)  <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/>
+
+* Task: Updating requirements according to the results of customer meeting  <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: Updating Android mock-ups after the team meeting <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design <br/>
+
+* Task: Creating a new scenario about participant selection <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Documentation <br/>
