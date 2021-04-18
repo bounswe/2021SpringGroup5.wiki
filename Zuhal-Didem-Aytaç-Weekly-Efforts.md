@@ -1,4 +1,6 @@
-## Sprint 1 (22.03.2021 - 28.03.2021)
+<details>
+<summary>Sprint 1 (22.03.2021 - 28.03.2021)</summary>
+
 ### Completed Tasks 
 
 * Task: First team meeting <br/>
@@ -54,8 +56,11 @@
 * [Full-stack repository example](https://github.com/tiangolo/full-stack-fastapi-postgresql)
 * [Developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [Interesting Spotify repository](https://github.com/khanhas/Spicetify)
+</details>
 
-## Sprint 2 (29.03.2021 - 08.04.2021)
+<details>
+<summary>Sprint 2 (29.03.2021 - 08.04.2021)</summary>
+
 ### Completed Tasks 
 
 * Task: Team meeting #3 (on deciding the project) <br/>
@@ -103,7 +108,11 @@
 * [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 * [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
 
-## Sprint 3 (09.04.2021 - 10.04.2021)
+</details>
+
+<details>
+<summary>Sprint 3 (09.04.2021 - 10.04.2021)</summary>
+
 ### Completed Tasks 
 
 * Task: Team meeting #6 (on scenarios and mockups)  <br/>
@@ -129,3 +138,7 @@
 * Task: Creating a new scenario about participant selection <br/>
   Duration: 1.5 hours <br/>
   Type of work: Documentation <br/>
+
+### Related Wiki Pages
+### Resources - References
+</details>
