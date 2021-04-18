@@ -47,8 +47,8 @@ profile pictures, names and usernames. He sees that all 3 applicants are his old
 <img width="600" alt="Screen Shot 2021-04-18 at 21 03 16" src="https://user-images.githubusercontent.com/48058901/115155788-17ca5880-a08a-11eb-986d-6538f4687caa.png">
 
 3. He views the event details here. There is nothing he wishes to change but he scrolls down to check if there are any problems. (There is no scroll for web, all details are shown in a single page)
-<img width="300" alt="Screen Shot 2021-04-18 at 14 06 19" src="https://user-images.githubusercontent.com/48058901/115143571-d6698700-a050-11eb-921d-e9c34aa567ff.png">
-<img width="550" alt="Screen Shot 2021-04-18 at 21 03 35" src="https://user-images.githubusercontent.com/48058901/115155793-1ef16680-a08a-11eb-82a6-c96ec15b76d9.png">
+<img width="250" alt="Screen Shot 2021-04-18 at 14 06 19" src="https://user-images.githubusercontent.com/48058901/115143571-d6698700-a050-11eb-921d-e9c34aa567ff.png">
+<img width="650" alt="Screen Shot 2021-04-18 at 21 03 35" src="https://user-images.githubusercontent.com/48058901/115155793-1ef16680-a08a-11eb-82a6-c96ec15b76d9.png">
 
 4. He wants to see the participants. So he clicks the View Participants button.
 <img width="300" alt="Screen Shot 2021-04-18 at 14 07 14" src="https://user-images.githubusercontent.com/48058901/115143600-0d3f9d00-a051-11eb-979e-34d4a2e8cb68.png">
