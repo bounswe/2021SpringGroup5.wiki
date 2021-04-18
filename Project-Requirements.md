@@ -80,9 +80,8 @@ recommendations from the system.<br/>
 ### 1.1.4 Sign In <br>
 
 - ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
-- ***1.1.4.2*** Users shall be able to sign in with their social accounts (Google, Facebook etc.)
-- ***1.1.4.3*** There shall be an option for forgotten passwords. User could change the password in such a case.
-- ***1.1.4.4*** There shall be a “remember me” option on the sign in page.
+- ***1.1.4.2*** There shall be an option for forgotten passwords. User could change the password in such a case.
+- ***1.1.4.3*** There shall be a “remember me” option on the sign in page.
 
 
 ## 1.2.System Requirements <br>
