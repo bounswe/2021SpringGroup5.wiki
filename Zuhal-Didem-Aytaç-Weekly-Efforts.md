@@ -143,6 +143,9 @@
   Duration: 1.5 hours <br/>
   Type of work: Design <br/>
 
+* Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
+  Duration: 15 minutes <br/>
+  Type of Work: Documentation <br/>
 
 ### Related Wiki Pages
 * [Scenario 4 & Mockup](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
