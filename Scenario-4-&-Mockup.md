@@ -39,7 +39,7 @@ profile pictures, names and usernames. He sees that all 3 applicants are his old
 - **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
 
 ### Mockup
-1. From the homepage he goes to My Events tab. He can view the events he has created so far in this page.
+1. From his profile page, he goes to My Events tab. He can view the events he has created so far in this page.
 
 2. He clicks the View Details button of the event called "Drew's Streetball".
 <img width="300" alt="Screen Shot 2021-04-18 at 14 06 06" src="https://user-images.githubusercontent.com/48058901/115143558-bf2a9980-a050-11eb-8077-32c0b1d977b6.png">
