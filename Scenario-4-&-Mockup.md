@@ -12,6 +12,7 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 ### Goals
 - He wants to see the events he has created.
 - He wants to select the participants for the basketball event.
+- He wants to view the analytics about the participants
 
 ### Pre-Conditions
 - He already has an account.
