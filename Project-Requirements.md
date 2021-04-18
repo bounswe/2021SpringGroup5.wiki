@@ -98,7 +98,7 @@ recommendations from the system.<br/>
 - ***1.2.1.1.5*** The username shall be non-taken <br>
 - ***1.2.1.1.6*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
 - ***1.2.1.1.7*** Password shall be asked twice <br>
-- ***1.2.1.1.8*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
+- ***1.2.1.1.8*** After registration steps are completed, users shall enter the kinds of sports they are interested in and their skill levels in those sports. <br>
 
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
