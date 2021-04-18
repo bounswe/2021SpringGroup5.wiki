@@ -32,16 +32,21 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 4.3 Chooses event's date and time. <br>
 4.4 She wants to play basketball every week and she doesn't want to create the same event every week. So, she chooses the event's frequency weekly. <br>
 4.5 Selects the number of players as 10.
+
 ![web_event_creation_1](https://user-images.githubusercontent.com/47904355/115160092-08a1d580-a09f-11eb-827d-26926e2911e7.png)
 ![mobile_event_creation_1](https://user-images.githubusercontent.com/47904355/115160855-1194a600-a0a3-11eb-9b43-d85f96d9409a.png) ![mobile_event_creation_2](https://user-images.githubusercontent.com/47904355/115160501-2839fd80-a0a1-11eb-97d7-3683761e8756.png)
+
 4.5 She types the event rules. <br>
 4.6 Chooses the badges which will be given to players after the game ends. <br>
 4.7 Types required items. <br>
 4.8 Selects the skill requirements for this game. She selects average for this game. <br> 
 4.9 Lastly, she adds her event's caption and additional notes which will be visible by other users. <br>
+
 ![web_event_creator2](https://user-images.githubusercontent.com/47904355/115160094-0c355c80-a09f-11eb-869e-2bfeeb9421b5.png)
 ![mobile_event_creation_3](https://user-images.githubusercontent.com/47904355/115160929-7223e300-a0a3-11eb-84cf-3a6fd9876979.png) ![mobile_event_creation_4](https://user-images.githubusercontent.com/47904355/115160949-8f58b180-a0a3-11eb-8de8-ff6b801a0fc4.png)
+
 5. Now she sees the screen of "Your event is succesfully created."
+
 ![web_event_creation_3](https://user-images.githubusercontent.com/47904355/115160096-0f304d00-a09f-11eb-9e85-be6807f61447.png)
 ![mobile_Event_creation_last](https://user-images.githubusercontent.com/47904355/115160976-af887080-a0a3-11eb-95e3-f1482a86217c.png)
 
