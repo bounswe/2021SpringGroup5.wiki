@@ -20,7 +20,7 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 - There are some applicants to the event.
 
 ### Scenario
-1. From the homepage he goes to My Events tab. He can view the events he has created so far in this page.<br>
+1. From his profile page, he goes to My Events tab. He can view the events he has created so far in this page.<br>
 2. He clicks the View Details button of the event called "Drew's Streetball".<br>
 3. He views the event details here. There is nothing he wishes to change but he scrolls down to check if there are any problems.<br>
 4. He wants to see the participants. So he clicks the View Participants button.<br>
@@ -34,19 +34,9 @@ profile pictures, names and usernames. He sees that all 3 applicants are his old
 
 ### Acceptance Criteria
 - ***1.1.1.11*** Coming events the user created or will be participated shall be seen on the profile page. <br>
-- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
-    - ***1.2.3.1.4.1*** event’s date and time <br>
-    - ***1.2.3.1.4.2*** location <br>
-    - ***1.2.3.1.4.3*** sport type <br>
-    - ***1.2.3.1.4.4*** skill level requirement <br>
-    - ***1.2.3.1.4.5*** quota of the sport <br>
-    - ***1.2.3.1.4.6*** participant count <br>
-    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
-    - ***1.2.3.1.4.8*** caption of the event <br>
-    - ***1.2.3.1.4.9*** comment section <br>
-    - **1.2.3.1.4.10** required equipment<br>
-    - **1.2.3.1.4.11** rules<br>
-    - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, types of participants, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
+- ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
+- **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
 
 ### Mockup
 1. From the homepage he goes to My Events tab. He can view the events he has created so far in this page.
