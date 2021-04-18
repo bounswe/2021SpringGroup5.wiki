@@ -61,6 +61,6 @@ ISSUES
 
 
 ## Action Plan
-Requirements which assistant modified will be rewrite by its first writer.
+Requirements which assistant modified will be rewrited by Gözde and Didem.
 
 
