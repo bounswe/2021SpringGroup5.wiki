@@ -26,6 +26,13 @@
    Duration: 15 mins<br>
    Type of work: Updates on project requirements<br>
 
+7. Task: I added the acceptance criteria to [scenario 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)<br>
+   Duration: 10 mins<br>
+   Type of work: Documentation<br>
+
+8. Task: I did checked the mockups and examined them whether they are relevant to our requirements and also relevant to other mockup pages. When there is an irrelevance in pages, I contacted with team members to add/subtract features from the pages.<br>
+   Duration: 3 hours<br>
+   Type of work: Mockup validation checks<br>
 
 </details>
 
