@@ -72,8 +72,8 @@ He states his sports interest as football.
 
 6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
 
-![](https://user-images.githubusercontent.com/47904054/115301005-53881f80-a169-11eb-9d9c-594b873ef020.JPG)
-![](https://user-images.githubusercontent.com/47904054/115301014-55ea7980-a169-11eb-8f90-276a410f1aa3.JPG)
+![](https://user-images.githubusercontent.com/47904054/115301785-5afbf880-a16a-11eb-9d1b-10a18762c1e3.JPG)
+![](https://user-images.githubusercontent.com/47904054/115301791-5cc5bc00-a16a-11eb-9109-ed2a3d7a3ec4.JPG)
 
 7. The site shows his profile page.  
 ![halı saha profıle](https://user-images.githubusercontent.com/56520923/115291848-e8851b80-a15d-11eb-8a66-20deb70d0557.png)
