@@ -136,7 +136,7 @@
   Type of work: Design <br/>
 
 * Task: Creating a new scenario about participant selection  [issue#67](https://github.com/bounswe/2021SpringGroup5/issues/67)<br/>
-  Duration: 1.5 hours <br/>
+  Duration: 1 hour <br/>
   Type of work: Documentation <br/>
 
 * Task: Creating Web mock-ups for event analytics pages that the event creator sees  [issue#65](https://github.com/bounswe/2021SpringGroup5/issues/65) <br/>
@@ -144,7 +144,7 @@
   Type of work: Design <br/>
 
 * Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
-  Duration: 15 minutes <br/>
+  Duration: 10 minutes <br/>
   Type of Work: Documentation <br/>
 
 ### Related Wiki Pages
