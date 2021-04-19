@@ -151,4 +151,18 @@
 * [Scenario 4 & Mockup](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
 ### Resources - References
 * [Prototype App](https://proto.io/)
+
+### Details About the Mockups
+I was responsible for creating the mock ups for event & analytic pages that the event creator sees. Related issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/65).<br/>
+
+I have prepared a scrollable events page where an event creator sees the events they have created. Just a limited information is shown in this page (like event picture, applicant count, time, location). This page consists of 3 tabs, as upcoming events, past events and live events. The user can filter the events or make a search. There are 2 buttons with each event that allows the user to view details or cancel the event.<br/>
+
+With the View Details button, the user can navigate to the event details page. In this page the event creator sees all information related to the event like spectator limit, description, special location requirement, etc. If they wish, the fields can be edited. There are again 2 fixed buttons. One allows the user to cancel or postpone the event and the other navigates the user to participants page. (This page is scrollable on android but not on web. In web version cancel/postpone buttons are separated and there is an additional button the view the location on map)<br/>
+
+Participants page consists of 5 tabs (all, waiting, accepted, rejected or spectators) that are grouped according to the participance / acceptance status of the users. The tab-bar is fixed and also shows the count of each of them. This page is filterable, searchable and scrollable. There are again 2 buttons. One allows the event creator to see the users nearby the event and one takes them to the analytics page. The event creator can change the acceptance status of the users or view their profile if they want. The applicants status are indicated with text below their usernames, as well as a colored frame (grey: waiting, red: rejected, green: accepted) around their profile pictures.<br/>
+
+In the participant analytics page, the user can view statistics about the users related to the event. The tab-bar is the same as the participants page and filtering or searching options are available.<br/>
+
+After the team meeting, we decided to have an additional scenario that matches the mockups and shows an additional and important functionality, which is participant selection. The related issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/67) and the resulting Wiki page is [here](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup). I tried to create a scenario that is consistent with the mockups I have prepared. (These are inspired by the movie [Uncle Drew](https://www.imdb.com/title/tt7334528/) which I enjoyed a lot.) I wrote about the persona, user story and the goals and preconditions. I tried to write a simple but covering scenario. Gozde helped me with this task and wrote the acceptance criteria.<br/>
+
 </details>
