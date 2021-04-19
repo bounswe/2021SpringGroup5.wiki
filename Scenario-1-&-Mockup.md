@@ -21,10 +21,6 @@ Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a footb
 ### Scenario
 1. He enters system. The home page is shown.
 2. He clicks the sign up button then the sign up page shows up.
-
-![](https://user-images.githubusercontent.com/81261090/115271611-2e35ea00-a146-11eb-9e0f-fff460a47c86.png)
-![](https://user-images.githubusercontent.com/81261090/115271615-2f671700-a146-11eb-855b-a8b6ed7fd13e.png)
-
 3. He types his name, surname, email to the corresponding blanks.
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
@@ -49,5 +45,21 @@ He states his sports interest as football.
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - **1.2.4.1** In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.
 - **1.2.4.2** In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.
+
+### Mockup
+1. He enters system. The home page is shown.
+2. He clicks the sign up button then the sign up page shows up.
+
+![](https://user-images.githubusercontent.com/81261090/115271611-2e35ea00-a146-11eb-9e0f-fff460a47c86.png)
+![](https://user-images.githubusercontent.com/81261090/115271615-2f671700-a146-11eb-855b-a8b6ed7fd13e.png)
+
+3. He types his name, surname, email to the corresponding blanks.
+4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
+5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
+6. The site shows his profile page. 
+7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
+He states his sports interest as football. 
+8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
+
 
 
