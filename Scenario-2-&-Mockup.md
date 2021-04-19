@@ -22,6 +22,24 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 3. She pushes "+" button on the homepage to enter the event creation screen.
 4. She enters event’s name, date and time, location, sport type, skill level requirement, quota, participant count, required equipment, badges, sets the status as open to application and writes a caption for the event and submits.
 
+### Acceptance Criteria
+- ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
+- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
+    - ***1.2.3.1.4.1*** event’s date and time <br>
+    - ***1.2.3.1.4.2*** location <br>
+    - ***1.2.3.1.4.3*** sport type <br>
+    - ***1.2.3.1.4.4*** skill level requirement <br>
+    - ***1.2.3.1.4.5*** quota of the sport <br>
+    - ***1.2.3.1.4.6*** participant count <br>
+    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
+    - ***1.2.3.1.4.8*** caption of the event <br>
+    - ***1.2.3.1.4.9*** comment section <br>
+    - **1.2.3.1.4.10** required equipment<br>
+    - **1.2.3.1.4.11** rules<br>
+    - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
+    - **1.2.3.1.4.13** name of the event<br>
+- ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
+
 ### Mockup
 1. She opens the app.
 2. She logs in to her account by entering e-mail and password.
@@ -49,21 +67,3 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 
 ![web_event_creation_3](https://user-images.githubusercontent.com/47904355/115160096-0f304d00-a09f-11eb-9e85-be6807f61447.png)
 ![mobile_Event_creation_last](https://user-images.githubusercontent.com/47904355/115160976-af887080-a0a3-11eb-95e3-f1482a86217c.png)
-
-### Acceptance Criteria
-- ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
-- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
-    - ***1.2.3.1.4.1*** event’s date and time <br>
-    - ***1.2.3.1.4.2*** location <br>
-    - ***1.2.3.1.4.3*** sport type <br>
-    - ***1.2.3.1.4.4*** skill level requirement <br>
-    - ***1.2.3.1.4.5*** quota of the sport <br>
-    - ***1.2.3.1.4.6*** participant count <br>
-    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
-    - ***1.2.3.1.4.8*** caption of the event <br>
-    - ***1.2.3.1.4.9*** comment section <br>
-    - **1.2.3.1.4.10** required equipment<br>
-    - **1.2.3.1.4.11** rules<br>
-    - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
-    - **1.2.3.1.4.13** name of the event<br>
-- ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
