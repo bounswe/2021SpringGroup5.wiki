@@ -63,7 +63,7 @@ He states his sports interest as football.
 
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
 
-![](https://user-images.githubusercontent.com/47904054/115296784-12414100-a164-11eb-9f20-65ed026970f2.JPG)
+![](https://user-images.githubusercontent.com/47904054/115297460-e4a8c780-a164-11eb-9e6d-109b240621eb.JPG)
 
 
 6. The site shows his profile page.  
