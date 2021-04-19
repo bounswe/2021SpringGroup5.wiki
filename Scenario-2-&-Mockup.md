@@ -51,6 +51,9 @@ John is an avid fan of street basketball and used the app to organize a few even
 ![YeniKullanici](https://user-images.githubusercontent.com/81261090/115283707-63e1cf80-a154-11eb-92a3-028c9c05d75d.png)
 
 2. He logs in to her account by entering e-mail and password.
+
+![](https://user-images.githubusercontent.com/47904054/115300046-2be48780-a168-11eb-9a20-827d4932d96a.JPG)
+![](https://user-images.githubusercontent.com/47904054/115300053-2dae4b00-a168-11eb-945c-de634b1f217f.JPG)
 3. On android when "+" button on the footer of the homepage is clicked and on web when "create event" on the side bar is clicked, event creation screen shows up.
 
 ![home page web kayıtlı](https://user-images.githubusercontent.com/81261090/115272707-61c54400-a147-11eb-8af1-80cee6be7dda.png)
