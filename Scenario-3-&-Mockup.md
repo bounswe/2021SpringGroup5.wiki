@@ -20,14 +20,44 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 1. Ali clicks the application then the home page is shown on the screen.
 2. He clicks the event search page to discover events.
 
-![home page web kayıtlı](https://user-images.githubusercontent.com/81261090/115273091-cf717000-a147-11eb-9b05-45b1a7c02c0f.png)
-![Kayıtlı-2](https://user-images.githubusercontent.com/81261090/115273278-03e52c00-a148-11eb-9d03-9fca81e2f01c.png)
-
+<p float="left">
+ <img alt="home page web kayıtlı" width="800" src="https://user-images.githubusercontent.com/81261090/115273091-cf717000-a147-11eb-9b05-45b1a7c02c0f.png" >  
+ <img alt="Kayıtlı-2" width="250" src="https://user-images.githubusercontent.com/81261090/115273278-03e52c00-a148-11eb-9d03-9fca81e2f01c.png">
+</p>
 
 3. On the search page, there is a button to go to map to search events and also a search bar to type the keywords of a requested event. Ali uses search bar and types basketball.
+<p float="left">
+<img width="718" alt="Screen Shot 2021-04-19 at 22 00 20" src="https://user-images.githubusercontent.com/46852761/115288872-a5757900-a15a-11eb-97aa-47ce45a10dc7.png">
+ <img width="268" alt="Screen Shot 2021-04-19 at 21 58 45" src="https://user-images.githubusercontent.com/46852761/115288698-6cd59f80-a15a-11eb-99a3-c4404cd09028.png">
+</p>
+
 4. List of basketball events from random locations are listed. 
+<p float="left">
+ <img width="720" alt="11" src="https://user-images.githubusercontent.com/46852761/115287812-5ed34f00-a159-11eb-8b3d-8c3461478221.png" >  
+ <img width="250" alt="1" src="https://user-images.githubusercontent.com/46852761/115287943-84f8ef00-a159-11eb-9f0b-e7218fa7e6a7.png">
+</p>
+
+
 5. He filters the posts to find better results. He wants to find a basketball game that will occur in Kadıköy at this weekend. 
+<p float="left">
+<img width="720" alt="12" src="https://user-images.githubusercontent.com/46852761/115289127-ecfc0500-a15a-11eb-8feb-589f423b61c6.png">
+<img width="268" alt="2" src="https://user-images.githubusercontent.com/46852761/115289144-f08f8c00-a15a-11eb-8211-82b743928caf.png">
+</p>
+
+<p float="left">
+<img width="720" alt="13" src="https://user-images.githubusercontent.com/46852761/115289197-fe451180-a15a-11eb-886b-178eb34369d4.png">
+<img width="268" alt="3" src="https://user-images.githubusercontent.com/46852761/115289218-01400200-a15b-11eb-9486-55cf786c302a.png">
+</p>
+<p float="right">
+<img width="268" alt="4" src="https://user-images.githubusercontent.com/46852761/115289226-03a25c00-a15b-11eb-994f-5a9668b29dfb.png">
+</p>
+
 6. Filtered results are listed on the page. He clicks the first event post that occurs on the page.
+<p float="left">
+<img width="720" alt="14" src="https://user-images.githubusercontent.com/46852761/115289419-351b2780-a15b-11eb-9e98-9d5e8b3f57e4.png">
+<img width="268" alt="5" src="https://user-images.githubusercontent.com/46852761/115289424-364c5480-a15b-11eb-942f-69894a6a7b20.png">
+</p>
+
 
 ## Acceptance Criteria 
 - **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
