@@ -127,12 +127,25 @@ Type of work: Documentation
 <details>
 <summary><b>Week 3 (09.04.2021 - 16.04.2021)</b></summary>
 
+### Summary
+<i> Firstly, we did a team meeting for scenarios on Tuesday. In the meeting, we decided to split writing scenarios to two people and creating mockups to seven people. I took the job that creating mockups for search page and filtering events. </i>
+
+<i> I created mockups for search page: listing and filtering events both for android and web, 13 screens in total can be accessible from: <a href="https://github.com/bounswe/2021SpringGroup5/issues/62">#62</a> </i>
+
+<i> We did a customer meeting both for reviewing requirements and mockups. </i>
+
+<i> Lastly, we did a team meeting to review the final versions of the mockups and made some changes on it. </i>
+
+</i>
+
+### Tasks
+
 
 1. Task: Team meeting for scenarios & mockups <br/>
 Duration: 2 hour <br/>
 Type of work: Meeting and Discussion
 
-2. Task: Create mockups <br/>
+2. Task: Create mockups (Create search page mockups: listing and filtering events both for android and web, 13 screens in total can be accessible from: <a href="https://github.com/bounswe/2021SpringGroup5/issues/62">#62</a>) <br/>
 Duration: 4.5 hour <br/>
 Type of work: Development and Documentation
 
@@ -156,4 +169,6 @@ Type of work: Meeting and Discussion
 
 - https://ardalis.com/add-images-easily-to-github
 - https://marvelapp.com
+
+</details>
 
