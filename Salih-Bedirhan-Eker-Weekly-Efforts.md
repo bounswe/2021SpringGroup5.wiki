@@ -1,4 +1,35 @@
-## Weekly effort (30.03.2021 - 08.04.2021)
+## Weekly Effort (9.04.2021 - 19.04.2021)
+
+1. Task: Meeting with the team about creating scenerios and mockups. <br/>
+         Also we prepare new questions to ask TA. <br/>
+   Duration: 2 hours <br/>
+   Type of work: Discussion <br/>
+
+2. Task: I organize weekly meeting notes. <br/>
+   Duration: 20 min <br/>
+   Type of work: Documentation <br/>
+
+3. Task: I created issues and labeled them. <br/>
+   Duration: 20 min <br/>
+   Type of work: Documentation <br/>
+
+4. Task: I created first drafts of mockups. <br/>
+   Duration: 1 hour <br/>
+   Type of work: Design
+
+5. Task: Meeting with TA. We analyzed the requirements. <br/>
+   Duration: 1 hour <br/>
+   Type of work: Meeting and Discussion
+
+6. Task: I created final drafts of mockups. <br/>
+   Duration: 1 hour <br/>
+   Type: Design <br/>
+
+7. Task: I reviewed scenarios and uploaded mockups. <br/>
+   Duration: 30 min <br/>
+   Type of work: Documentation <br/>
+
+## Weekly Effort (30.03.2021 - 08.04.2021)
 1. Task: First team meeting to decide the project.<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion<br/>
@@ -29,7 +60,7 @@
    Type of work: Documentation<br/>
 
 
-## Weekly effort (22.03.2021 - 29.03.2021)
+## Weekly Effort (22.03.2021 - 29.03.2021)
 1. Task: First Group meeting<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and job sharing<br/>
