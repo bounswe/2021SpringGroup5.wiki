@@ -18,11 +18,8 @@ John is an avid fan of street basketball and used the app to organize a few even
 
 ### Scenario
 1. He opens the app.
-
 2. He logs in to her account by entering e-mail and password.
 3. On android when "+" button on the footer of the homepage is clicked and on web when "create event" on the side bar is clicked, event creation screen shows up.
-
-
 4. He enters event’s name, date and time, location, sport type, skill level requirement, quota, participant count, required equipment, badges, sets the status as open to application and writes a caption for the event and submits.
 
 ### Acceptance Criteria
