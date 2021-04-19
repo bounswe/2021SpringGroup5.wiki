@@ -31,18 +31,17 @@ He states his sports interest as football.
 
 ### Acceptance Criteria
 - ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
-- ***1.2.1.1.2*** The e-mail address shall be non-registered before <br>
-- ***1.2.1.1.3*** E-mail shall be verified via a code. <br>
-- ***1.2.1.1.4*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
-- ***1.2.1.1.5*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
-- ***1.2.1.1.6*** The username shall be non-taken <br>
-- ***1.2.1.1.7*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
-- ***1.2.1.1.8*** Password shall be asked twice <br>
-- ***1.2.1.1.9*** After registration steps are completed, users shall enter the kinds of sports they are interested in. <br>
+- ***1.2.1.1.2*** E-mail shall be verified via a code. <br>
+- ***1.2.1.1.3*** After successful sign up, the system shall go on the next step that the user specifies a password, a username and agrees the terms & conditions contracts. <br>
+- ***1.2.1.1.4*** The username shall be at least 4 characters long and containing only alphanumeric characters. <br>
+- ***1.2.1.1.5*** The username shall be non-taken <br>
+- ***1.2.1.1.6*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
+- ***1.2.1.1.7*** Password shall be asked twice <br>
+- ***1.2.1.1.8*** After registration steps are completed, users shall enter the kinds of sports they are interested in and their skill levels in those sports. <br>
 - ***1.1.1.1*** Users shall have a profile page. <br>
-- ***1.1.1.3*** Users shall be able to add profile picture. There is a default profile picture. <br>
-- ***1.1.1.5*** Users shall be able to show their interested sports. <br>
-- ***1.1.2.9*** Users can customize the notifications. <br>
+- ***1.1.1.3*** Users shall be able to add profile picture. <br>
+- **1.1.1.4** There is a default profile picture. <br>
+- ***1.1.1.6*** Users shall be able to show their interested sports. <br>
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - **1.2.4.1 In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.**
 - **1.2.4.2 In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.**
