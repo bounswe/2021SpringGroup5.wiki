@@ -125,7 +125,7 @@ Type of work: Documentation
 </details>
 
 <details>
-<summary><b>Week 3 (09.04.2021 - 16.04.2021)</b></summary>
+<summary><b>Week 3 (09.04.2021 - 19.04.2021)</b></summary>
 
 ### Summary
 <i> Firstly, we did a team meeting for scenarios on Tuesday. In the meeting, we decided to split writing scenarios to two people and creating mockups to seven people. I took the job that creating mockups for search page and filtering events. </i>
