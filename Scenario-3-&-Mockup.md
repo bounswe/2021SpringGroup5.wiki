@@ -21,7 +21,7 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 2. He clicks the event search page to discover events.
 
 ![home page web kayıtlı](https://user-images.githubusercontent.com/81261090/115273091-cf717000-a147-11eb-9b05-45b1a7c02c0f.png)
-![Kayıtlı-2](https://user-images.githubusercontent.com/81261090/115273098-d00a0680-a147-11eb-917b-05e1d908bafd.png)
+![Kayıtlı-2](https://user-images.githubusercontent.com/81261090/115273278-03e52c00-a148-11eb-9d03-9fca81e2f01c.png)
 
 
 3. On the search page, there is a button to go to map to search events and also a search bar to type the keywords of a requested event. Ali uses search bar and types basketball.
