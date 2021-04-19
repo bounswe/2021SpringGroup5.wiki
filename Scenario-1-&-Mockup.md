@@ -22,8 +22,8 @@ Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a footb
 1. He enters system. The home page is shown.
 2. He clicks the sign up button then the sign up page shows up.
 
-[](https://user-images.githubusercontent.com/81261090/115271611-2e35ea00-a146-11eb-9e0f-fff460a47c86.png)
-[](https://user-images.githubusercontent.com/81261090/115271615-2f671700-a146-11eb-855b-a8b6ed7fd13e.png)
+![](https://user-images.githubusercontent.com/81261090/115271611-2e35ea00-a146-11eb-9e0f-fff460a47c86.png)
+![](https://user-images.githubusercontent.com/81261090/115271615-2f671700-a146-11eb-855b-a8b6ed7fd13e.png)
 
 3. He types his name, surname, email to the corresponding blanks.
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
