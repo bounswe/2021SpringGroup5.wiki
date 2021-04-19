@@ -24,10 +24,11 @@ Kadir Hallederoğlu is a 40 years old, very greedy, a football field and a footb
 3. He types his name, surname, email to the corresponding blanks.
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
-6. The site shows his profile page.
-7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
+6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
+7. The site shows his profile page.
+8. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
 He states his sports interest as football. 
-8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
+9. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
 
 ### Acceptance Criteria
 - ***1.2.1.1.1*** Sign up shall require the user to enter their e-mail address, name and surname. <br>
@@ -65,8 +66,9 @@ He states his sports interest as football.
 
 ![](https://user-images.githubusercontent.com/47904054/115297460-e4a8c780-a164-11eb-9e6d-109b240621eb.JPG)
 
+6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
 
-6. The site shows his profile page.  
+7. The site shows his profile page.  
 
 ![halı saha profıle](https://user-images.githubusercontent.com/56520923/115291848-e8851b80-a15d-11eb-8a66-20deb70d0557.png)
 ![before changing profile](https://user-images.githubusercontent.com/56520923/115291169-1453d180-a15d-11eb-963d-515a841fc8eb.png)
@@ -76,8 +78,8 @@ He states his sports interest as football.
 ![web edıt profıle](https://user-images.githubusercontent.com/56520923/115296312-7ca5b180-a163-11eb-97ba-bd6f3b9f92b1.png)
 ![web edıt profıle2](https://user-images.githubusercontent.com/56520923/115296335-8202fc00-a163-11eb-9fdd-fee43e65dac0.png)
 
-7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
+8. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
 He states his sports interest as football. 
-8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
+9. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
 ![](https://user-images.githubusercontent.com/16627402/115295154-1bc9a980-a162-11eb-8b98-8d760ca0b137.png)
 ![](https://user-images.githubusercontent.com/16627402/115295164-1e2c0380-a162-11eb-8d79-5e6063cb5aa2.png)
