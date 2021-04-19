@@ -81,6 +81,12 @@
   
    Type of work: Meeting
 
+*  Task: Research mockups of past year groups
+   
+   Duration: 1 hour
+
+   Type of work: Research
+
 *  Task: Create web and mobile mockups (Header, Footer, Equipment Post)
    
    Duration: 4 hours
@@ -93,7 +99,7 @@
 
    Type of work: Meeting
 
-*  Task: Documenting personal weekly efforts issue#9
+*  Task: Documenting personal weekly efforts
 
    Duration: 15 minutes
 
