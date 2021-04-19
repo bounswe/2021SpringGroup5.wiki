@@ -31,7 +31,7 @@
    Type of work: Documentation<br>
 
 8. Task: I checked the mockups and examined them whether they are relevant to our requirements, scenarios and also relevant to other mockup pages. When there is an irrelevance in pages, I contacted with team members to add/subtract features from the pages.<br>
-   Duration: 5 hours<br>
+   Duration: 4,5 hours<br>
    Type of work: Mockup validation checks<br>
 
 </details>
