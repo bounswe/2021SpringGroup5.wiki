@@ -128,26 +128,32 @@ Type of work: Documentation
 <summary><b>Week 3 (09.04.2021 - 16.04.2021)</b></summary>
 
 
-1. Task: Team meeting <br/>
+1. Task: Team meeting for scenarios & mockups <br/>
 Duration: 2 hour <br/>
 Type of work: Meeting and Discussion
 
 2. Task: Create mockups <br/>
-Duration: 4 hour <br/>
+Duration: 4.5 hour <br/>
 Type of work: Development and Documentation
 
-3. Task: Customer Meeting <br/>
-Duration: 2 hour <br/>
+3. Task: Customer Meeting for requirements and mockups <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion
+
+4. Task: Team meeting for scenarios & mockups <br/>
+Duration: 1 hour <br/>
 Type of work: Meeting and Discussion
 
 ### Related Pages
 
--
+- [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
 
 ### Link to issues
 
--
+- [#62](https://github.com/bounswe/2021SpringGroup5/issues/62)
 
 ### References
 
--
+- https://ardalis.com/add-images-easily-to-github
+- https://marvelapp.com
+
