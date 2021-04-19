@@ -57,14 +57,17 @@ He states his sports interest as football.
 3. He types his name, surname, email to the corresponding blanks.
 
 ![](https://user-images.githubusercontent.com/47904054/115296294-744d7680-a163-11eb-81f8-a9fdf3d7dda6.JPG)
+![](https://user-images.githubusercontent.com/47904054/115298575-4d447400-a166-11eb-8861-f373bf40beb4.JPG)
 
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
 
 ![](https://user-images.githubusercontent.com/47904054/115296409-99da8000-a163-11eb-9e8e-a944104bdf8e.JPG)
+![](https://user-images.githubusercontent.com/47904054/115298580-4f0e3780-a166-11eb-8ab5-015f11100f5e.JPG)
 
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
 
 ![](https://user-images.githubusercontent.com/47904054/115297764-423d1400-a165-11eb-82d3-7b1f4b1da54d.JPG)
+
 
 6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
 
