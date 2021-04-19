@@ -67,6 +67,7 @@ He states his sports interest as football.
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
 
 ![](https://user-images.githubusercontent.com/47904054/115297764-423d1400-a165-11eb-82d3-7b1f4b1da54d.JPG)
+![](https://user-images.githubusercontent.com/47904054/115298587-50d7fb00-a166-11eb-9577-8d516d6f7c3d.JPG)
 
 
 6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
