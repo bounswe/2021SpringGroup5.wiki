@@ -62,6 +62,10 @@ He states his sports interest as football.
 ![before changing profile](https://user-images.githubusercontent.com/56520923/115291169-1453d180-a15d-11eb-963d-515a841fc8eb.png)
 ![aftere changing profile ](https://user-images.githubusercontent.com/56520923/115291196-1e75d000-a15d-11eb-9423-1a70dc9388ba.png)
 
+![web profıle 1](https://user-images.githubusercontent.com/56520923/115296267-6bf53b80-a163-11eb-8f86-13c8f22b09ef.png)
+![web edıt profıle](https://user-images.githubusercontent.com/56520923/115296312-7ca5b180-a163-11eb-97ba-bd6f3b9f92b1.png)
+![web edıt profıle2](https://user-images.githubusercontent.com/56520923/115296335-8202fc00-a163-11eb-9fdd-fee43e65dac0.png)
+
 7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
 He states his sports interest as football. 
 8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
