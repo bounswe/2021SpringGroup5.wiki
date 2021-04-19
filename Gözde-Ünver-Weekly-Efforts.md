@@ -1,5 +1,5 @@
 <details>
-<summary>Weekly effort (13.04.2021 - 20.04.2021)</summary>
+<summary>Weekly effort (13.04.2021 - 19.04.2021)</summary>
 
 1. Task: We had a team meeting about how we should create scenarios and mock-ups. <br/>
    We came up with questions to ask our TA about the project.<br/>
