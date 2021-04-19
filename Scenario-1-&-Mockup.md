@@ -65,5 +65,5 @@ He states his sports interest as football.
 7. He completes his profile information: He writes the location of Yeşil Halı Saha. He puts a photo of his field as a profile picture.
 He states his sports interest as football. 
 8. He creates a post about a football ball that he normally sells on his shop's website. He fills the type of the sport that the equipment is related to as football. He writes the description of the ball and why people should buy it. He adds the link to the page that ball is sold in his shop's website.
-![](https://user-images.githubusercontent.com/16627402/115293282-c8565c00-a15f-11eb-8c33-f7f5e6720f9d.png)
-![](https://user-images.githubusercontent.com/16627402/115293359-e1f7a380-a15f-11eb-9214-e73971c47407.png)
+![](https://user-images.githubusercontent.com/16627402/115295154-1bc9a980-a162-11eb-8b98-8d760ca0b137.png)
+![](https://user-images.githubusercontent.com/16627402/115295164-1e2c0380-a162-11eb-8d79-5e6063cb5aa2.png)
