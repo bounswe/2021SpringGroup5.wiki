@@ -61,3 +61,29 @@
   Duration: 10 min
 
   Type of Work: Documentation
+
+## Week 3 (12.04.2021 - 19.04.2021)
+
+* Task: Team meeting about scenarios and mockups.
+
+  Duration: 2 hours
+
+  Type of work: Meeting
+
+* Task: I created mock-ups for event creation page 
+
+  Duration: 3 hours
+
+  Type of work: Mockup creation
+
+* Task:I added mockups to scenario 2 and also I added additional details to scenario 2 and changed it according to my mockups.
+  
+  Duration: 1 hour
+  
+  Type of work: Documentation
+
+* Task: Meeting with TA about mockups and scenarios
+  
+  Duration: 1 hour
+
+  Type of work: Meeting 
