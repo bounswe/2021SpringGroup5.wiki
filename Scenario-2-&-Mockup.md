@@ -19,7 +19,7 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 ### Scenario
 1. She opens the app.
 2. She logs in to her account by entering e-mail and password.
-3. She pushes "+" button on the homepage to enter the event creation screen.
+3. On android when "+" button on the footer of the homepage is clicked and on web when "create event" on the side bar is clicked, event creation screen shows up.
 4. She enters event’s name, date and time, location, sport type, skill level requirement, quota, participant count, required equipment, badges, sets the status as open to application and writes a caption for the event and submits.
 
 ### Acceptance Criteria
@@ -43,7 +43,7 @@ Hiranur is an avid fan of street basketball and used the app to organize a few e
 ### Mockup
 1. She opens the app.
 2. She logs in to her account by entering e-mail and password.
-3. She pushes "+" button on the homepage to enter the event creation screen.
+3. On android when "+" button on the footer of the homepage is clicked and on web when "create event" on the side bar is clicked, event creation screen shows up.
 4. Now, she starts to create her event. <br>
 4.1 Selects the kind of the sport she wish to create. If she cannot find what she is looking for, she can also type below. She selects Basketball. <br>
 4.2 Writes the location down and pins the exact point on the map. <br>
