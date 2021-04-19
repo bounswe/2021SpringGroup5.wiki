@@ -1,13 +1,13 @@
-![Hiranur Gül](https://img3.stockfresh.com/files/w/wavebreak_media/m/42/5728916_stock-photo-pretty-tennis-player-serving-the-ball.jpg)
+![John](https://user-images.githubusercontent.com/47904355/115225893-480c0880-a117-11eb-99b5-d6acd2dcb4c2.jpg)
 
 ### Persona
-- Hiranur Gül
+- John Nur Gül
 - 25 years old, female
 - Basketball player, freelance worker
 - Likes to meet new people
 
 ### User Story
-Hiranur is an avid fan of street basketball and used the app to organize a few events in the past. She wants to create a new basketball event open to everyone to join.
+John is an avid fan of street basketball and used the app to organize a few events in the past. She wants to create a new basketball event open to everyone to join.
 
 ### Goals
 - She wants to log in.
