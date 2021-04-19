@@ -54,6 +54,9 @@ He states his sports interest as football.
 ![](https://user-images.githubusercontent.com/81261090/115271615-2f671700-a146-11eb-855b-a8b6ed7fd13e.png)
 
 3. He types his name, surname, email to the corresponding blanks.
+
+![](https://user-images.githubusercontent.com/47904054/115296294-744d7680-a163-11eb-81f8-a9fdf3d7dda6.JPG)
+
 4. A verification code is send to his email. He copies the numbers to the authentication section and submits.
 5. Site is automatically refreshed. A page that asks username, password and agreement on terms& conditions opens. He fills these information. He writes the name of his field "Yeşil Halı Saha" as a username.
 6. The site shows his profile page.  
