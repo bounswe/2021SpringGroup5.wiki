@@ -92,3 +92,65 @@
 
 
 </details>
+
+<details>
+<summary>Week 3 (05.03.2021 - 11.03.2021)</summary>
+
+* Task: Team meeting 
+
+Duration: 2 hour 
+
+Type of work: Meeting
+
+* Task: Create mockups 
+
+Duration: 4 hour 
+
+Type of work: Development and Documentation
+
+* Task: Customer Meeting 
+
+Duration: 2 hour 
+
+Type of work: Meeting and Discussion
+
+
+</details>
+
+<details>
+
+<summary>Week 4 (12.03.2021 - 18.03.2021)</summary>
+
+*  Task: Team meeting about mockups and scenarios
+
+   Duration: 2 hours
+
+   Type of work: Team meeting
+
+*  Task: Creating Home for signed in and guest users for web and android. Preparing them for scenarios and uploading.
+
+   Duration: 6 hours
+
+   Type of work: Mockup creation
+
+*  Task: Communicating with TA to arrange a meeting for review of reqirements and mockups
+
+   Duration: 10 mins
+
+   Type of work: Communication
+
+*  Task: Taking notes of meeting #7
+
+   Duration: 2 hours
+
+   Type of work: Documentation
+
+*  Task: Communicating with TA to arrange a meeting for review of reqirements and mockups
+
+   Duration: 10 mins
+
+   Type of work: Communication
+
+
+
+
