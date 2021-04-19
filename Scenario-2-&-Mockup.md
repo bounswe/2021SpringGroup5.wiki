@@ -38,12 +38,11 @@ John is an avid fan of street basketball and used the app to organize a few even
     - ***1.2.3.1.4.4*** skill level requirement <br>
     - ***1.2.3.1.4.5*** quota of the sport <br>
     - ***1.2.3.1.4.6*** participant count <br>
-    - ***1.2.3.1.4.8*** caption of the event <br>
+    - ***1.2.3.1.4.8*** name of the event <br>
     - **1.2.3.1.4.10** required equipment<br>
     - **1.2.3.1.4.11** rules<br>
     - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
-    - **1.2.3.1.4.13** name of the event<br>
-    - **1.2.3.1.4.14** description of the event<br>
+    - **1.2.3.1.4.13** description of the event<br>
 - **1.2.3.1.7** If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.<br>
 - **1.2.3.1.8** If there is no default type in the system for an event that a user wants to create, there shall be an "other" option as the type of the sport.<br>
 - **1.2.9.1** System shall provide a number of badge options that users are able to choose one of them and semantically tag them.<br>
