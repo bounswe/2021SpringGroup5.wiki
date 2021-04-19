@@ -24,6 +24,10 @@ John is an avid fan of street basketball and used the app to organize a few even
 
 ### Acceptance Criteria
 - ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
+- **1.1.2.4** Users shall be able to select badges from the options that system provides.<br>
+- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
+- ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
 - ***1.2.3.1.4*** The following information about the event shall be shown: <br>
     - ***1.2.3.1.4.1*** event’s date and time <br>
     - ***1.2.3.1.4.2*** location <br>
@@ -38,7 +42,9 @@ John is an avid fan of street basketball and used the app to organize a few even
     - **1.2.3.1.4.11** rules<br>
     - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
     - **1.2.3.1.4.13** name of the event<br>
-- ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
+- **1.2.3.1.7** If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.<br>
+- **1.2.3.1.8** If there is no default type in the system for an event that a user wants to create, there shall be an "other" option as the type of the sport.<br>
+- **1.2.9.1** System shall provide a number of badge options that users are able to choose one of them and semantically tag them.<br>
 
 ### Mockup
 1. He opens the app.
@@ -63,7 +69,7 @@ John is an avid fan of street basketball and used the app to organize a few even
 ![web_event_creator2](https://user-images.githubusercontent.com/47904355/115160094-0c355c80-a09f-11eb-869e-2bfeeb9421b5.png)
 ![mobile_event_creation_3](https://user-images.githubusercontent.com/47904355/115160929-7223e300-a0a3-11eb-84cf-3a6fd9876979.png) ![mobile_event_creation_4](https://user-images.githubusercontent.com/47904355/115160949-8f58b180-a0a3-11eb-8de8-ff6b801a0fc4.png)
 
-5. Now he sees the screen of "Your event is succesfully created."
+5. Now he sees the screen of "Your event is successfully created."
 
 ![web_event_creation_3](https://user-images.githubusercontent.com/47904355/115160096-0f304d00-a09f-11eb-9e85-be6807f61447.png)
 ![mobile_Event_creation_last](https://user-images.githubusercontent.com/47904355/115160976-af887080-a0a3-11eb-95e3-f1482a86217c.png)
