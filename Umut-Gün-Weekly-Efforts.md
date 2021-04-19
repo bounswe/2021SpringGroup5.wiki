@@ -72,3 +72,29 @@
    Duration: 20 mins
 
    Type of work: Documentation
+
+## Week 3 (09.04.2021 - 19.04.2021)
+
+*  Task: Team meeting
+   
+   Duration: 2 hours
+  
+   Type of work: Meeting
+
+*  Task: Create web and mobile mockups (Header, Footer, Equipment Post)
+   
+   Duration: 4 hours
+
+   Type of work: Task assigning
+
+*  Task: Customer Meeting
+  
+   Duration: 2 hours
+
+   Type of work: Meeting
+
+*  Task: Documenting personal weekly efforts issue#9
+
+   Duration: 15 minutes
+
+   Type of Work: Documentation
