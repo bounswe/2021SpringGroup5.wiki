@@ -132,6 +132,7 @@ recommendations from the system.<br/>
     - **1.2.3.1.4.11** rules<br>
     - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
     - **1.2.3.1.4.13** name of the event<br>
+    - **1.2.3.1.4.14** description of the event<br>
 - ***1.2.3.1.5*** Event shall be postponed if necessary participant count could not be satisfied.<br>
 - **1.2.3.1.6** There shall be section on the event posts where users can interact via commenting.<br>
 - **1.2.3.1.7** If an event is requested to be repeated for consequent weeks on the same day of the week and hour, while the event is being created there shall be an option for such repetition that a user might create multiples of the same event simultaneously.<br>
