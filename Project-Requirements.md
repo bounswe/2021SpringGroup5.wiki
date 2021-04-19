@@ -53,7 +53,7 @@ recommendations from the system.<br/>
 - **1.1.2.4** Users shall be able to select badges from the options that system provides.<br>
 - ***1.1.2.5*** Users shall discover potential sport events of interest. <br>
     - ***1.1.2.5.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
-    - ***1.1.2.5.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.4.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
+    - ***1.1.2.5.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.5.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
 - ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by viewing the participant list of the event that they participate.. <br>
 - **1.1.2.7** Users shall be able to search sports equipments. 
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
@@ -117,7 +117,7 @@ recommendations from the system.<br/>
 
 - ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
 - ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
-- ***1.2.3.1.3*** Events shall be shown to the users via the search functionality. (See 1.2.4) <br>
+- ***1.2.3.1.3*** Events shall be shown to the users via the search functionality.<br>
 - ***1.2.3.1.4*** The following information about the event shall be shown: <br>
     - ***1.2.3.1.4.1*** event’s date and time <br>
     - ***1.2.3.1.4.2*** location <br>
