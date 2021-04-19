@@ -147,12 +147,16 @@
   Duration: 10 minutes <br/>
   Type of Work: Documentation <br/>
 
+* Task: Documenting details about the Scenario 4 & Mockups <br/>
+  Duration: 30 minutes <br/>
+  Type of Work: Documentation <br/>
+
 ### Related Wiki Pages
 * [Scenario 4 & Mockup](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
 ### Resources - References
 * [Prototype App](https://proto.io/)
 
-### Details About the Mockups
+### Details About the Scenario 4 & Mockups
 I was responsible for creating the mock ups for event & analytic pages that the event creator sees. Related issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/65).<br/>
 
 I have prepared a scrollable events page where an event creator sees the events they have created. Just a limited information is shown in this page (like event picture, applicant count, time, location). This page consists of 3 tabs, as upcoming events, past events and live events. The user can filter the events or make a search. There are 2 buttons with each event that allows the user to view details or cancel the event.<br/>
