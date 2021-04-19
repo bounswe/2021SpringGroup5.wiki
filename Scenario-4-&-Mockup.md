@@ -42,6 +42,8 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 ### Mockup
 1. From his profile page, he goes to My Events tab. He can view the events he has created so far in this page.
 
+![ucnle drew](https://user-images.githubusercontent.com/56520923/115290458-3b5dd380-a15c-11eb-9949-7e68f143754a.png)
+
 2. He clicks the View Details button of the event called "Drew's Streetball".
 <img width="250" alt="Screen Shot 2021-04-18 at 14 06 06" src="https://user-images.githubusercontent.com/48058901/115143558-bf2a9980-a050-11eb-8077-32c0b1d977b6.png">
 <img width="600" alt="Screen Shot 2021-04-18 at 21 03 16" src="https://user-images.githubusercontent.com/48058901/115155788-17ca5880-a08a-11eb-986d-6538f4687caa.png">
