@@ -18,6 +18,10 @@ John is an avid fan of street basketball and used the app to organize a few even
 
 ### Scenario
 1. He opens the app.
+
+![Web yeni kullanici](https://user-images.githubusercontent.com/81261090/115283703-62b0a280-a154-11eb-87b6-0e6db79c8b91.png)
+![YeniKullanici](https://user-images.githubusercontent.com/81261090/115283707-63e1cf80-a154-11eb-92a3-028c9c05d75d.png)
+
 2. He logs in to her account by entering e-mail and password.
 3. On android when "+" button on the footer of the homepage is clicked and on web when "create event" on the side bar is clicked, event creation screen shows up.
 
