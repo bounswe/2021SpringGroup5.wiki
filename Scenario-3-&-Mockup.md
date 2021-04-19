@@ -16,7 +16,26 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 - He already has an account in the application. He has been participating in sports events using this application back in Antalya to meet new people and have a healthy habit. 
 - He has already signed in to the application so when he clicks the application, the home page shows up.
 
-## Scenario
+### Scenario
+1. Ali clicks the application then the home page is shown on the screen.
+2. He clicks the event search page to discover events.
+3. On the search page, there is a button to go to map to search events and also a search bar to type the keywords of a requested event. Ali uses search bar and types basketball.
+4. List of basketball events from random locations are listed. 
+5. He filters the posts to find better results. He wants to find a basketball game that will occur in Kadıköy at this weekend. 
+6. Filtered results are listed on the page. He clicks the first event post that occurs on the page.
+
+## Acceptance Criteria 
+- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
+- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.
+- **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.<br>
+- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
+    - ***1.2.3.1.4.1*** event’s date and time <br>
+    - ***1.2.3.1.4.2*** location <br>
+    - ***1.2.3.1.4.3*** sport type <br>
+    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
+    - ***1.2.3.1.4.8*** name of the event <br>
+
+## Mockup
 1. Ali clicks the application then the home page is shown on the screen.
 2. He clicks the event search page to discover events.
 
@@ -59,16 +78,6 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 </p>
 
 
-## Acceptance Criteria 
-- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
-- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.
-- **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.<br>
-- ***1.2.3.1.4*** The following information about the event shall be shown: <br>
-    - ***1.2.3.1.4.1*** event’s date and time <br>
-    - ***1.2.3.1.4.2*** location <br>
-    - ***1.2.3.1.4.3*** sport type <br>
-    - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
-    - ***1.2.3.1.4.8*** name of the event <br>
 
 
 
