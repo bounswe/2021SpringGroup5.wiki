@@ -23,14 +23,14 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 ### Scenario
 1. From his profile page, he goes to My Events tab. He can view the events he has created so far in this page.<br>
 2. He clicks the View Details button of the event called "Drew's Streetball".<br>
-3. He views the event details here. There is nothing he wishes to change but he scrolls down to check if there are any problems.<br>
+3. He views the event details here. There is nothing he wishes to change but he scrolls down to check if there are any problems. (There is no scroll for web, all details are shown in a single page)<br>
 4. He wants to see the participants. So he clicks the View Participants button.<br>
-5. He is in the Participants page. There are no selected participants yet and there are 3 applicants. The applicants are listed with their 
-profile pictures, names and usernames. He sees that all 3 applicants are his old friends. He starts approving.<br>
+5. He is in the Participants page. There are no selected participants yet and there are 3 applicants. The applicants are listed with their profile pictures, names and usernames. He sees that all 3 applicants are his old friends. He starts approving.<br>
 6. As he approves the applicants, the participant counts in the above bar change. Also, the accepted participants profile page border turns green and their event participation status below their username is updated.<br>
 7. He continues to approve. For the approved applicants, the approve button changes to withdraw, which allows the event creator to take the user back to waiting state.<br>
 8. He finishes approving all his 3 old friends' requests. He wonders the participant analytics as he haven't heard from them for a while. He clicks the View Participant Analytics button.<br>
 9. He views the statistics about the participants of the event in this page. <br>
+10. With the joy of reuniting with his old street ball gang, he quits the app (or the web page). <br>
 11. He goes to the Play Store and gives 5 starts, leaves a thankful comment.<br>
 
 ### Acceptance Criteria
