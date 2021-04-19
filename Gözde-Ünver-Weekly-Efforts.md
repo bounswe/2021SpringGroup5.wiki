@@ -23,11 +23,11 @@
    Type of work: Meeting with TA<br>
 
 6. Task: I updated the requirements according to the feedbacks that our TA gave and the detailed description can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/68).<br>
-   Duration: 15 mins<br>
+   Duration: 25 mins<br>
    Type of work: Updates on project requirements<br>
 
 7. Task: I added the acceptance criteria to [scenario 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)<br>
-   Duration: 10 mins<br>
+   Duration: 15 mins<br>
    Type of work: Documentation<br>
 
 8. Task: I checked the mockups and examined them whether they are relevant to our requirements, scenarios and also relevant to other mockup pages. When there is an irrelevance in pages, I contacted with team members to add/subtract features from the pages.<br>
