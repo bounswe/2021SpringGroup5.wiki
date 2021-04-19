@@ -29,6 +29,29 @@
    Duration: 30 min <br/>
    Type of work: Documentation <br/>
 
+Issues I created:
+
+[issue1](https://github.com/bounswe/2021SpringGroup5/issues/61)
+
+[issue2](https://github.com/bounswe/2021SpringGroup5/issues/62)
+
+[issue3](https://github.com/bounswe/2021SpringGroup5/issues/60)
+
+[issue4](https://github.com/bounswe/2021SpringGroup5/issues/63)
+
+[issue5](https://github.com/bounswe/2021SpringGroup5/issues/64)
+
+[issue6](https://github.com/bounswe/2021SpringGroup5/issues/65)
+
+[issue7](https://github.com/bounswe/2021SpringGroup5/issues/66)
+
+Mockups I created are in these pages:
+
+[Scenario1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)
+
+[Scenario4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
+
+
 ## Weekly Effort (30.03.2021 - 08.04.2021)
 1. Task: First team meeting to decide the project.<br/>
    Duration: 1 hour<br/>
