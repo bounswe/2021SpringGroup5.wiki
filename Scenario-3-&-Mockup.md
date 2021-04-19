@@ -27,6 +27,6 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 ## Acceptance Criteria 
 - **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
 - **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.
-- ***1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.<br>
+- **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.<br>
 
 
