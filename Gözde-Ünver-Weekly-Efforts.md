@@ -1,4 +1,16 @@
 <details>
+<summary>Weekly effort (20.04.2021 - 30.04.2021)</summary>
+
+1. Task: We had a team meeting to split the tasks. During the meeting we wrote down the the blueprint of the class diagram by each of us writing fields&methods of some of the classes. I wrote some on notification and analytics.<br>
+   Duration: 1,5 hours<br>
+   Type of work: Meeting, task sharing, documentation.
+
+2. Task: I wrote new project requirements (1.2.3.4, 1.2.4.4, 1.1.2.21) according to the feedbacks we received from professor. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/76)<br>
+   Duration: 15 mins <br>
+   Type of work: Documentation<br>
+</details>
+
+<details>
 <summary>Weekly effort (13.04.2021 - 19.04.2021)</summary>
 
 1. Task: We had a team meeting about how we should create scenarios and mock-ups. <br/>
