@@ -69,6 +69,7 @@ recommendations from the system.<br/>
 - **1.1.2.18** Users shall be able to block other users. <br/>
 - **1.1.2.19** Users shall be able to report posts and other users.<br/>
 - **1.1.2.20** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
+- **1.1.2.21** User shall feedback other users' skill levels and according to these feedbacks skill levels may increase or decrease.
 
 ### 1.1.3 Sign Up <br>
 
@@ -97,7 +98,7 @@ recommendations from the system.<br/>
 - ***1.2.1.1.5*** The username shall be non-taken <br>
 - ***1.2.1.1.6*** Password shall be at least 6 characters long, containing at least one number and one letter and containing only alphanumeric characters. <br>
 - ***1.2.1.1.7*** Password shall be asked twice <br>
-- ***1.2.1.1.8*** After registration steps are completed, users shall enter the kinds of sports they are interested in and their skill levels in those sports. <br>
+- ***1.2.1.1.8*** After registration steps are completed, users shall enter multiple kinds of sports they are interested in and their skill levels in those sports. <br>
 
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
@@ -141,6 +142,8 @@ recommendations from the system.<br/>
 
 - **1.2.4.1** In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.<br>
 - **1.2.4.2** In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.
+- **1.2.4.3** In the posts about sports equipments, there shall be a place to specify the location of the shop if the shop is not only online and also has a store.
+- **1.2.4.4** In the posts about sports equipments, there shall be comment section where users are able to ask questions about the post.
 
 ### 1.2.5 Search
 
@@ -153,7 +156,7 @@ recommendations from the system.<br/>
 
 **1.2.5.2 Sports equipments**
 
-- **1.2.5.2.1** On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports.
+- **1.2.5.2.1** On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports, location information that is stated in the post.
 
 ### 1.2.6 Recommendation <br>
 
