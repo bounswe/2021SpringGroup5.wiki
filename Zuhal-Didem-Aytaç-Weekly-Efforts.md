@@ -170,3 +170,15 @@ In the participant analytics page, the user can view statistics about the users 
 After the team meeting, we decided to have an additional scenario that matches the mockups and shows an additional and important functionality, which is participant selection. The related issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/67) and the resulting Wiki page is [here](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup). I tried to create a scenario that is consistent with the mockups I have prepared. (These are inspired by the movie [Uncle Drew](https://www.imdb.com/title/tt7334528/) which I enjoyed a lot.) I wrote about the persona, user story and the goals and preconditions. I tried to write a simple but covering scenario. Gozde helped me with this task and wrote the acceptance criteria.<br/>
 
 </details>
+
+
+<details>
+<summary>Sprint 4 (19.04.2021 - 30.04.2021)</summary>
+
+### Completed Tasks 
+
+* Task: Team meeting #8 (on new assignment & class diagram)  <br/>
+  Duration: 1 hour ? <br/>
+  Type of work: Meeting <br/>
+
+</details>
