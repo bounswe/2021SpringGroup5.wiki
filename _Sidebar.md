@@ -23,6 +23,7 @@
    * [Scenario 2](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-2-&-Mockup)
    * [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
    * [Scenario 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
+-  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 -  [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
 
 
