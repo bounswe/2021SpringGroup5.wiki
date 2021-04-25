@@ -153,6 +153,7 @@ recommendations from the system.<br/>
 - **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.<br>
 - **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event. <br>
 - **1.2.5.1.4** Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee). <br>
+- **1.2.5.1.5** When user wants to filter the results near a location, he/she shall be able to change the radius of the location circle so that events in the circle are presented. 
 
 **1.2.5.2 Sports equipments**
 
