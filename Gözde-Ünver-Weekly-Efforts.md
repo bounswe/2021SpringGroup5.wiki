@@ -5,9 +5,18 @@
    Duration: 1,5 hours<br>
    Type of work: Meeting, task sharing, documentation.
 
-2. Task: I wrote new project requirements (1.2.3.4, 1.2.4.4, 1.1.2.21) according to the feedbacks we received from professor. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/76)<br>
+2. Task: I wrote new project requirements (1.1.2.21, 1.2.4.3, 1.2.4.4, 1.2.5.1.5, 1.2.5.2.2, 1.2.5.2.3, 1.2.5.2.4) according to the feedbacks we received from professor. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/76)<br>
    Duration: 15 mins <br>
    Type of work: Documentation<br>
+
+3. Task: I reviewed class diagram and noted the things needed to be changed to Furkan. Dependency arrows were pointing the opposite and I asked him to modify createPost method of user class. <br>
+   Duration: 20 mins <br>
+   Type of work: Reviewing class diagram<br>
+
+4. Task: I created sport event creation and apply to sport event sequence diagrams and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/78)<br>
+   Duration: 1,5 hours <br>
+   Type of work: Creating sequence diagram, documentation
+
 </details>
 
 <details>
