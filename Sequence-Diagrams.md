@@ -1,10 +1,10 @@
 ### Sport event creation
-<img width="617"  src="https://user-images.githubusercontent.com/56361766/116050951-bd7c5980-a680-11eb-8d7e-3321b756abf1.png">
+<img width="610"  src="https://user-images.githubusercontent.com/56361766/116071597-c24c0800-a696-11eb-9e22-089ce7b52606.png">
 
 ***
 
 ### Apply to a sport event
-<img width="600" src="https://user-images.githubusercontent.com/56361766/116054878-d129bf00-a684-11eb-936e-9585c8682b87.png">
+<img width="600" src="https://user-images.githubusercontent.com/56361766/116071572-bbbd9080-a696-11eb-95b3-97e8be2974d3.png">
 
 ***
 
