@@ -4,6 +4,7 @@
 ***
 
 ### Apply to a sport event
+User views the details of the event then clicks apply to event button and waits to be accepted as a participant.
 <img width="630" src="https://user-images.githubusercontent.com/56361766/116258728-dd457780-a77d-11eb-94d2-0823cd8f8c77.png">
 
 ***
