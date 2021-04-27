@@ -4,7 +4,7 @@
 ***
 
 ### Apply to a sport event
-<img width="600" src="https://user-images.githubusercontent.com/56361766/116071572-bbbd9080-a696-11eb-95b3-97e8be2974d3.png">
+<img width="630" src="https://user-images.githubusercontent.com/56361766/116258728-dd457780-a77d-11eb-94d2-0823cd8f8c77.png">
 
 ***
 
