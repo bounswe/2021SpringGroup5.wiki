@@ -173,12 +173,22 @@ After the team meeting, we decided to have an additional scenario that matches t
 
 
 <details>
-<summary>Sprint 4 (19.04.2021 - 30.04.2021)</summary>
+<summary>Sprint 4 (19.04.2021 - 29.04.2021)</summary>
 
 ### Completed Tasks 
 
 * Task: Team meeting #8 (on new assignment & class diagram)  <br/>
-  Duration: 1 hour ? <br/>
-  Type of work: Meeting <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Meeting, Documentation <br/>
+  Detail: We sketched the class diagram, I worked on the fields and methods of the Event class <br/>
+
+* Task: Creating sequence diagrams for postponing and event and approving an applicant [issue#79](https://github.com/bounswe/2021SpringGroup5/issues/79)  <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Documentation <br/>
+  Detail:  Diagrams can be seen at [sequence diagrams Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams) <br/>
+
+* Task: Reviewing previous years repositories Milestones for new assignment  <br/>
+  Duration: 40 minutes <br/>
+  Type of work: Research <br/>
 
 </details>
