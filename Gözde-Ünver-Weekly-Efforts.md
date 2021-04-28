@@ -1,4 +1,11 @@
 <details>
+<summary>Weekly effort (27.04.2021 - 03.05.2021)</summary>
+
+1. Task:
+
+</details>
+
+<details>
 <summary>Weekly effort (20.04.2021 - 26.04.2021)</summary>
 
 1. Task: I studied UML diagrams.<br>
