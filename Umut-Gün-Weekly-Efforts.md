@@ -123,7 +123,7 @@
 
    Duration: 1.5 hours
 
-   Type of work: Documentation
+   Type of work: Task assigning
 
 *  Task: TA meeting
 
@@ -135,7 +135,7 @@
    
    Duration: 30 minutes
 
-   Type of work: Diagrams
+   Type of work: Task assigning
 
 *  Task: Documenting personal weekly efforts
 
