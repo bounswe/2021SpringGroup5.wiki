@@ -151,6 +151,8 @@ Type of work: Meeting and Discussion
 
    Type of work: Communication
 
+</details>
+
 <details>
 
 <summary>Week 5 (19.03.2021 - 25.03.2021)</summary>
