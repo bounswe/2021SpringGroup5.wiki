@@ -173,7 +173,7 @@ After the team meeting, we decided to have an additional scenario that matches t
 
 
 <details>
-<summary>Sprint 4 (19.04.2021 - 29.04.2021)</summary>
+<summary>Sprint 4 (19.04.2021 - 02.05.2021)</summary>
 
 ### Completed Tasks 
 
@@ -191,4 +191,52 @@ After the team meeting, we decided to have an additional scenario that matches t
   Duration: 40 minutes <br/>
   Type of work: Research <br/>
 
+* Task: Team meeting #9 (with the TA)  <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting, Documentation <br/>
+  Details: We reviewed the work we have done for the assignment, I explained the sequence diagrams I have prepared and got feedbacks <br/>
+
+* Task: Updating the sequence diagrams after the team meeting [issue#81](https://github.com/bounswe/2021SpringGroup5/issues/81) <br/>
+  Duration: 20 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: Documenting personal weekly efforts [issue#9](https://github.com/bounswe/2021SpringGroup5/issues/9) <br/>
+  Duration: 10 minutes <br/>
+  Type of Work: Documentation <br/>
+
+* Task: Documenting details about the Sequence Diagrams <br/>
+  Duration: 20 minutes <br/>
+  Type of Work: Documentation <br/>
+
+
+### Related Wiki Pages
+* [sequence diagrams Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
+### Resources - References
+* [draw.io](https://app.diagrams.net/)
+
+### Note
+Until now, I used the sprint notation rather than week notation (that felt more comfortable because tasks and assignments were not in accordance with calendar weeks). From this week on, I will change to the week notation as the TA stated it would be better
+
+### Details About the Sequence Diagrams
+I was responsible for sequence diagrams for postponing an event and approving a participant. Related issues are [issue#79](https://github.com/bounswe/2021SpringGroup5/issues/79) and [issue#81](https://github.com/bounswe/2021SpringGroup5/issues/81).<br/>
+The sequence diagrams had some updates after the meeting with the TA, the updates done and new-old versions are available on the issue pages. The [sequence diagrams Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams) has the most recent version.
+
+I consulted the [class diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram) and [project requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements) while preparing the diagrams. 
+
+Postpone event sequence diagram shows the sequence when the creator of an event tries to postpone the event date and time using the Postpone Event button on the Event Details page (the one specific to the event creator). The necessary conditions for a specific event to a specified date are check within the checkPostponeCriteria function. It requires the specified date to be in the future, the specific event to be upcoming (not past or live) and the user requesting the postpone to be the creator of that specific event. If these conditions are satisfied the event date and time is updated. If not, no action is taken.
+
+Select participant sequence diagram shows the sequence when the creator of an event tries to accept the application of a specific user on the Event Participants page (the one specific to the event creator).  The necessary conditions for a specific user to be approved to join a specified event are the specific event to be upcoming (not past or live) and the user requesting the approve to be the creator of that specific event. If these conditions are satisfied the application's status changes for that specific application. If not, no action is taken.
+
+</details>
+
+<details>
+<summary>Week? (03.05.2021 - 09.05.2021)</summary>
+
+### Completed Tasks 
+* Task:    <br/>
+  Duration:  <br/>
+  Type of work:  <br/>
+  Details:  <br/>
+### Related Wiki Pages
+### Resources - References
 </details>
