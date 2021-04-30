@@ -11,14 +11,12 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Postpone a sport event
-<img width="630" src="https://user-images.githubusercontent.com/48058901/116260467-627d5c00-a77f-11eb-80d9-ebeadde25c6e.png">
-
+<img width="630" src="https://user-images.githubusercontent.com/48058901/116687136-5d0d5500-a9bd-11eb-829f-e1f559865ec9.png">
 
 ***
 
 ### Approve a participant
-<img width="630" src="https://user-images.githubusercontent.com/48058901/116431681-abe9ac00-a850-11eb-922e-92f12ca8bc41.png">
-
+<img width="630" src="https://user-images.githubusercontent.com/48058901/116687139-5e3e8200-a9bd-11eb-8f46-d95a9930d475.png">
 
 ***
 
