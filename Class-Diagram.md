@@ -1,1 +1,1 @@
-![UML class - UML Class-2](https://user-images.githubusercontent.com/46852761/116009427-41ebbf80-a622-11eb-8991-e22d19b10540.png)
+![UML class - UML Class-3](https://user-images.githubusercontent.com/46852761/116685570-3fd78700-a9bb-11eb-8afc-cb8bd77e86af.png)
