@@ -7,7 +7,7 @@
 1. Task: Team meeting to share tasks. We started a sketch of class digram.<br/>
    Duration: 2 hours<br/>
    Type of work: Team meeting, task sharing<br/>
-2. Task: Taken the meeting notes and added them to the wiki
+2. Task: Taken the meeting notes and added them to the wiki.<br/>
    Duration: 15 minutes<br/>
    Type of work: Documentation<br/>
 
