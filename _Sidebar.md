@@ -25,6 +25,7 @@
    * [Scenario 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
 -  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 -  [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
+-  [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
 
 
 ### 📔 Meeting Notes
