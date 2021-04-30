@@ -42,3 +42,9 @@ User views the details of the event then clicks apply to event button and waits 
 
 ### Login
 <img width="630" src="https://user-images.githubusercontent.com/16627402/116673960-b1f49f80-a9ac-11eb-8afc-a5933ca954a0.png">
+
+
+***
+
+### Search Event Post
+![Search Event Post](https://user-images.githubusercontent.com/81261090/116676278-75767300-a9af-11eb-85e5-c6cc8aab5d3a.png)
