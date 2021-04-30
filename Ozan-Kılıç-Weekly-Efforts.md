@@ -192,6 +192,7 @@ Type of work: Meeting and Discussion
 <details>
 
 <summary>Week 6 (26.04.2021 - 02.05.2021)</summary>
+
 *  Task: Search event post sequence diagram
 
    Duration: 1 hours
