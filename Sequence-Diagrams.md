@@ -22,25 +22,25 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Equipment post creation
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116673786-79ed5c80-a9ac-11eb-9264-5897868e4454.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116744135-9320f800-aa02-11eb-9079-a6a07d4e30ce.png">
 
 
 ***
 
 ### Equipment post comment
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116673875-95586780-a9ac-11eb-9351-2fc75fccd213.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116744207-aaf87c00-aa02-11eb-9d23-5deb1d57fc06.png">
 
 
 ***
 
 ### Sign Up
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116673924-a4d7b080-a9ac-11eb-9440-79f39dddabe7.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116744234-bb105b80-aa02-11eb-8120-7e3eb29056c0.png">
 
 
 ***
 
 ### Login
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116673960-b1f49f80-a9ac-11eb-8afc-a5933ca954a0.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116744296-ca8fa480-aa02-11eb-93ef-bfdb248e61a0.png">
 
 
 ***
