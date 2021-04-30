@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary>Week 2 (29.03.2021 - 04.03.2021)</summary>
+<summary>Week 2 (29.03.2021 - 04.04.2021)</summary>
 
 *  Task: Team meeting for choosing the project
 
@@ -94,7 +94,7 @@
 </details>
 
 <details>
-<summary>Week 3 (05.03.2021 - 11.03.2021)</summary>
+<summary>Week 3 (05.04.2021 - 11.04.2021)</summary>
 
 * Task: Team meeting 
 
@@ -119,7 +119,7 @@ Type of work: Meeting and Discussion
 
 <details>
 
-<summary>Week 4 (12.03.2021 - 18.03.2021)</summary>
+<summary>Week 4 (12.04.2021 - 18.04.2021)</summary>
 
 *  Task: Team meeting about mockups and scenarios
 
@@ -155,7 +155,7 @@ Type of work: Meeting and Discussion
 
 <details>
 
-<summary>Week 5 (19.03.2021 - 25.03.2021)</summary>
+<summary>Week 5 (19.04.2021 - 25.04.2021)</summary>
 
 *  Task: Team meeting about Diagrams 
 
@@ -188,3 +188,42 @@ Type of work: Meeting and Discussion
    Type of work: Preparation for work
 
 </details>
+
+<details>
+
+<summary>Week 6 (26.04.2021 - 02.05.2021)</summary>
+*  Task: Search event post sequence diagram
+
+   Duration: 1 hours
+
+   Type of work: Diagram design
+
+*  Task: Send badge sequence diagram
+
+   Duration: 1 hours
+
+   Type of work: Diagram design
+
+*  Task: Mailing with TA to arrange a customer meeting
+
+   Duration: 5 minutes
+
+   Type of work: Communication
+
+*  Task: Meeting with TA
+
+   Duration: 2 hours
+
+   Type of work: Meeting
+
+*  Task: Meeting notes
+
+   Duration: 30 minutes
+
+   Type of work: Meeting Notes
+
+*  Task: Meeting for next assignment
+
+   Duration: 2 hours
+
+   Type of work: Team meeting
