@@ -1,3 +1,16 @@
+# (26.04.2021 - 02.05.2021)
+1. Task: Created use case diagram with Mehmet Fatih Aksoy and Salih Bedirhan Eker.<br/>
+   Duration: 2 hours<br/>
+   Type of work: Creating use case diagram<br/>
+
+# (19.04.2021 - 25.04.2021)
+1. Task: Team meeting to share tasks. We started a sketch of class digram.<br/>
+   Duration: 2 hours<br/>
+   Type of work: Team meeting, task sharing<br/>
+2. Task: Taken the meeting notes and added them to the wiki
+   Duration: 15 minutes<br/>
+   Type of work: Documentation<br/>
+
 # (09.04.2021 - 18.04.2021)
 1. Task: Team meeting about scenarios and mock-ups <br/>
    Duration: 2 hours<br/>
