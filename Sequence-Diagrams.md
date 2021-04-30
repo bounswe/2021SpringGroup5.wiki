@@ -1,11 +1,12 @@
 ### Sport event creation
-<img width="612" src="https://user-images.githubusercontent.com/56361766/116449071-7221a100-a862-11eb-8290-c1938dc4c533.png">
+<img width="630"  src="https://user-images.githubusercontent.com/56361766/116696955-3a823880-a9cb-11eb-9e0b-81375ab2dc34.png">
+
 
 ***
 
 ### Apply to a sport event
 User views the details of the event then clicks apply to event button and waits to be accepted as a participant.
-<img width="630"  src="https://user-images.githubusercontent.com/56361766/116449463-df353680-a862-11eb-8d0f-91ce388043f8.png">
+<img width="630"  src="https://user-images.githubusercontent.com/56361766/116697112-774e2f80-a9cb-11eb-9139-c38a05aa148c.png">
 
 
 ***
