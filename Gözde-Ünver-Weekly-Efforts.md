@@ -1,7 +1,13 @@
 <details>
 <summary>Weekly effort (27.04.2021 - 03.05.2021)</summary>
 
-1. Task:
+1. Task: We had a meeting with our TA to review our class diagram, use case diagram and sequence diagrams. I wrote down the things I should modify on the sequence diagrams I created.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting, writing down feedbacks<br>
+
+2. Task: I modified sequence diagrams I created. I reopened my create sequence diagram [issue](https://github.com/bounswe/2021SpringGroup5/issues/78). Details of my modifications can be seen there.<br>
+   Duration: 40 mins<br>
+   Type of work: Update on sequence diagrams, documentation, issue reopening<br>
 
 </details>
 
