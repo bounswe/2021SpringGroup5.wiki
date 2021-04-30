@@ -14,23 +14,27 @@
 <details>
 <summary>Weekly effort (20.04.2021 - 26.04.2021)</summary>
 
-1. Task: I studied UML diagrams.<br>
-   Duration: 2 hours <br>
+1. Task: I studied UML diagrams. I read lecture slides and read from this [web site](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)<br>
+   Duration: 2,5 hours <br>
    Type of work: Studying current lecture topic<br>
 
 2. Task: We had a team meeting to split the tasks. During the meeting we wrote down the the blueprint of the class diagram by each of us writing fields&methods of some of the classes. I wrote some on notification and analytics.<br>
    Duration: 1,5 hours<br>
    Type of work: Meeting, task sharing, documentation.
 
-3. Task: I wrote new project requirements (1.1.2.21, 1.2.4.3, 1.2.4.4, 1.2.5.1.5, 1.2.5.2.2, 1.2.5.2.3, 1.2.5.2.4) according to the feedbacks we received from professor. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/76)<br>
+3. Task: I reviewed previous years' sequence diagrams.<br>
+   Duration: 40 mins<br>
+   Type of work: Research<br>
+
+4. Task: I wrote new project requirements (1.1.2.21, 1.2.4.3, 1.2.4.4, 1.2.5.1.5, 1.2.5.2.2, 1.2.5.2.3, 1.2.5.2.4) according to the feedbacks we received from professor. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/76)<br>
    Duration: 15 mins <br>
    Type of work: Documentation<br>
 
-4. Task: I reviewed class diagram and noted the things needed to be changed to Furkan. Dependency arrows were pointing the opposite and I asked him to modify createPost method of user class. <br>
+5. Task: I reviewed class diagram and noted the things needed to be changed to Furkan. Dependency arrows were pointing the opposite and I asked him to modify createPost method of user class. <br>
    Duration: 20 mins <br>
    Type of work: Reviewing class diagram<br>
 
-5. Task: I created sport event creation and apply to sport event sequence diagrams and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/78)<br>
+6. Task: I created sport event creation and apply to sport event sequence diagrams and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/78)<br>
    Duration: 1,5 hours <br>
    Type of work: Creating sequence diagram, documentation
 
