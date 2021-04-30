@@ -18,3 +18,27 @@ User views the details of the event then clicks apply to event button and waits 
 
 ### Approve a participant
 <img width="630" src="https://user-images.githubusercontent.com/48058901/116431681-abe9ac00-a850-11eb-922e-92f12ca8bc41.png">
+
+
+***
+
+### Equipment post creation
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116673786-79ed5c80-a9ac-11eb-9264-5897868e4454.png">
+
+
+***
+
+### Equipment post comment
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116673875-95586780-a9ac-11eb-9351-2fc75fccd213.png">
+
+
+***
+
+### Sign Up
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116673924-a4d7b080-a9ac-11eb-9440-79f39dddabe7.png">
+
+
+***
+
+### Login
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116673960-b1f49f80-a9ac-11eb-8afc-a5933ca954a0.png">
