@@ -1,3 +1,44 @@
+## Weekly Effort (27.04.2021 - 03.05.2021)
+
+1. Task: We had a meeting with TA. We reviewed our diagrams. <br/>
+   Duration: 2 hours <br/>
+   Type of work: Meeting <br/>
+
+2. Task: We had a meeting with Berkay and Fatih. We redesigned the Use Case Diagram according to the feedback. <br/>
+   Duration: 1.5 hours  <br/>
+   Type of work: Meeting and Design  <br/>
+
+3. Task: I study some points that we could not finalize.  <br/>
+   Duration: 30min  <br/>
+   Type of work: Self improvement
+
+4. Task: I continued the design of Use Case Diagram. Also I asked TA about the diagram and I correct necessarry points according to feedback. <br/>
+   Duration: 1 hour  <br/>
+   Type of work: Design and Documentation
+
+5. Task: I open an [issue](https://github.com/bounswe/2021SpringGroup5/issues/82) about Use Case Diagram and uploaded first and second versions of the diagram.  <br/>
+   Duration: 5 min <br/>
+   Type of work: Documentation  <br/>
+
+
+## Weekly Effort (20.04.2021 - 26.04.2021)
+
+1. Task: We had a team meeting in order to share the work. Also we make an initial schema for the class diagram. <br/>
+   Duration: 1.5 hours <br/>
+   Type of work: Meeting and Documentation <br/>
+
+2. Task: I studied lecture slides about Class, Sequence and Use Case Diagrams. <br/>
+   Duration: 1 hour <br/>
+   Type of work: Research <br/>
+
+3. Task: I went over previous years pages. <br/>
+   Duration: 45 min <br/>
+   Type of work: Research <br/>
+
+4. Task: We had a meeting with Berkay and Fatih. We designed Use Case Diagram. <br/>
+   Duration: 2 hours <br/>
+   Type of work: Design
+
 ## Weekly Effort (9.04.2021 - 19.04.2021)
 
 1. Task: Meeting with the team about creating scenerios and mockups. <br/>
