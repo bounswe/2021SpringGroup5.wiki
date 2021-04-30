@@ -107,34 +107,41 @@
 
 ## Assignment 4 (19.04.2021 - 02.05.2021)
 
-*Task: Team meeting for class diagram
-Duration: 1.5 hours
-Type of work: Meeting
+*  Task: Team meeting for class diagram
 
+   Duration: 1.5 hours
 
-*Task: Reviewing previous years repositories for diagrams
-Duration: 30 minutes
-Type of work: Research
+   Type of work: Meeting
 
+*  Task: Reviewing previous years repositories for diagrams
+   
+   Duration: 30 minutes
+   
+   Type of work: Research
 
-*Task: Creating equipment post page, equipment post comment, sign up, login sequence diagrams
-Duration: 1.5 hours
-Type of work: Documentation
+*  Task: Creating equipment post page, equipment post comment, sign up, login sequence diagrams
 
+   Duration: 1.5 hours
 
-*Task: TA meeting
-Duration: 2 hours
-Type of work: Meeting
+   Type of work: Documentation
 
+*  Task: TA meeting
 
-*Task: Updating the sequence diagrams after TA meeting
-Duration: 30 minutes
-Type of work: Diagrams
+   Duration: 2 hours
 
+   Type of work: Meeting
 
-*Task: Documenting personal weekly efforts
-Duration: 15 minutes
-Type of Work: Documentation
+*  Task: Updating the sequence diagrams after TA meeting
+   
+   Duration: 30 minutes
+
+   Type of work: Diagrams
+
+*  Task: Documenting personal weekly efforts
+
+   Duration: 15 minutes
+
+   Type of Work: Documentation
 
 ## Week 5 (03.05.2021 - 09.05.2021)
 
