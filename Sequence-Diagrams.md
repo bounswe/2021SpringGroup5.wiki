@@ -46,4 +46,4 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Search Event Post
-![Search Event Post](https://user-images.githubusercontent.com/81261090/116676278-75767300-a9af-11eb-85e5-c6cc8aab5d3a.png)
+![Search Event Post](https://user-images.githubusercontent.com/81261090/116746394-16dbe400-aa05-11eb-8e1c-c5bf47630737.png)
