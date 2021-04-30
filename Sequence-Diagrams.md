@@ -47,3 +47,9 @@ User views the details of the event then clicks apply to event button and waits 
 
 ### Search Event Post
 ![Search Event Post](https://user-images.githubusercontent.com/81261090/116746394-16dbe400-aa05-11eb-8e1c-c5bf47630737.png)
+
+
+***
+
+### Send Badge
+![Send Badge](https://user-images.githubusercontent.com/81261090/116754135-e306bb80-aa10-11eb-96da-aa9cac3a5f41.png)
