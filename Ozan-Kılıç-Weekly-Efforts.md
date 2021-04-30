@@ -184,3 +184,5 @@ Type of work: Meeting and Discussion
    Duration: 1 hours
 
    Type of work: Preparation for work
+
+</details>
