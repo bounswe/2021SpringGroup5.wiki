@@ -151,6 +151,36 @@ Type of work: Meeting and Discussion
 
    Type of work: Communication
 
+<details>
 
+<summary>Week 5 (19.03.2021 - 25.03.2021)</summary>
 
+*  Task: Team meeting about Diagrams 
 
+   Duration: 2 hours
+
+   Type of work: Team meeting
+
+*  Task: Class diagram drawing 
+
+   Duration: 1 hours
+
+   Type of work: Collaborative work
+
+*  Task: Asking questions from last team meeting to TA via e-mail
+
+   Duration: 15 minutes
+
+   Type of work: Communication 
+
+*  Task: Asking questions from last team meeting to TA via e-mail (About signup/signin and Connector methods in sequence diagram)
+
+   Duration: 15 minutes
+
+   Type of work: Communication 
+
+*  Task: Working on sequence diagrams
+
+   Duration: 1 hours
+
+   Type of work: Preparation for work
