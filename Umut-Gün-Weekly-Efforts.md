@@ -1,4 +1,4 @@
-## Week 1 (22.03.2021 - 28.03.2021)
+## Assignment 1 (22.03.2021 - 28.03.2021)
 *   Task: First Team meeting
 
     Duration: 1 hour
@@ -40,7 +40,7 @@
 
 
 
-## Week 2 (30.03.2021 - 08.04.2021)
+## Assignment 2 (30.03.2021 - 08.04.2021)
 
 *  Task: Team meeting to decide the project
 
@@ -73,7 +73,7 @@
 
    Type of work: Documentation
 
-## Week 3 (09.04.2021 - 19.04.2021)
+## Assignment 3 (09.04.2021 - 19.04.2021)
 
 *  Task: Team meeting
    
@@ -104,3 +104,37 @@
    Duration: 15 minutes
 
    Type of Work: Documentation
+
+## Assignment 4 (19.04.2021 - 02.05.2021)
+
+*Task: Team meeting for class diagram
+Duration: 1.5 hours
+Type of work: Meeting
+
+
+*Task: Reviewing previous years repositories for diagrams
+Duration: 30 minutes
+Type of work: Research
+
+
+*Task: Creating equipment post page, equipment post comment, sign up, login sequence diagrams
+Duration: 1.5 hours
+Type of work: Documentation
+
+
+*Task: TA meeting
+Duration: 2 hours
+Type of work: Meeting
+
+
+*Task: Updating the sequence diagrams after TA meeting
+Duration: 30 minutes
+Type of work: Diagrams
+
+
+*Task: Documenting personal weekly efforts
+Duration: 15 minutes
+Type of Work: Documentation
+
+## Week 5 (03.05.2021 - 09.05.2021)
+
