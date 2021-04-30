@@ -1,7 +1,15 @@
 # (26.04.2021 - 02.05.2021)
-1. Task: Created use case diagram with Mehmet Fatih Aksoy and Salih Bedirhan Eker.<br/>
+1. Task: Created the first draft of use case diagram with Mehmet Fatih Aksoy and Salih Bedirhan Eker.<br/>
    Duration: 2 hours<br/>
-   Type of work: Creating use case diagram<br/>
+   Type of work: Documentation<br/>
+
+2. Task: We had a meeting with our TA about class diagram, sequence diagram and use case diagram.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting, feedback<br>
+
+3. Task: Salih Bedirhan Eker, Mehmet Fatih Aksoy and I modified use case diagram according to the feedback given by TA.<br>
+   Duration: 2.5 hours<br>
+   Type of work: Documentation<br>
 
 # (19.04.2021 - 25.04.2021)
 1. Task: Team meeting to share tasks. We started a sketch of class digram.<br/>
