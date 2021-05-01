@@ -172,3 +172,72 @@ Type of work: Meeting and Discussion
 
 </details>
 
+<details>
+<summary><b>Week 4 (20.04.2021 - 30.04.2021)</b></summary>
+
+
+### **Summary**
+
+*Firstly, we did a team meeting for understanding diagrams and distributed tasks. Also, we created a template on Excel for class diagram. I took the job that creating Class Diagram with Kemal.*
+
+*Kemal and I met to create Class Diagram. Firstly, we edit the template we create, we add new functions and new fields to Excel. After, we create Class Diagram via [lucid.app](https://www.lucidchart.com/pages/). It takes almost 5 hour to finish Class Diagram.*
+
+*I updated Class Diagram. There was a misusage of the arrows and the diagram's class was not enough to describe project so I updated it. 
+I communicate with other team members and they gave feedback about the diagram so I edit diagram according to feedbacks.* 
+
+*We meet with instructor and Kemal and I change the class diagram according to feedback that is:*
+
+- *Move the create functions to their own class so that it will be easily accessible.*
+- *Change filter engine, search engine and sorting engine, they will contain the information as a field not parameters.*
+- *Create different functions for filter, sort and search, one for equipment posts one for event post.*
+
+### **Tasks**
+
+1. Task: Team meeting for diagrams <br/>
+Duration: 2 hour <br/>
+Type of work: Meeting and Discussion <br/>
+
+
+2. Task: Meeting with Kemal to create Class Diagram <br/>
+Duration: 5 hour <br/>
+Type of work: Meeting and Documentation
+
+
+3. Task: Update Class Diagram <br/>
+Duration: 2 hour <br>
+Type of work: Documentation
+
+
+4. Task: Edit Class Diagram according to feedback by other teammates <br/>
+Duration: 1 hour <br/> 
+Type of work: Documentation
+
+
+5. Task: Meeting with instructor <br>
+Duration: 2 hour <br/>
+Type of work: Meeting and Discussion
+
+
+6. Task: Edit Class Diagram according to feedback by instructor <br/>
+Duration: 1 hour <br/>
+Type of work: Documentation
+
+
+
+### **Related Pages**
+
+- [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
+
+### **Link to issues**
+
+- [#77](https://github.com/bounswe/2021SpringGroup5/issues/77)
+
+### **References**
+
+- [https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-aggregation-vs-composition/](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-aggregation-vs-composition/)
+- [https://www.lucidchart.com/pages/](https://www.lucidchart.com/pages/)
+- [http://www.herongyang.com/UML/Class-Diagram-Realization-Notation.html](http://www.herongyang.com/UML/Class-Diagram-Realization-Notation.html)
+</details>
+
+
+
