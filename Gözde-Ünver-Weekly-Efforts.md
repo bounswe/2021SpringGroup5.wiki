@@ -9,6 +9,10 @@
    Duration: 40 mins<br>
    Type of work: Update on sequence diagrams, documentation, issue reopening<br>
 
+3. Task: We had a team meeting to split milestone 1 report tasks. We wrote down some of the things for the tasks together on an excel sheet. I wrote the reason why we used Whatsapp and added some more explanation to Slack and draw.io. Before the meeting, I had taken some notes about our previous tasks that needed update before we finalize our tasks as a milestone report. I mentioned them in the meeting. Detail information is in this issue.<br>
+   Duration: 1,5 hours<br>
+   Type of work: Meeting, documentation<br>
+
 </details>
 
 <details>
