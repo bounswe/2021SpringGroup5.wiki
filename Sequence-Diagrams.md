@@ -52,4 +52,4 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Send Badge
-![Send Badge](https://user-images.githubusercontent.com/81261090/116754135-e306bb80-aa10-11eb-96da-aa9cac3a5f41.png)
+![Send Badge](https://user-images.githubusercontent.com/81261090/116788104-7511d100-aab0-11eb-8c80-a7c1cb3b3eb9.png)
