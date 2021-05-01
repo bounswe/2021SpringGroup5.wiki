@@ -1,11 +1,10 @@
-# Glossary
-* **Subscription**:
+# Glossary 
+* **Subscription**:  
 * **Applicants to an event**: Users who want to be participants to an event as players thus they apply to the event post. They may or may not be chosen as participants to the event by the event creator.
 * **Event Creator**: User that creates sports events on the application so that users can apply to that event.
 * **Event**: An amateur sport incident, created on the platform by an event-creator that has a specified time&location
 * **Spectator**: Users that don't play in events but like to participate as a spectator and follow events, receive notifications and
 recommendations from the system.<br/>
-* **Wikidata**:
 * **Badge**: An emblem received by users from other users, system or event creator.
 * **Notification**: Remarks/messages about the application that users receive automatically. They can happen when the user is both in or out of the application. 
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
@@ -19,8 +18,7 @@ recommendations from the system.<br/>
 * **GDPR**: is General Data Protection Regulation which is a regulation in EU law on data protection and privacy in the European Union and the European Economic Area.
 * **KVKK**: The Turkish Data Protection Authority is a government organization in Turkey which provides the protection of personal data and works.
 * **SHA**: is Secure Hash Algorithm which is a cryptographic hash function which takes an input and produces a 160-bit (20-byte) hash value.  
-* **W3C Activity Stream**:
-* **Semantic tagging**:
+* **W3C Activity Stream**: A paradigm to display recent activity in a context (ex: UI paradigm)
 * **Profile page**: A page accessible to the public, which provides personal information about the user.
 
 # 1.Functional Requirements
