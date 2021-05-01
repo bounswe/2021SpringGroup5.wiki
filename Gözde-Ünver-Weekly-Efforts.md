@@ -13,7 +13,11 @@
    Duration: 40 mins<br>
    Type of work: Reviewing, documentation<br>
 
-4. Task: We had a team meeting to split milestone 1 report tasks. We wrote down some of the things for the tasks together on an excel sheet. I wrote the reason why we used Whatsapp and added some more explanation to Slack and draw.io. Before the meeting, I had taken some notes about our previous tasks that needed update before we finalize our tasks as a milestone report. I mentioned them in the meeting. Detail information is in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/87).<br>
+4. Task: I reviewed previous years' milestone 1 reports. I searched for [RAM diagram](https://acqnotes.com/acqnote/careerfields/responsibility-assignment-matrix)<br>
+   Duration: 40 mins<br>
+   Type of work: Research<br>
+
+5. Task: We had a team meeting to split milestone 1 report tasks. We wrote down some of the things for the tasks together on an excel sheet. I wrote the reason why we used Whatsapp and added some more explanation to Slack and draw.io. Before the meeting, I had taken some notes about our previous tasks that needed update before we finalize our tasks as a milestone report. I mentioned them in the meeting. Detail information is in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/87).<br>
    Duration: 1,5 hours<br>
    Type of work: Meeting, documentation<br>
 
