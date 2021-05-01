@@ -11,7 +11,6 @@ recommendations from the system.<br/>
 * **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
 * **Report**: Users are able to report posts or other users when they post or write inappropriately. System administrators may punish these accounts.
 * **Follow**: A user can follow another users to be informed of the events they create.
-* **Verification mail**:
 * **Encrypted**: Encryption is the process of encoding information. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext.
 * **SSL**: is Secure Sockets Layer which is a protocol for establishing authenticated and encrypted links between networked computers.
 * **Direct message**: Private message channel or private communication channel between users.
