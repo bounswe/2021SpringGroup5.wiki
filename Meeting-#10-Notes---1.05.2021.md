@@ -1,7 +1,7 @@
-Title: Meeting #10 Notes   <01.05.2021>
+Title: Meeting #10 Notes
 ##  Meeting Details
-* Date: <01.05.2021>
-* Time: <17.00>
+* Date: 01.05.2021
+* Time: 17.00
 * Platform: Discord
 * Note-taker: <Kemal Cagin Sertkaya>
 ### Attendees
