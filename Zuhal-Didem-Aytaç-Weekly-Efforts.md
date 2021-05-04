@@ -208,6 +208,11 @@ After the team meeting, we decided to have an additional scenario that matches t
   Duration: 20 minutes <br/>
   Type of Work: Documentation <br/>
 
+* Task: Team meeting #10 <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Meeting, Documentation <br/>
+  Details: We split the tasks for the Milestone assignment. I wrote most of the columns for the RAM and I will be responsible for later improvements of the RAM. [issue#89](https://github.com/bounswe/2021SpringGroup5/issues/89) For the Tools part, I filled the information about proto.io and draw.io <br/>
+
 
 ### Related Wiki Pages
 * [sequence diagrams Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
@@ -230,13 +235,14 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 </details>
 
 <details>
-<summary>Week? (03.05.2021 - 09.05.2021)</summary>
+<summary>Weekly Effort (03.05.2021 - 09.05.2021)</summary>
 
 ### Completed Tasks 
 * Task:    <br/>
   Duration:  <br/>
   Type of work:  <br/>
   Details:  <br/>
+
 ### Related Wiki Pages
 ### Resources - References
 </details>
