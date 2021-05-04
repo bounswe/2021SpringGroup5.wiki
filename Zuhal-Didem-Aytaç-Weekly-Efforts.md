@@ -1,5 +1,5 @@
 <details>
-<summary>Sprint 1 (22.03.2021 - 28.03.2021)</summary>
+<summary>Sprint Effort (22.03.2021 - 28.03.2021)</summary>
 
 ### Completed Tasks 
 
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary>Sprint 2 (29.03.2021 - 08.04.2021)</summary>
+<summary>Sprint Effort (29.03.2021 - 08.04.2021)</summary>
 
 ### Completed Tasks 
 
@@ -111,7 +111,7 @@
 </details>
 
 <details>
-<summary>Sprint 3 (09.04.2021 - 19.04.2021)</summary>
+<summary>Sprint Effort (09.04.2021 - 19.04.2021)</summary>
 
 ### Completed Tasks 
 
@@ -173,7 +173,7 @@ After the team meeting, we decided to have an additional scenario that matches t
 
 
 <details>
-<summary>Sprint 4 (19.04.2021 - 02.05.2021)</summary>
+<summary>Sprint Effort (19.04.2021 - 02.05.2021)</summary>
 
 ### Completed Tasks 
 
