@@ -1,5 +1,22 @@
 <details>
 <summary>Weekly effort (27.04.2021 - 03.05.2021)</summary>
+1. Task: We had a team meeting to talk about project plan, RAM and when to finish the tasks. There was a misunderstanding about how to write down the project plan but we resolved it.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
+2. Task: I wrote the tasks I have done so far on the project plan draft excel sheet that we have created. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/92)<br>
+   Duration: 30 mins<br>
+   Type of work: Documentation<br>
+
+3. Task: I filled my personal effort on RAM draft sheet. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/93)<br>
+   Duration: 5 mins<br>
+   Type of work: Documentation<br>
+
+4. Task:
+</details>
+
+<details>
+<summary>Weekly effort (27.04.2021 - 03.05.2021)</summary>
 
 1. Task: We had a meeting with our TA to review our class diagram, use case diagram and sequence diagrams. I wrote down the things I should modify on the sequence diagrams I created.<br>
    Duration: 2 hours<br>
