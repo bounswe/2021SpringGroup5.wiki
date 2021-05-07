@@ -52,6 +52,8 @@ He states his sports interest as football.
 
 <details> 
 <summary> <b>Web</b></summary>
+
+
 1. He enters system. The home page is shown.
 
 
