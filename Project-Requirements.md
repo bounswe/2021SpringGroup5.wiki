@@ -67,6 +67,11 @@ recommendations from the system.<br/>
 - **1.1.2.19** Users shall be able to report posts and other users.<br/>
 - **1.1.2.20** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
 - **1.1.2.21** User shall feedback other users' skill levels and according to these feedbacks skill levels may increase or decrease.
+- **1.1.2.22** Admin shall be able to delete comments. <br/>
+- **1.1.2.23** Admin shall be able to delete posts. <br/>
+- **1.1.2.24** Admin shall be able to ban a user who violate rules. <br/>
+- **1.1.2.25** Admin shall be able to remove ban of a user. <br/>
+- **1.1.2.26** Admin shall be able to review report. <br/>
 
 ### 1.1.3 Sign Up <br>
 
