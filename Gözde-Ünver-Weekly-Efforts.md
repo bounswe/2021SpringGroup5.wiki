@@ -1,5 +1,5 @@
 <details>
-<summary>Weekly effort (27.04.2021 - 03.05.2021)</summary>
+<summary>Weekly effort (04.05.2021 - 10.05.2021)</summary>
 1. Task: We had a team meeting to talk about project plan, RAM and when to finish the tasks. There was a misunderstanding about how to write down the project plan but we resolved it.<br>
    Duration: 1 hour<br>
    Type of work: Meeting<br>
