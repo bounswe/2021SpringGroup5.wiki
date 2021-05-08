@@ -128,7 +128,7 @@
    Type of work: Discussion and deciding the project<br/>
 
 
-2. Task: Inspecting more repositories and adding more advanced labels<br/>
+2. Task: Inspecting more repositories and adding more advanced labels. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/16)<br/>
    Duration: 1 hour <br/>
    Type of work: Research and design<br/>
 
