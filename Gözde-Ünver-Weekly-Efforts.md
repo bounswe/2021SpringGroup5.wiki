@@ -180,49 +180,53 @@ top of the requirement page. I deleted the glossary wiki page.<br/>
 <details>
 <summary>Weekly effort (22.03.2021 - 29.03.2021)</summary>
 
-1. Task: First team meeting<br/>
+1. Task: I created a team whatsapp group<br>
+   Duration: 1 min<br>
+   Type of work: Communication<br>
+
+2. Task: First team meeting<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and job sharing<br/>
 
 
-2. Task: Learning git<br/>
+3. Task: Learning git<br/>
    Duration: 2 hours<br/>
    Type of work: Self improvement<br/>
 
 
-3. Task: Learning overall github functionalities<br/>
+4. Task: Learning overall github functionalities<br/>
    Duration: 1 hour<br/>
    Type of work: Self improvement<br/>
 
 
-4. Task: Creating issues and assigning them to the team members(including myself) that are responsible for that task<br/>
+5. Task: Creating issues and assigning them to the team members(including myself) that are responsible for that task<br/>
    Duration: 15 min<br/>
    Type of work: Task assigning<br/>
 
 
-5. Task: Creating custom labels (their names are: good for you, low, medium, urgent, weekly task)<br/>
+6. Task: Creating custom labels (their names are: good for you, low, medium, urgent, weekly task)<br/>
 with appropriate colors and descriptions to use them in issue descriptions<br/>
    Duration: 10 min<br/>
    Type of work: Customizing<br/>
 
 
-6. Task: Repository research and writing down observations<br/>
+7. Task: Repository research and writing down observations<br/>
    Duration: 1,5 hour<br/>
    Type of work: Research<br/>
 
 
-7. Task: Last team meeting<br/>
+8. Task: Last team meeting<br/>
    Duration: 1 hour<br/>
    Type of work: Discussion and review of completed tasks<br/>
 
 
-8. Task: I made some enhancements on the Git wiki page. I added pictures, new commands and<br/>
+9. Task: I made some enhancements on the Git wiki page. I added pictures, new commands and<br/>
    links to the references where I studied.<br/>
    Duration: 30 min<br/>
    Type of work: Documentation<br/>
 
 
-9. Task: I wrote a funny quote to our footer segment<br/>
+10. Task: I wrote a funny quote to our footer segment<br/>
    Duration: 1 min<br/>
    Type of work: Design<br/>
 ## Links to the issues I created
