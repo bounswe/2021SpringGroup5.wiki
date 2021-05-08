@@ -13,7 +13,14 @@
    Duration: 5 mins<br>
    Type of work: Documentation<br>
 
-4. Task:
+4. Task: I filled my summary of personal work on our excel draft sheet. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/94)<br>
+   Duration: 15 min<br>
+   Type of work: Documentation<br>
+
+5. Task: I wrote the project description for our milestone 1 report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/88)<br>
+   Duration: 30 mins<br>
+   Type of work: Documentation<br>
+
 </details>
 
 <details>
