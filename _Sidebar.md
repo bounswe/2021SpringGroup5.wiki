@@ -38,6 +38,7 @@
 - [Meeting #8 Notes - 22.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%238-Notes-22.04.2021)
 - [Meeting #9 Notes - 30.04.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%239-Notes---30.04.2021)
 - [Meeting #10 Notes - 01.05.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2310-Notes---1.05.2021)
+- [Meeting #11 Notes - 07.05.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2311-Notes-07.05.2021)
 - [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 
 ### 🧪 Research
