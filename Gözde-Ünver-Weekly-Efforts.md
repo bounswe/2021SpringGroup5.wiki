@@ -21,6 +21,10 @@
    Duration: 30 mins<br>
    Type of work: Documentation<br>
 
+6. Task: We had a meeting with our TA. In the meeting I showed the project description I wrote for the milestone. The other parts of the milestone which I contributed were also shown to TA.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
 </details>
 
 <details>
