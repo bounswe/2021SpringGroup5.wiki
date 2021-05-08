@@ -25,7 +25,7 @@ We are junior students at Boğaziçi University. We are CMPE 352 Group 5.
 * [Meeting 3 (30.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%233-Notes----30.03.2021)
 * [Meeting 4 (02.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%234-Notes----02.04.2021)
 * [Meeting 5 (04.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%235-Notes-04.04.2021)
-* [Meeting 7 (17.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meetin-%237-Notes-17.04.2021)
+* [Customer Meeting 7 (17.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meetin-%237-Notes-17.04.2021)
 * [Meeting 8 (22.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%238-Notes-22.04.2021)
 * [Meeting 9 (30.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%239-Notes---30.04.2021)
 * [Meeting 10 (01.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2310-Notes---1.05.2021)
