@@ -294,4 +294,21 @@ Type of work: Meeting and Discussion <br/>
 </details>
 
 
+<details> 
+<summary><b>Week 6 (07.05.2021 - 14.05.2021)</b></summary>
+
+
+### **Tasks**
+
+1. Task: Meeting with TA for Milestone 1 <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion <br/>
+
+2. Task: Team meeting for finalizing Milestone 1 <br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion <br/>
+
+</details>
+
+
 
