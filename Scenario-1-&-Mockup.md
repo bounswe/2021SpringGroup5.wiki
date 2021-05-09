@@ -46,7 +46,7 @@ He states his sports interest as football.
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - **1.2.4.1** In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.
 - **1.2.4.2** In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.
-
+- **1.2.4.3** In the posts about sports equipments, there shall be a place to specify the location of the shop if the shop is not only online and also has a store.
 ### Mockup
 
 
