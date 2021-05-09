@@ -272,6 +272,6 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 
 
 ### Related Wiki Pages
-*  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/files/6447377/Cmpe352.-.RAM.pdf)
+*  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/files/6448268/RAM.pdf)
 
 </details>
