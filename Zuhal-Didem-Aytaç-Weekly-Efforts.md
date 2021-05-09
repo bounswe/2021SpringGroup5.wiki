@@ -238,11 +238,40 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 <summary>Weekly Effort (03.05.2021 - 09.05.2021)</summary>
 
 ### Completed Tasks 
-* Task:    <br/>
-  Duration:  <br/>
-  Type of work:  <br/>
-  Details:  <br/>
+* Task: Team meeting #12 <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting, documentation  <br/>
+  Details: We discussed the Milestone assignment and split the tasks. We collaboratively completed some parts. <br/>
+
+* Task: Initializing the RAM section [issue#89](https://github.com/bounswe/2021SpringGroup5/issues/89)<br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation  <br/>
+  Details: I created a draft matrix and wrote down h <br/>
+
+* Task: Filling my personal effort on RAM [issue#101](https://github.com/bounswe/2021SpringGroup5/issues/101)<br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation  <br/>
+
+* Task: Filling my personal effort on Project Plan [issue#102](https://github.com/bounswe/2021SpringGroup5/issues/102)<br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation  <br/>
+
+* Task: Documenting personal work done for Milestone Report [issue#103](https://github.com/bounswe/2021SpringGroup5/issues/103)<br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation  <br/>
+
+* Task: Team meeting #13 (with the TA) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting  <br/>
+  Details: We went through the work we have done for the Milestone Report, asked questions and received feedbacks. <br/>
+
+* Task: Arranging & completing the RAM section [issue#89](https://github.com/bounswe/2021SpringGroup5/issues/89)<br/>
+  Duration: 20 minutes <br/>
+  Type of work: Documentation  <br/>
+  Details: I added the responsibilities for CMPE451 and rearranged the matrix into a PDF. <br/>
+
 
 ### Related Wiki Pages
-### Resources - References
+*  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/files/6447377/Cmpe352.-.RAM.pdf)
+
 </details>
