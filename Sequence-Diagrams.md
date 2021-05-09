@@ -28,7 +28,7 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Equipment post comment
-<img width="630" src="https://user-images.githubusercontent.com/16627402/117556617-783e2b80-b073-11eb-84d4-7ff124d16823.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/116744135-9320f800-aa02-11eb-9079-a6a07d4e30ce.png">
 
 
 ***
