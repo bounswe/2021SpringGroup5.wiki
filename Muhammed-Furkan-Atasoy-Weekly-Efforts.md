@@ -240,4 +240,58 @@ Type of work: Documentation
 </details>
 
 
+<details> 
+<summary><b>Week 5 (30.04.2021 - 07.05.2021)</b></summary>
+
+### **Tasks**
+
+1. Task: Team meeting for distribution of tasks of Milestone 1 <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion <br/>
+
+2. Task: Edit User Requirements according to Class Diagram <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+
+3. Task: Create list of deliverables of Milestone 1 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+
+4. Task: Create evaluation of the status of deliverables of Milestone 1 <br/>
+Duration: 1.5 hour <br/>
+Type of work: Documentation <br/>
+
+5. Task: Create evaluation of tools and processes (Discord and Lucidchart) that are used to manage project of Milestone 1 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+
+6. Task: Writing personal tasks on Project Plan of Milestone 1 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+
+7. Task: Filling personal effort on RAM of Milestone 1 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+
+8. Task: Team meeting to discussion of tasks of Milestone 1 <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion <br/>
+
+### **Related Pages**
+
+- [Milestone 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M1-Group5.pdf)
+
+### **Link to issues**
+
+- [#91](https://github.com/bounswe/2021SpringGroup5/issues/91)
+- [#96](https://github.com/bounswe/2021SpringGroup5/issues/96)
+- [#97](https://github.com/bounswe/2021SpringGroup5/issues/97)
+- [#98](https://github.com/bounswe/2021SpringGroup5/issues/98)
+- [#99](https://github.com/bounswe/2021SpringGroup5/issues/99)
+- [#100](https://github.com/bounswe/2021SpringGroup5/issues/100)
+
+
+</details>
+
+
 
