@@ -76,7 +76,7 @@ He states his sports interest as football.
 
 6. Site asks the user to enter the kinds of sports he is interested in and his skill levels in those sports.
 
-![](https://user-images.githubusercontent.com/47904054/115301785-5afbf880-a16a-11eb-9d1b-10a18762c1e3.JPG)
+![](https://user-images.githubusercontent.com/47904054/117579232-b0d51800-b0fa-11eb-8127-9518335020e0.JPG)
 
 
 7. The site shows his profile page. 
