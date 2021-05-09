@@ -22,7 +22,7 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Equipment post creation
-<img width="630" src="https://user-images.githubusercontent.com/16627402/117556623-855b1a80-b073-11eb-9a7f-9fdcbb277b52.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/117567960-1effe780-b0c7-11eb-8fe1-c6e84c75e742.png">
 
 
 ***
