@@ -22,13 +22,13 @@ User views the details of the event then clicks apply to event button and waits 
 ***
 
 ### Equipment post creation
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116744135-9320f800-aa02-11eb-9079-a6a07d4e30ce.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/117556623-855b1a80-b073-11eb-9a7f-9fdcbb277b52.png">
 
 
 ***
 
 ### Equipment post comment
-<img width="630" src="https://user-images.githubusercontent.com/16627402/116744207-aaf87c00-aa02-11eb-9d23-5deb1d57fc06.png">
+<img width="630" src="https://user-images.githubusercontent.com/16627402/117556617-783e2b80-b073-11eb-84d4-7ff124d16823.png">
 
 
 ***
