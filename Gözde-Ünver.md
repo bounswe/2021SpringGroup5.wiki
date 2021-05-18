@@ -1,4 +1,4 @@
-I am a junior computer engineering student at Bogazici University. I am interested in machine learning and blokchain. I am a full time Whovian :) <br/>
+I am a junior computer engineering student at Bogazici University. I am interested in machine learning. I am a full time Whovian :) <br/>
 ### Experiences
 - Zack.ai
 - Sestek
