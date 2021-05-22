@@ -1,4 +1,3 @@
-Title: Meeting #13 Notes 22.05.2021
 ##  Meeting Details
 * Date: 22.05.2021
 * Time: 17.00
