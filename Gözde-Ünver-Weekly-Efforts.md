@@ -9,9 +9,10 @@
    Duration: 1 hour<br>
    Type of work: Meeting<br>
 
-3. Task: I took the meeting notes about the meeting we had on 22.05.2021 and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/117)<br>
+3. Task: I took the meeting notes about the meeting we had on 22.05.2021 and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/117). I created an [issue](https://github.com/bounswe/2021SpringGroup5/issues/118) that states a meeting with our TA is needed, our communicator will arrange it.<br>
    Duration: 12 mins<br>
    Type of work: Documentation<br>
+
 
 </details>
 
