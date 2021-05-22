@@ -5,6 +5,14 @@
    Duration: 1,5 hour<br>
    Type of work: Studying lecture<br>
 
+2. Task: We had a team meeting to discuss M2 and how to start.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
+3. Task: I took the meeting notes about the meeting we had on 22.05.2021 and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/117)<br>
+   Duration: 12 mins<br>
+   Type of work: Documentation<br>
+
 </details>
 
 <details>
