@@ -275,3 +275,27 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 *  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/files/6448268/RAM.pdf)
 
 </details>
+
+
+<details>
+<summary>Weekly Effort (17.05.2021 - 23.05.2021)</summary>
+### Completed Tasks 
+</details>
+
+* Task: Team meeting #14 <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meetine  <br/>
+  Details: We discussed the Milestone 2 assignment and how to split the tasks. <br/>
+
+* Task: Team meeting #15 (with TA) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meetine  <br/>
+  Details: We discussed the Milestone 2 assignment and asked questions about which technologies to use, etc. <br/>
+
+This week I had a migraine attack that lasted 5 non-stop days. So I could not start the tasks for M2.
+
+
+<details>
+<summary>Weekly Effort (24.05.2021 - 30.05.2021)</summary>
+### Completed Tasks 
+</details>
