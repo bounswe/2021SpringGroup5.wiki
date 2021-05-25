@@ -305,7 +305,7 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
   Duration: 2 hours <br/>
   Type of work: Research <br/>
 
-* Task: Learning Docker #125 [issue#124](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
+* Task: Learning Docker [issue#126](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
   Duration: 2 hours <br/>
   Type of work: Studying, research <br/>
 
