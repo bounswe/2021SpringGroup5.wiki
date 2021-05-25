@@ -279,6 +279,7 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 
 <details>
 <summary>Weekly Effort (17.05.2021 - 23.05.2021)</summary>
+
 ### Completed Tasks 
 
 * Task: Team meeting #14 <br/>
@@ -297,5 +298,7 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
 
 <details>
 <summary>Weekly Effort (24.05.2021 - 30.05.2021)</summary>
+
 ### Completed Tasks 
+
 </details>
