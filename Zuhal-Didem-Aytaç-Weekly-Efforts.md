@@ -301,9 +301,12 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
 
 ### Completed Tasks 
 
-* Task: API Research #14 [issue#124](https://github.com/bounswe/2021SpringGroup5/issues/124)<br/>
+* Task: API Research #14 [issue#124](https://github.com/bounswe/2021SpringGroup5/issues/124) <br/>
   Duration: 2 hours <br/>
   Type of work: Research <br/>
 
+* Task: Learning Docker #125 [issue#124](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Studying, research <br/>
 
 </details>
