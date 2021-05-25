@@ -1,7 +1,12 @@
 <details>
+<summary>Weekly effort (25.05.2021 - 31.05.2021)</summary>
+
+</details>
+
+<details>
 <summary>Weekly effort (18.05.2021 - 24.05.2021)</summary>
 
-1. Task: I studied Web Application Development with API slide<br>
+1. Task: I studied Web Application Development with API slide. I created a postman account.<br>
    Duration: 1,5 hour<br>
    Type of work: Studying lecture<br>
 
@@ -13,6 +18,17 @@
    Duration: 12 mins<br>
    Type of work: Documentation<br>
 
+4. Task: We had a meeting with out TA to clear things about the project. We will do the project according to the feedbacks we had.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
+5. Task: I started studying Django, Django REST framework.<br>
+   Duration: 5 hours <br>
+   Type of work: Study and learn<br>
+
+6. Task: I started writing my API about weather conditions. I haven't pushed yet since it is still missing some parts.<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
 
 </details>
 
