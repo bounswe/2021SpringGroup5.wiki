@@ -7,6 +7,15 @@
 2. Task: I finalized my weatherCondition api using model and serializer. I used mysql to see if the api is working well and since I didn't know how to use postgreql but I will modify it to postgresql. I pushed my weatherCondition api to my branch on github. <br>
    Duration: 6 hours <br>
    Type of work: Development<br> 
+
+3. Task: I studied Git ps slide and tried these commands on my private repository.
+   Duration: 1 hour <br>
+   Type of work: Studying git commands<br>
+
+4. Task: I studied, tried the commands, rewatched the ps videos and read the lecture slides about the docker.<br>
+   Duration: 1,5 hours<br>
+   Type of work: Studying docker<br>
+
 </details>
 
 <details>
