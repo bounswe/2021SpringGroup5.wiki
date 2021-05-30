@@ -313,4 +313,12 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
   Duration: 1 hour <br/>
   Type of work: Studying, research <br/>
 
+* Task: Learning Django [issue#126](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Studying, research <br/>
+
+* Task: Learning Django Rest Framework [issue#126](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Studying, research <br/>
+
 </details>
