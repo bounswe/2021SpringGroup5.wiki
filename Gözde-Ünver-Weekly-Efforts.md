@@ -1,5 +1,6 @@
 <details>
 <summary>Weekly effort (25.05.2021 - 31.05.2021)</summary>
+
 1. Task: I studied Django forms, models, serializers, how to hide api keys in the project, how to change the default database.<br>
    Duration: 6 hours<br>
    Type of work: Learning technologies<br>
