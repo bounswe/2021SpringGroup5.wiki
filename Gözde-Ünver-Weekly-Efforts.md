@@ -16,6 +16,13 @@
    Duration: 1,5 hours<br>
    Type of work: Studying docker<br>
 
+5. Task: We had a team meeting to review what we have done so far. We splitted the next tasks (docker,aws instance, unit test -everyone-, reviewing the code of one of the team member)<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
+6. Task: I studied "Quality Assurance- Verification Validation" slide on moodle<br>
+   Duration: 1 hour<br>
+   Type of work: Study<br>
 </details>
 
 <details>
