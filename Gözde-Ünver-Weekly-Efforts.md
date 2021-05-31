@@ -9,7 +9,7 @@
    Duration: 6 hours <br>
    Type of work: Development<br> 
 
-3. Task: I studied Git ps slide and tried these commands on my private repository.
+3. Task: I studied Git ps slide and tried these commands on my private repository.<br>
    Duration: 1 hour <br>
    Type of work: Studying git commands<br>
 
