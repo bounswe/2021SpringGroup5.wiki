@@ -24,6 +24,11 @@
 6. Task: I studied "Quality Assurance- Verification Validation" slide on moodle<br>
    Duration: 1 hour<br>
    Type of work: Study<br>
+
+7. Task: I created a home app for our project that renders an html file that has buttons to go other apps. I connected my weatherCondition app and added a button for that in the html file. I updated uri's of my weatherCondition api so that one route refers to api service other refers to html rendered web site. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/130)<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
 </details>
 
 <details>
