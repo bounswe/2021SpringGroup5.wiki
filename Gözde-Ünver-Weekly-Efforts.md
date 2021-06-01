@@ -1,4 +1,13 @@
 <details>
+<summary>Weekly effort (01.06.2021 - 07.06.2021)</summary>
+
+1. Task: I studied how to write unit tests. I wrote unit tests for my weatherCondition api. I tested my code and it passes the tests. I pushed my code to my branch.<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
+
+</details>
+
+<details>
 <summary>Weekly effort (25.05.2021 - 31.05.2021)</summary>
 
 1. Task: I studied Django forms, models, serializers, how to hide api keys in the project, how to change the default database.<br>
