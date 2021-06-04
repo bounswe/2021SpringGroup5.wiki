@@ -33,7 +33,8 @@ Title: Meeting #15 Notes 30.05.2021
 - Everyone will learn and create own branch on Github
 - Most of us decided their API which will integrade external API (The API List is below)
 
-## Choosen API
+## Choosen API
+
 |    Member      |      API      |
 |---------------------|------------------|
 | Gözde | The weather | 
@@ -48,6 +49,7 @@ Title: Meeting #15 Notes 30.05.2021
 
 
 ## Action Items
+
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
 |Everyone |Crete their own API | 5 June 2021 | 
