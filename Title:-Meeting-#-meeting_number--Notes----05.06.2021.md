@@ -1,9 +1,9 @@
 Title: Meeting #<meeting_number> Notes   <05.06.2021>
 ##  Meeting Details
-* Date: <05.06.2021>
-* Time: <20.00>
+* Date: 05.06.2021
+* Time: 20.00
 * Platform: Discord
-* Note-taker: <Kemal Çağın Sertkaya>
+* Note-taker: Kemal Çağın Sertkaya
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
@@ -16,17 +16,17 @@ Title: Meeting #<meeting_number> Notes   <05.06.2021>
 * Gozde Unver
 
 ##  Meeting Objectives & Agenda
-*  <Everyone will prepare their unit tests.>
-*  <Everyone will use PostgreSql instead of Sqllite>
-*  <Task distribution>
-*  <We created an excel file and wrote Challenges we met as a group>
+-   Everyone will prepare their unit tests.
+-   Everyone will use PostgreSql instead of Sqllite
+-   Task distribution
+-   We created an excel file and wrote Challenges we met as a group
 
 ## Meeting Notes & Discussions
 
-* <APIs>
-    * <Everyone explained their APIs and current status of their codes.>
-* <Branches>
-    * <Everyone will create their own branch.>
+-  APIs
+     Everyone explained their APIs and current status of their codes.
+-  Branches
+     Everyone will create their own branch.
 
 
 ## Action Items
