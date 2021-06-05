@@ -9,6 +9,10 @@
    Duration: 1 hour <br>
    Type of work: Documentation, development <br>
 
+3. Task: I tested my API using postman<br>
+   Duration: 15 mins<br>
+   Type of work: Testing<br>
+
 </details>
 
 <details>
