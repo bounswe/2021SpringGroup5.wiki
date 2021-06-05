@@ -5,6 +5,10 @@
    Duration: 5 hours<br>
    Type of work: Development<br>
 
+2. Task: I wrote description of my weatherCondition API. While doing that I realized some mistakes in the html file. I changed it so that even though the current search is invalid, the results of the previous search is shown.<br>
+   Duration: 1 hour <br>
+   Type of work: Documentation, development <br>
+
 </details>
 
 <details>
