@@ -13,6 +13,10 @@
    Duration: 15 mins<br>
    Type of work: Testing<br>
 
+4. Task: We had a team meeting to split the M2 report tasks.<br>
+   Duration: 1 hou 40 mins<br>
+   Type of work: Meeting<br>
+
 </details>
 
 <details>
