@@ -1,4 +1,3 @@
-Title: Meeting #<meeting_number> Notes   05.06.2021
 ##  Meeting Details
 * Date: 05.06.2021
 * Time: 20.00
