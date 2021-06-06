@@ -366,7 +366,14 @@ Type of work: Documentation <br/>
   Duration: 1.5 hours <br/>
   Type of work: Meeting  <br/>
   Details: We split the tasks and decided on the deadlines for Milestone 2 report. <br/>
+
+* Task: Pushing my practice API to git & merging to master [issue#144](https://github.com/bounswe/2021SpringGroup5/issues/144) <br/>
+Duration: 1 hour <br/>
+Type of work: Development <br/>
+Details: I pushed my code into a new branch with tests and readme. I opened a pull request and asked Umut to review my code. He reported no issues and we merged the code into master. <br/>
+
 </details>
+
 
 <details>
 <summary>Weekly Effort (31.05.2021 - 06.05.2021)</summary>
