@@ -21,6 +21,10 @@
    Duration: 1 hour<br>
    Type of work: Development, documentation<br>
 
+6. Task: I wrote my personal effort to the excel sheet that we created for our team. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/138)<br>
+   Duration: 10 mins<br>
+   Type of work: Documentation<br>
+
 </details>
 
 <details>
