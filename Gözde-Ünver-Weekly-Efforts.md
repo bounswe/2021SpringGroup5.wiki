@@ -17,6 +17,10 @@
    Duration: 1 hou 40 mins<br>
    Type of work: Meeting<br>
 
+5. Task: I updated my api. I changed the limits of the weatherCondition model from 30 to 15 so that I can check when the data is valid to the model. I updated the test_invalid_long_input test so that it checks the status code being 400 for a real town name longer than 15. I modified the my API documentation and pushed everything to my branch<br>
+   Duration: 1 hour<br>
+   Type of work: Development, documentation<br>
+
 </details>
 
 <details>
