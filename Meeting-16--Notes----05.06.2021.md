@@ -32,10 +32,10 @@
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
 |Everyone |Create their own APIs and unit tests |06.06.2021, 13:00 |
-|Kemal |will add the remaining url connections to the home app> |when others push their urls |
+|Kemal |will add the remaining url connections to the home app |when others push their urls |
 |Everyone |reviews |06.06.2021, 23:59 |
 |Salih, Mehmet Fatih, Berkay |learn database and uploading AWS |06.06.2021, 23:59 |
-|Furkan |Docker |<07.06.2021, 12:00 |
+|Furkan |Docker |07.06.2021, 12:00 |
 |Everyone |will documentate their own code and clear summary of work done |07.06.2021, 12:00 |
 |Kemal |will write challanges we met as a group |07.06.2021, 12:00 |
 |Didem |will create the summary of the project and overall status |07.06.2021, 12:00 |
