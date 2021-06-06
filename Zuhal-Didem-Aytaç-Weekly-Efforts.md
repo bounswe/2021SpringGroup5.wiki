@@ -260,7 +260,7 @@ Select participant sequence diagram shows the sequence when the creator of an ev
   Duration: 30 minutes <br/>
   Type of work: Documentation  <br/>
 
-* Task: Team meeting #13 (with the TA) <br/>
+* Task: Team meeting #12 (with the TA) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting  <br/>
   Details: We went through the work we have done for the Milestone Report, asked questions and received feedbacks. <br/>
@@ -282,14 +282,14 @@ Select participant sequence diagram shows the sequence when the creator of an ev
 
 ### Completed Tasks 
 
-* Task: Team meeting #14 <br/>
+* Task: Team meeting #13 <br/>
   Duration: 1 hour <br/>
-  Type of work: Meetine  <br/>
+  Type of work: Meeting  <br/>
   Details: We discussed the Milestone 2 assignment and how to split the tasks. <br/>
 
-* Task: Team meeting #15 (with TA) <br/>
+* Task: Team meeting #14 (with TA) <br/>
   Duration: 1 hour <br/>
-  Type of work: Meetine  <br/>
+  Type of work: Meeting  <br/>
   Details: We discussed the Milestone 2 assignment and asked questions about which technologies to use, etc. <br/>
 
 This week I had a migraine attack that lasted 5 non-stop days. So I could not start the tasks for M2.
@@ -324,5 +324,54 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
 * Task: Reviewing PostgreSQL [issue#126](https://github.com/bounswe/2021SpringGroup5/issues/126) <br/>
   Duration: 30 minutes <br/>
   Type of work: Studying, research <br/>
+
+* Task: Team meeting #15 <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting  <br/>
+  Details: We discussed the Milestone 2 tasks, decided on the deadlines for API, tests and documentations. We assigned a reviewer to each group member. <br/>
+
+</details>
+
+<details>
+<summary>Weekly Effort (31.05.2021 - 06.05.2021)</summary>
+
+### Completed Tasks 
+
+* Task: Writing practice API [issue#125](https://github.com/bounswe/2021SpringGroup5/issues/125) <br/>
+Duration: 5 hours <br/>
+Type of work: Development <br/>
+Details: I created a RESTful API using Django REST framework. The API is connected to a PostgreSQL database. <br/>
+
+* Task: Updating my practice API [issue#125](https://github.com/bounswe/2021SpringGroup5/issues/125) <br/>
+Duration: 1.5 hours <br/>
+Type of work: Development <br/>
+Details: I made a change in the API's functionality (Details are given in the issue). 
+So, I updated the model, serializer, endpoints, htlml, etc. accordingly. <br/>
+
+* Task: Testing my practice API functionality [issue#125](https://github.com/bounswe/2021SpringGroup5/issues/125) <br/>
+Duration: 2 hours <br/>
+Type of work: Development, testing, debugging <br/>
+Details: Using both the user interface and Postman, I tested if the API performs the aimed functionality. 
+After different some GET requests and many POST requests, I checked the db to see if the requests are processed correctly.<br/>
+
+* Task: Writing unit tests for my practice API [issue#125](https://github.com/bounswe/2021SpringGroup5/issues/125) <br/>
+Duration: 1.5 hours <br/>
+Type of work: Development, testing <br/>
+
+* Task: Writing documentation for my practice API [issue#125](https://github.com/bounswe/2021SpringGroup5/issues/125) <br/>
+Duration: 1 hour <br/>
+Type of work: Documentation <br/>
+
+* Task: Team meeting #16 <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Meeting  <br/>
+  Details: We split the tasks and decided on the deadlines for Milestone 2 report. <br/>
+</details>
+
+<details>
+<summary>Weekly Effort (31.05.2021 - 06.05.2021)</summary>
+
+### Completed Tasks 
+
 
 </details>
