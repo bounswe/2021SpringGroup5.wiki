@@ -380,5 +380,8 @@ Details: I pushed my code into a new branch with tests and readme. I opened a pu
 
 ### Completed Tasks 
 
+* Task: Writing personal summary of work done for M2. [issue#145](https://github.com/bounswe/2021SpringGroup5/issues/145)<br/>
+Duration: 30 minutes<br/>
+Type of work: Documentation<br/>
 
 </details>
