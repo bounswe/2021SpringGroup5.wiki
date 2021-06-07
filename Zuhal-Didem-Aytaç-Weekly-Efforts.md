@@ -384,4 +384,9 @@ Details: I pushed my code into a new branch with tests and readme. I opened a pu
 Duration: 30 minutes<br/>
 Type of work: Documentation<br/>
 
+* Task: Creating draft for Milestone 2 report sections [issue#170](https://github.com/bounswe/2021SpringGroup5/issues/170)<br/>
+Duration: 1 hour<br/>
+Type of work: Documentation<br/>
+Details: I am responsible for and created drafts of summary & overall status and evaluation of tools and processes sections<br/>
+
 </details>
