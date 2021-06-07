@@ -37,7 +37,7 @@
    Duration: 1 hour<br>
    Type of work: Development<br>
 
-10.Task: I reviewed Kemal's code and gave feedbacks. It is not ready to merge with master. It can be found [here](https://github.com/bounswe/2021SpringGroup5/pull/171) and [here](https://github.com/bounswe/2021SpringGroup5/pull/169)<br>
+10. Task: I reviewed Kemal's code and gave feedbacks. It is not ready to merge with master. It can be found [here](https://github.com/bounswe/2021SpringGroup5/pull/171) and [here](https://github.com/bounswe/2021SpringGroup5/pull/169)<br>
    Duration 30 mins<br>
    Type of work: Code review<br>
 
