@@ -25,6 +25,18 @@
    Duration: 10 mins<br>
    Type of work: Documentation<br>
 
+7. Task: I wrote my individual M2 report.<br>
+   Duration: 1 hour<br>
+   Type of work: Documentation<br>
+
+8. Task: I modified my code and pushed it to my branch again according to the feedback I received from Berkay Bör. It can be seen [here](https://github.com/bounswe/2021SpringGroup5/pull/131)<br>
+   Duration: 30 mins<br>
+   Type of work: Development<br>
+
+9. Task: I made modifications on the home app and weatherCondition app. It can be seen [here](https://github.com/bounswe/2021SpringGroup5/pull/168)<br>
+   Duration: 1 hour<br>
+   Type of work: Development<br>
+
 </details>
 
 <details>
