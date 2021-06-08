@@ -1,6 +1,10 @@
 <details>
 <summary>Weekly effort (08.06.2021 - 14.06.2021)</summary>
 
+1. Task: I made some modifications in the home app and my weatherCondition API documentation. Pull request is [here](https://github.com/bounswe/2021SpringGroup5/pull/182)<br>
+   Duration: 30 mins<br>
+   Type of work: Development, documentation<br>
+
 </details>
 
 <details>
