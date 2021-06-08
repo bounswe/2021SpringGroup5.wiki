@@ -367,7 +367,7 @@ Type of work: Documentation <br/>
   Type of work: Meeting  <br/>
   Details: We split the tasks and decided on the deadlines for Milestone 2 report. <br/>
 
-* Task: Pushing my practice API to git & merging to master [issue#144](https://github.com/bounswe/2021SpringGroup5/issues/144) <br/>
+* Task: Pushing my practice API to git & merging to master [issue#144](https://github.com/bounswe/2021SpringGroup5/issues/144) [pull request#143](https://github.com/bounswe/2021SpringGroup5/pull/143)<br/>
 Duration: 1 hour <br/>
 Type of work: Development <br/>
 Details: I pushed my code into a new branch with tests and readme. I opened a pull request and asked Umut to review my code. He reported no issues and we merged the code into master. <br/>
@@ -397,13 +397,24 @@ Type of work: Documentation<br/>
 Duration: 1 hour <br/>
 Type of work: Documentation<br/>
 
-* Task: Reviewing Furkan's practice-app [issue#147](https://github.com/bounswe/2021SpringGroup5/issues/147)<br/>
+* Task: Reviewing Furkan's practice-app [issue#147](https://github.com/bounswe/2021SpringGroup5/issues/147)  [pull request#176](https://github.com/bounswe/2021SpringGroup5/pull/176)<br/>
 Duration: 45 minutes <br/>
 Type of work: Code Review <br/>
 
-* Task: Writing code and API documentation for personal M2 report. [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178) [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178)<br/>
+* Task: Writing code and API documentation for personal M2 report. [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178) [issue#179](https://github.com/bounswe/2021SpringGroup5/issues/179)<br/>
 Duration: 2.5 hours <br/>
 Type of work: Documentation <br/>
 Details: I explained the app briefly. I explained the code, classes, serializers, views and functions in detail. I documented the API endpoints, the parameters, expected responses and some example responses. I documented how to run the app and how to use the user interfac and added some screenshots of the app. I also provided the unit tests. <br/>
+
+* Task: Updating the Daily Quote API code for a simplification [issue#144](https://github.com/bounswe/2021SpringGroup5/issues/144) [pull request#181](https://github.com/bounswe/2021SpringGroup5/pull/181)<br/>
+Duration: 15 minutes <br/>
+Type of work: Development <br/>
+
+* Task: Updating the code and API documentation and uploading to the repo. [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178) [issue#179](https://github.com/bounswe/2021SpringGroup5/issues/179)<br/>
+Duration: 1 hour <br/>
+Type of work: Documentation <br/>
+Details: [ReadME](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/dailyQuote/README.md) &
+[PDF](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/dailyQuote/DAILY%20SPORTS%20QUOTE%20APP.pdf) <br/>
+
 
 </details>
