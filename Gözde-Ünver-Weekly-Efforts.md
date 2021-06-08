@@ -5,6 +5,15 @@
    Duration: 30 mins<br>
    Type of work: Development, documentation<br>
 
+2. Task: We had a meeting with our TA. We reviewed what we have done so far. We showed APIs that we implemented, API documentations,
+pull requests and issues. He gave us feedback how to document our actions.<br>
+   Duration: 1 hour<br>
+   Type of work: Meeting<br>
+
+3. Task: We had a team meeting after we had a meeting with out TA. We gave deadlines to do the group documentation, code review, API documentation and AWS instance task.<br>
+   Documentation: 1 hour<br>
+   Type of work: Meeting<br>
+
 </details>
 
 <details>
