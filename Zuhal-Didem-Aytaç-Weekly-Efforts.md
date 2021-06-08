@@ -397,4 +397,9 @@ Type of work: Documentation<br/>
 Duration: 1 hour <br/>
 Type of work: Documentation<br/>
 
+* Task: Reviewing Furkan's practice-app [issue#147](https://github.com/bounswe/2021SpringGroup5/issues/147)<br/>
+Duration: 45 minutes <br/>
+Type of work: Code Review <br/>
+
+
 </details>
