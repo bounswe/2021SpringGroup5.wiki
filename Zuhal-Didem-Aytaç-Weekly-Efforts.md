@@ -401,5 +401,9 @@ Type of work: Documentation<br/>
 Duration: 45 minutes <br/>
 Type of work: Code Review <br/>
 
+* Task: Writing code and API documentation for personal M2 report. [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178) [issue#178](https://github.com/bounswe/2021SpringGroup5/issues/178)<br/>
+Duration: 2.5 hours <br/>
+Type of work: Documentation <br/>
+Details: I explained the app briefly. I explained the code, classes, serializers, views and functions in detail. I documented the API endpoints, the parameters, expected responses and some example responses. I documented how to run the app and how to use the user interfac and added some screenshots of the app. I also provided the unit tests. <br/>
 
 </details>
