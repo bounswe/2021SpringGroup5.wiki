@@ -393,4 +393,8 @@ Details: I am responsible for and created drafts of summary & overall status and
 Duration: 30 minutes <br/>
 Type of work: Documentation<br/>
 
+* Task: Writing evaluation of tools and processed for M2 report [issue#170](https://github.com/bounswe/2021SpringGroup5/issues/170)<br/>
+Duration: 1 hour <br/>
+Type of work: Documentation<br/>
+
 </details>
