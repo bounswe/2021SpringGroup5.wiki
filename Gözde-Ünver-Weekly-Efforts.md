@@ -1,4 +1,9 @@
 <details>
+<summary>Weekly effort (08.06.2021 - 14.06.2021)</summary>
+
+</details>
+
+<details>
 <summary>Weekly effort (01.06.2021 - 07.06.2021)</summary>
 
 1. Task: I studied how to write unit tests. I wrote unit tests for my weatherCondition api. I tested my code and it passes the tests. I pushed my code to my branch.<br>
