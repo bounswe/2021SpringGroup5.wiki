@@ -421,12 +421,12 @@ Duration: 30 minutes <br/>
 Type of work: Documentation<br/>
 
 
-* Task: Checking the Deliverables of M2 [issue#218](https://github.com/bounswe/2021SpringGroup5/issues/218)
+* Task: Checking the Deliverables of M2 [issue#218](https://github.com/bounswe/2021SpringGroup5/issues/218)<br/>
 Duration: 1 hour <br/>
 Type of work: Testing, Validation<br/>
 Details: I checked if there are any issues related to Docker, EC2 instance or database. Some issues occurred but how everything seems ready to deliver. <br/>
 
-* Task: Creating Personal Report for M2 [issue#146](https://github.com/bounswe/2021SpringGroup5/issues/146)
+* Task: Creating Personal Report for M2 [issue#146](https://github.com/bounswe/2021SpringGroup5/issues/146)<br/>
 Duration: 2 hours <br/>
 Type of work: Documentation <br/>
 
