@@ -3,7 +3,7 @@ Title: Meeting #10 Notes
 * Date: 01.05.2021
 * Time: 17.00
 * Platform: Discord
-* Note-taker: <Kemal Cagin Sertkaya>
+* Note-taker: Kemal Cagin Sertkaya
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
