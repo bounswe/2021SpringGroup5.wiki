@@ -333,7 +333,7 @@ This week I had a migraine attack that lasted 5 non-stop days. So I could not st
 </details>
 
 <details>
-<summary>Weekly Effort (31.05.2021 - 06.05.2021)</summary>
+<summary>Weekly Effort (31.05.2021 - 06.06.2021)</summary>
 
 ### Completed Tasks 
 
@@ -376,7 +376,7 @@ Details: I pushed my code into a new branch with tests and readme. I opened a pu
 
 
 <details>
-<summary>Weekly Effort (31.05.2021 - 06.05.2021)</summary>
+<summary>Weekly Effort (07.06.2021 - 13.06.2021)</summary>
 
 ### Completed Tasks 
 
@@ -416,5 +416,14 @@ Type of work: Documentation <br/>
 Details: [ReadME](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/dailyQuote/README.md) &
 [PDF](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/dailyQuote/DAILY%20SPORTS%20QUOTE%20APP.pdf) <br/>
 
+* Task: Finalizing summary and overall status for M2 report [issue#170](https://github.com/bounswe/2021SpringGroup5/issues/170)<br/>
+Duration: 30 minutes <br/>
+Type of work: Documentation<br/>
+
+
+* Task: Checking the Deliverables of M2 [issue#218](https://github.com/bounswe/2021SpringGroup5/issues/218)
+Duration: 1 hour <br/>
+Type of work: Testing, Validation<br/>
+Details: I checked if there are any issues related to Docker, EC2 instance or database. Some issues occurred but how everything seems ready to deliver. <br/>
 
 </details>
