@@ -479,6 +479,9 @@ Type of work: Development <br/>
 15. Task: Review other team members work and Make suggestions  (Issue #130, #164, #174, #190, #210, #215, #216)<br/>
 Duration: 2 hour <br/>
 Type of work: Review<br/>
+16. Task: Add Dockerizing API description to Milestone 2 (Issue #216)<br/>
+Duration: 20 mins <br/>
+Type of work: Documentation <br/>
 
 ### **Related Pages**
 
@@ -505,6 +508,7 @@ Type of work: Review<br/>
 - [#206](https://github.com/bounswe/2021SpringGroup5/issues/206)
 - [#209](https://github.com/bounswe/2021SpringGroup5/issues/209)
 - [#212](https://github.com/bounswe/2021SpringGroup5/issues/212)
+- [#216)(https://github.com/bounswe/2021SpringGroup5/issues/216)
 - [#223](https://github.com/bounswe/2021SpringGroup5/issues/223)
 
 </details>
