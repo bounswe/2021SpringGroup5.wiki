@@ -145,3 +145,147 @@
 
 ## Week 5 (03.05.2021 - 09.05.2021)
 
+*  Task: Group meeting
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+* Task: Writing taks on sheet for project plan
+
+   Duration: 30 mins
+
+   Type of work: Documentation
+
+*  Task: Group meeting for finilizating milestone1
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+## (13.05.2021 - 21.05.2021)
+
+*  Task: Group meeting to discuss milestone 2
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+*  Task: Search API to use in my API
+
+   Duration: 1 hour
+
+   Type of work: Research
+
+*  Task: Learning Django, Rest API, Database
+
+   Duration: 3 hour
+
+   Type of work: Learning
+
+*  Task: TA Meeting
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+## (24.05.2021 - 01.06.2021)
+
+*  Task: Group Meeting for new tasks
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+
+*  Task: Learning Django, Rest API, Database
+
+   Duration: 5 hour
+
+   Type of work: Learning
+
+*  Task: How to use open exchange rate api
+
+   Duration: 1 hour
+
+   Type of work: Research
+
+
+## (01.06.2021 - 07.06.2021)
+
+*  Task: Group Meeting for milestone 2
+
+   Duration: 1.30 hour
+
+   Type of work: Meeting
+
+
+*  Task: I implement my unit tests
+
+   Duration: 2 hour
+
+   Type of work: Coding
+
+*  Task: Test my api
+
+   Duration: 30 min
+
+   Type of work: Coding
+
+*  Task: I wrote the half of my individiual report 
+
+   Duration: 1 hour
+
+   Type of work: Documentation
+
+*  Task: I revieiws Didem's API
+
+   Duration: 1 hour
+
+   Type of work: Coding
+
+## (08.06.2021 - 14.06.2021)
+
+*  Task: TA meeting
+
+   Duration: 1 hour
+
+   Type of work: Meeting
+
+
+*  Task: I fixed my unit tests
+
+   Duration: 1 hour
+
+   Type of work: Coding
+
+*  Task: Test all API
+
+   Duration: 30 min
+
+   Type of work: Coding
+
+*  Task: I finished my individiual report 
+
+   Duration: 2 hour
+
+   Type of work: Documentation
+
+*  Task: I wrote list the status of deliverables (Code documentation,API documentation, practice-app
+
+   Duration: 2 hour
+
+   Type of work: Documentation
+
+*  Task: I wrote project plan and gantt chart
+
+   Duration: 4 hour
+
+   Type of work: Documentation
+
+*  Task: I wrote weekly effort
+
+   Duration: 30 min
+
+   Type of work: Documentation
+
