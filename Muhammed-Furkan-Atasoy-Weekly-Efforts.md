@@ -425,7 +425,12 @@ Type of work: Meeting and Discussion
 - [#180](https://github.com/bounswe/2021SpringGroup5/issues/180)
 - [#196](https://github.com/bounswe/2021SpringGroup5/issues/196)
 - [#208](https://github.com/bounswe/2021SpringGroup5/issues/208)
-- **Week 10 (07.06.2021 - 13.06.2021)**
+
+</details>
+
+
+<details>
+<summary><b>Week 10 (07.06.2021 - 13.06.2021)</b></summary>
 
 ### **Tasks**
 
