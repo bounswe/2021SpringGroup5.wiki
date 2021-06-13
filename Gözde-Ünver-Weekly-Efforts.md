@@ -11,8 +11,32 @@ pull requests and issues. He gave us feedback how to document our actions.<br>
    Type of work: Meeting<br>
 
 3. Task: We had a team meeting after we had a meeting with out TA. We gave deadlines to do the group documentation, code review, API documentation and AWS instance task.<br>
-   Documentation: 1 hour<br>
+   Duration: 1 hour<br>
    Type of work: Meeting<br>
+
+4. Task: Furkan and I worked on resolving the bugs in the home app and the total project. Detailed information is [here](https://github.com/bounswe/2021SpringGroup5/issues/130)<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
+
+5. Task: I finished my individual report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/135)<br>
+   Duration: 3,5 hours<br>
+   Type of work: Documentation<br>
+
+6. Task: I reviewed Kemal's [code](https://github.com/bounswe/2021SpringGroup5/issues/153) and Mehmet Fatih's [code](https://github.com/bounswe/2021SpringGroup5/issues/188)<br>
+   Duration: 3 hours<br>
+   Type of work: Reviewing code<br>
+
+7. Task: I wrote the table of deliverables and the definition of the code documentation deliverable in the group report of M2. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/192)<br>
+   Duration: 30 mins<br>
+   Type of work: Documentation<br>
+
+8. Task: I learned how to create a tag and created the version tag for our project. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/220)<br>
+   Duration: 20 mins<br>
+   Type of work: Enhancement<br>
+
+9. Task: I opened a google docs file and wrote the titles to fill for the deliverables submission for M2. I wrote the parts that required my documentation in the file. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/221)<br>
+   Duration: 45 mins<br>
+   Type of work: Documentation
 
 </details>
 
