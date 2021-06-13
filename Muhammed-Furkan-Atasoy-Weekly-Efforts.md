@@ -311,4 +311,195 @@ Type of work: Meeting and Discussion <br/>
 </details>
 
 
+<details> 
+<summary><b>Week 7 (15.05.2021 - 22.05.2021)</b></summary>
 
+  ### **Tasks**
+
+1. Task: Team meeting to discuss M2 and decide to work we will do <br/>
+Duration: 1.5 hour <br/>
+Type of work: Meeting and Discussion <br/>
+2. Task: Search for API which will be interacted in the project and share with group on Discord. Issue #119<br/>
+Duration: 1 hour <br/>
+Type of work: Research
+3. Task: Start to Learn Django. Issue #121<br/>
+Duration: 2 hour <br/>
+Type of work: Research and Development<br/>
+4. Task: Meeting with TA to understand project better. <br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion<br/>
+5. Task: Taking Meeting Notes #14. Issue: #127 <br/>
+Duration: 30 mins <br/>
+Type of work: Documentation <br/>
+6. Task: Understand Decathlon Sport API better to decide what functionality I can add. Issue #119<br/>
+Duration: 1 hour <br/>
+Type of work: Research<br/>
+
+### **Related Pages**
+
+- [Django Documentation](https://www.djangoproject.com)
+- [Decathlon API](https://developers.decathlon.com/products/sports/docs)
+
+### **Link to issues**
+
+- [#119](https://github.com/bounswe/2021SpringGroup5/issues/119)
+- [#121](https://github.com/bounswe/2021SpringGroup5/issues/121)
+- [#127](https://github.com/bounswe/2021SpringGroup5/issues/127)
+
+</details>
+
+
+<details> 
+<summary><b>Week 8 (23.05.2021 - 30.05.2021)</b></summary>
+
+
+  ### **Tasks**
+
+1. Task: Learn Django (Issue #121) <br/>
+Duration: 6 hour <br/>
+Type of work: Research and Study <br/>
+2. Task: Learn Django Rest Framework (Issue #121) <br/>
+Duration: 2.5 hour <br/>
+Type of work: Research and Study <br/>
+3. Task: Learn PostgreSQL, pgAdmin4 and integrate it with Django project (Issue #121) <br/>
+Duration: 1.5 hour <br/>
+Type of work: Research and Study <br/>
+4. Task: Start Sport Relation API and Decide to content<br/>
+Duration: 1.5 hour <br/>
+Type of work: Development<br/>
+5. Task: Team Meeting for splitting new tasks we get and for see our progress <br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion
+
+### **Related Pages**
+
+- [Django Documentation](https://www.djangoproject.com)
+- [Decathlon API](https://developers.decathlon.com/products/sports/docs)
+- [Django REST Documentation](https://www.django-rest-framework.org)
+- [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
+- [pgAdmin](https://www.pgadmin.org)
+
+### **Link to issues**
+
+- [#119](https://github.com/bounswe/2021SpringGroup5/issues/119)
+- [#120](https://github.com/bounswe/2021SpringGroup5/issues/120)
+- [#121](https://github.com/bounswe/2021SpringGroup5/issues/121)
+- [#127](https://github.com/bounswe/2021SpringGroup5/issues/127)
+
+</details>
+
+<details>
+<summary><b>Week 9 (31.05.2021 - 06.06.2021)</b></summary>
+
+
+### **Tasks**
+
+1. Task: Complete Sport Relation API (Issue #120)<br/>
+Duration: 6 hour <br/>
+Type of work: Development<br/>
+2. Task: Complete Sport Relation API User Interface (Issue #120 and Issue #208)<br/>
+Duration: 2.5 hour <br/>
+Type of work: Development<br/>
+3. Task: Test API via Postman <br/>
+Duration: 30 mins <br/>
+Type of work: Development and Testing <br/>
+4. Task: Write Unit Test for Sport Relation API (Issue #196) <br/>
+Duration: 2 hour <br/>
+Type of work: Development <br/>
+5. Task: Write README for Sport Relation API (Issue #180) <br/>
+Duration: 2 hour <br/>
+Type of work: Documentation <br/>
+6. Task: Team Meeting for splitting new tasks we get and to see our progress <br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion
+
+### **Related Pages**
+
+- [Postman](https://www.postman.com)
+- [Sport Relation API](https://github.com/bounswe/2021SpringGroup5/tree/master/practice-app/group5_api/sport_relation)
+- [README](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/sport_relation/README.md)
+
+### **Link to issues**
+
+- [#120](https://github.com/bounswe/2021SpringGroup5/issues/120)
+- [#180](https://github.com/bounswe/2021SpringGroup5/issues/180)
+- [#196](https://github.com/bounswe/2021SpringGroup5/issues/196)
+- [#208](https://github.com/bounswe/2021SpringGroup5/issues/208)
+- **Week 10 (07.06.2021 - 13.06.2021)**
+
+### **Tasks**
+
+1. Task: Write API documentation for Sport Relation API <br/>
+Duration: 1 hour (Issue #200)<br/>
+Type of work: Documentation <br/>
+2. Task: Write Code documentation for Sport Relation API <br/>
+Duration: 1 hour (Issue #201)<br/>
+Type of work: Documentation <br/>
+3. Task: Create Pull Request, Resolve Conflicts and Merge Sport Relation API to master branch (Issue #205)<br/>
+Duration: 2 hour <br/>
+Type of work: Development <br/>
+4. Task: Meeting with TA to get feedback about project<br/>
+Duration: 1 hour <br/>
+Type of work: Meeting and Discussion<br/>
+5. Task Team Meeting to split remaining tasks and decide to deadlines<br/>
+Duration: 1 hour<br/>
+Type of work: Meeting and Discussion<br/>
+6. Task: Review berkaybranch pull request (Issue #199)<br/>
+Duration: 1 hour <br/>
+Type of work: Review<br/>
+7. Task: Review home branch pull request (Issue #194)<br/>
+Duration: 30 mins <br/>
+Type of work: Review <br/>
+8. Task: Create Pull Request, Resolve Bugs and Conflicts after Merge home branch to master branch (Issue #206)<br/>
+Duration: 1.5 hour <br/>
+Type of work: Development <br/>
+9. Task: Learn Docker (Issue #209)<br/>
+Duration: 2 hour <br/>
+Type of work: Research and Study <br/>
+10. Task: Write Docker for practice-app (Issue #209)<br/>
+Duration: 1.5 hour <br/>
+Type of work: Development <br/>
+11. Task: Update .gitignore (Issue #212)<br/>
+Duration: 30 mins <br/>
+Type of work: Documentation and Development <br/>
+12. Task: Write Personal Efforts for Milestone 2 (Issue #198)<br/>
+Duration: 1.5 hour <br/>
+Type of work: Documentation <br/>
+13. Task: Write Individual Milestone 2 Report (Issue #197) <br/>
+Duration: 1.5 hour <br/>
+Type of work: Documentation <br/>
+14. Task: Create Pull Request, Resolve Conflicts and Merge docker to master branch (Issue #223) <br/>
+Duration: 30 mins <br/>
+Type of work: Development <br/>
+15. Task: Review other team members work and Make suggestions  (Issue #130, #164, #174, #190, #210, #215, #216)<br/>
+Duration: 2 hour <br/>
+Type of work: Review<br/>
+
+### **Related Pages**
+
+- [Decathlon API](https://developers.decathlon.com/products/sports/docs)
+- [Sport Relation API](https://github.com/bounswe/2021SpringGroup5/tree/master/practice-app/group5_api/sport_relation)
+- [README](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/sport_relation/README.md)
+- [Code and API documentation](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/sport_relation/Sport_Relation_Code_and_API_Documentation.pdf)
+- [Docker Pull Request](https://github.com/bounswe/2021SpringGroup5/pull/211)
+- [Home Pull Request](https://github.com/bounswe/2021SpringGroup5/pull/211)
+- [Berkaybranch Pull Request](https://github.com/bounswe/2021SpringGroup5/pull/211)
+- [Atasoybranch Pull Request](https://github.com/bounswe/2021SpringGroup5/pull/176)
+- [Docker](https://docs.docker.com)
+
+### **Link to issues**
+
+- [#130](https://github.com/bounswe/2021SpringGroup5/issues/130)
+- [#194](https://github.com/bounswe/2021SpringGroup5/issues/194)
+- [#197](https://github.com/bounswe/2021SpringGroup5/issues/197)
+- [#198](https://github.com/bounswe/2021SpringGroup5/issues/198)
+- [#199](https://github.com/bounswe/2021SpringGroup5/issues/199)
+- [#200](https://github.com/bounswe/2021SpringGroup5/issues/200)
+- [#201](https://github.com/bounswe/2021SpringGroup5/issues/201)
+- [#205](https://github.com/bounswe/2021SpringGroup5/issues/205)
+- [#206](https://github.com/bounswe/2021SpringGroup5/issues/206)
+- [#209](https://github.com/bounswe/2021SpringGroup5/issues/209)
+- [#212](https://github.com/bounswe/2021SpringGroup5/issues/212)
+- [#223](https://github.com/bounswe/2021SpringGroup5/issues/223)
+
+</details>
