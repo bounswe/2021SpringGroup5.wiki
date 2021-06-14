@@ -55,5 +55,6 @@
 - [Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
 
 ### Deliverables
-- [Milestone 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M1-Group5.pdf)
+- [352 Milestone 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M1-Group5.pdf)
+- [352 Milestone 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M2-Group5-updated.pdf)
 - [Practice-app API documentation](https://github.com/bounswe/2021SpringGroup5/wiki/Practice-app-API-documentation)
