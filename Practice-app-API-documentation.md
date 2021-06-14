@@ -144,7 +144,7 @@ Status Code: 400
 
 
 
-**exchangeRateAPI - API Documentation - Author: Umut Gün** 
+# exchangeRateAPI - API Documentation - Author: Umut Gün
 
 **1. POST /add/category/**
 
