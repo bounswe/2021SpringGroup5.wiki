@@ -368,3 +368,169 @@ Response in JSON. With the following information:
 *responseText:* The status message of the response (if successful, the
 calculation is shown here)
 
+
+# Sport Relation API description - Author: Muhammed Furkan Atasoy
+## Introduction
+
+Sport Relation API is an API to learn similarities between different sports and get a suggestion from API. 
+
+API is developed with Django Framework, and it uses PostgreSQL DBMS. Also, It uses [Decathlon API](https://developers.decathlon.com/products/sports/docs).
+
+There are three capabilities of API. 
+
+1. You can fetch a detailed sport information with a sport `pk`
+2. You can learn top 5 similar sports to a sport by giving a sport `pk`
+3. You can get a suggestion from API to learn which sport is the most relevant sport for you by giving three sports you interested in.
+
+API has a user interface which developed with help of html templates rendering by Django. You can interact with API with help of UI.
+
+### Sport Detail
+
+**Endpoint:** `GET /sportRelation/api/sports/:pk`
+
+This endpoint retrieves a single sport. The pk parameter is a unique primary key for a sport. 
+
+**Request Parameters**
+
+The only accepted (and required) parameter for this endpoint is the sport `pk`
+
+**Example for :** `GET /sportRelation/api/sports/1`
+
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "id": 1,
+    "name": "Duathlon",
+    "description": "Because running and cycling are two perfectly complementary sports, duathlon will make you work on different muscles while putting forward your endurance abilities. Duathlon is a recreational and competitive solo or relay race, involving three segments: running, biking and running again. Will you have enough energy in your legs for the last portion?",
+    "link": "/sports/1",
+    "slug": "duathlon",
+    "icon": null
+}
+```
+
+### Similar Sport
+
+**Endpoint:** `GET /sportRelation/api/similar/:pk` 
+
+This endpoint retrieves at most five sports which are most similar sports with given sport in order. The pk parameter is a unique primary key for a sport. 
+
+**Request Parameters**
+
+The only accepted (and required) parameter for this endpoint is the sport `pk`
+
+**Example for :** `GET /sportRelation/api/similar/1`
+
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "id": 391,
+        "name": "Triathlon",
+        "description": "Combining three endurance races, in order, swimming, cycling and running, triathlon is practiced over various distances, includes various derivatives (cross triathlon, winter triathlon, etc.) and allows you to take part in competitions alone or in teams. It is an ideal sport to build up your whole body without ever getting bored. Because three sports are better than one!",
+        "link": "/sports/391",
+        "slug": "triathlon",
+        "icon": "https://sports-api-production.s3.amazonaws.com/uploads/sport/icon/391/449.svg",
+        "weight": 0.360548345171094
+    },
+    {
+        "id": 900,
+        "name": "Aquathlon",
+        "description": "Running and swimming are the center of your sporting life? Why don’t you take part in an aquathlon race? This individual recreative or competitive two-stage race includes a swimming portion followed by a running portion. This is a perfect balance to shape your legs and your arms!",
+        "link": "/sports/900",
+        "slug": "aquathlon",
+        "icon": null,
+        "weight": 0.25225590317391
+    },
+    {
+        "id": 899,
+        "name": "Winter triathlon",
+        "description": null,
+        "link": "/sports/899",
+        "slug": "winter-triathlon",
+        "icon": null,
+        "weight": 0.238386339769658
+    },
+    {
+        "id": 511,
+        "name": "Long-distance running",
+        "description": null,
+        "link": "/sports/511",
+        "slug": "long-distance-running",
+        "icon": null,
+        "weight": 0.215339218561191
+    },
+    {
+        "id": 508,
+        "name": "Adventure running",
+        "description": null,
+        "link": "/sports/508",
+        "slug": "adventure-running",
+        "icon": null,
+        "weight": 0.215339218561191
+    }
+]
+```
+
+### Suggest Sport
+
+**Endpoint:** `GET /sportRelation/api/suggest/:pk1-pk2-pk3`
+
+This endpoint retrieves a single sport which are the suggestion of the system (sport which has maximum total weight) for given three sport. The pk1-pk2-pk3 parameter is a string which contains three unique primary keys for three sports. 
+
+**Request Parameters**
+
+The only accepted (and required) parameter for this endpoint is the  `pk1-pk2-pk3`
+
+**Example for :** `GET /sportRelation/api/suggest/1-4-5`
+
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "id": 511,
+    "name": "Long-distance running",
+    "description": null,
+    "link": "/sports/511",
+    "slug": "long-distance-running",
+    "icon": null,
+    "weight": 0.790303418869382
+}
+```
+
+### Save Sport List Script
+
+**Endpoint:**  `POST /sportRelation/api/save-sport-list-script`
+
+This endpoint saves necessary fields of all sports which retrieved from Decathlon API in order to fill database for future usages. It can only be called by super admin. 
+
+**Example for :** `POST /sportRelation/api/save-sport-list-script` with basic authentication as a super admin
+
+```json
+HTTP 201 Created
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "AcceptedIds": [
+        282,
+        284,
+        285,
+        224,
+        286,
+	...
+		]
+}
+```
+
