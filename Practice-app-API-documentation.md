@@ -146,6 +146,7 @@ Status Code: 400
 
 # exchangeRateAPI - API Documentation - Author: Umut Gün
 
+
 **1. POST /add/category/**
 
 Creating a new sport category into database
@@ -166,6 +167,7 @@ Response in JSON. With the following information:
 
 *responseText:* The status message of the response
 
+
 **2. GET /category/ or /category/all/**
 
 Returns all categories which saved into database
@@ -179,6 +181,7 @@ Response in JSON. With the following information:
 *category\_description:* String the description of the category
 
 *max\_player:* Integer max player can play that category
+
 
 **3. GET /category/&lt;str:category\_name&gt;/**
 
@@ -197,6 +200,7 @@ Response in JSON. With the following information:
 *category\_description*
 
 *max\_player*
+
 
 **4. POST /add/eventPost/**
 
@@ -239,6 +243,7 @@ Response in JSON. With the following information:
 
 *responseText:* The status message of the response
 
+
 **5. GET /eventPost/ or /eventPost/all/**
 
 Returns all event posts which saved into database
@@ -268,6 +273,7 @@ Response in JSON. With the following information:
 *skill\_requirement*
 
 *repating\_frequency*
+
 
 **6. GET /eventPost/&lt;int:post\_id&gt;/**
 
@@ -303,6 +309,7 @@ Response in JSON. With the following information:
 
 *repating\_frequency*
 
+
 **7. GET /currency/ or /currency/all/**
 
 Returns all currencies rates from external API which is
@@ -322,6 +329,7 @@ Response in JSON. With the following information:
 
 *rates Array it returns all currency rates based on USD*
 
+
 ***8*. GET /currency/&lt;str:target\_currency&gt;/**
 
 Returns spesifik a currency rate from external API
@@ -338,6 +346,7 @@ Response in TEXT. With the following information:
 *responseCode:* The status code of the response
 
 *responseText:* The status message of the response
+
 
 **9. POST /add/currentCurrency/**
 
