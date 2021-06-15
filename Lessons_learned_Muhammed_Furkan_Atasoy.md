@@ -14,3 +14,15 @@
 
 - In the beginning of the class, TAs and teacher should understand process of scoring so students can work according to that.
 - Load of the class should be lower. Some parts of the class can be removed. Because, this class is not the only class students take. Teacher and TAs should consider that.
+
+### 1.4
+
+- I learned to make planning with a group, deciding to deadline and distributing tasks.
+- I learned how to create requirements of the project just by talking with customer.
+- I learned how to create scenarios and mockups to give feedback to customer.
+- I learned how to create design diagrams (Class Diagram, Sequence Diagram, Use Case Diagram)
+- I learned how to write detailed milestone report.
+- I learned backend framework Django, Django REST Framework, and I learned DBMS PostgreSQL.
+- I learned Docker.
+- I learned to create an API from scratch.
+
