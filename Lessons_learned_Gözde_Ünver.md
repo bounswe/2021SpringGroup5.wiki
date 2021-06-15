@@ -1,8 +1,8 @@
-## What went well?
+## 1.1 What went well?
 I learned the basics of software engineering and experienced working, communicating, planning tasks in a group of 9 people. I met new people in my department because of the members in my group. 
-## What went wrong?
+## 1.2 What went wrong?
 Some tasks had not enough time to do I think. For example we wasted a lot of time to learn and develop a project using Django. We could have dwelled on frameworks(especially Django since it was encouraged in class) in class more I think so that learning process would be faster.
-## Concrete actions to improve the process
+## 1.3 Concrete actions to improve the process
 I think that we should dwell on more about frameworks, and especially Django because most of the groups used that framework since it was encouraged in class but we had little to no experience with it so we really struggled to learn and develop an actual project. Weekly moodle submissions were unnecessary I think because we were already writing everything to our weekly efforts wiki page and issues. We had to write very detailed reports for each task and sometimes we really struggled to spare a time to write such long reports other than the task itself, thus maybe the reports can have longer due dates other than the task itself.
-## What do I know that I didn't know at the beginning?
+## 1.4 What do I know that I didn't know at the beginning?
 I didn't use to know Django, postgresql, advance use of github and git commands, docker, sequence diagrams and etc. . I had an idea about steps to develop a software project but not as much detailed as we learned in class.
