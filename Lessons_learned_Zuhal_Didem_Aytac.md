@@ -23,6 +23,8 @@ For the group:
 - We can follow templates for documentations.
 
 For the lecture generally:
+- I believe documentation is important in engineering but I also think what we are asked in the scope of this lecture is too much. I had to pay more attention to documenting what I did and learned than to learning and actually doing my work.
+- Some points could be made more clear. The scopes of the assignments and the evaluation metrics were not so clear and that caused some unwanted results for people and groups.
 
 ### What do I know that I did not know at the beginning of this class?
 
