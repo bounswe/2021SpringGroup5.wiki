@@ -8,7 +8,7 @@
 ### 1.2
 
 - Load of the class was too much. It was really hard to keep up with class. I spent a lot of time and It effects both my other classes and me psychologically.
-- The scoring was not fair, and although I spent too much time working the class, I took low grade, and one of the reason of that is TA and teacher didn't give us detailed information about scoring and didn't explain important part of the scoring. Therefore, we didn't have the possibility of taking good score.
+- The scoring was not fair, and although I spent too much time working the class, I took low grade, and one of the reason of that is TA and teacher didn't give us detailed information about scoring and didn't explain important part of the scoring. Therefore, we didn't have the possibility of taking good score, and also, load was too much to handle.
 
 ### 1.3
 
