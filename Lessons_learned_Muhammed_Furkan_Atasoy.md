@@ -13,7 +13,7 @@
 
 ## 1.3
 
-- At the beginning of the class, TAs and the teacher should understand the process of scoring so students can work according to that.
+- At the beginning of the class, TAs and the teacher should describe the process of scoring so students can work according to that.
 
 - The load of the class should be lower. Some parts of the class can be removed. Because this class is not the only class students take. the Teacher and TAs should consider that.
 
