@@ -633,12 +633,18 @@ This is an unsuccessful response with status code code 400 as the value is not a
 
 The API functionality can be tested via the user interface or tools like Postman. Below, some screenshots are attached that show the app works logically.
 
- <img width="800" alt="Picture1" src="https://user-images.githubusercontent.com/48058901/121257642-9ab3a680-c8b6-11eb-90c3-09d4948304b1.png">
+ <img width="900" alt="Picture1" src="https://user-images.githubusercontent.com/48058901/121257642-9ab3a680-c8b6-11eb-90c3-09d4948304b1.png">
+
 (the sports quote of the day is shown as a result of the GET request)
 <br><br>
- <img width="800" alt="Picture2" src="https://user-images.githubusercontent.com/48058901/121257653-9dae9700-c8b6-11eb-91a0-c742c35da681.png">
+ <img width="900" alt="Picture2" src="https://user-images.githubusercontent.com/48058901/121257653-9dae9700-c8b6-11eb-91a0-c742c35da681.png">
+
 (the form input is filled)
 <br><br>
-<img width="800" alt="Picture3" src="https://user-images.githubusercontent.com/48058901/121257660-9f785a80-c8b6-11eb-8928-fb24aecea9bc.png">
+<img width="900" alt="Picture3" src="https://user-images.githubusercontent.com/48058901/121257660-9f785a80-c8b6-11eb-8928-fb24aecea9bc.png">
+
 (when the rate button is clicked, a POST request is made, and the page is updated)
  <br><br>
+
+DailyQuote code and API document can be found in pdf form [here](https://github.com/bounswe/2021SpringGroup5/blob/master/practice-app/group5_api/dailyQuote/DAILY%20SPORTS%20QUOTE%20APP.pdf).
+For more info please contact [me](https://github.com/zudiay).
