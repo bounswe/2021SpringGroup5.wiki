@@ -14,3 +14,10 @@
 - We can have a reviewer for each work, not just codes.
 
 ### What do I know that I did not know at the beginning of this class?
+
+- I am experienced in determining and documenting requirements.
+- I know what class diagrams, sequence diagrams and use case diagrams are. I know why they are important.
+- I know how to use Git issues.
+- I know how to use Django, create apps, models, serializers, views, etc.
+- I know how to Dockerize an app.
+- I know how to deploy an app to AWS and I am aware of possible problems.
