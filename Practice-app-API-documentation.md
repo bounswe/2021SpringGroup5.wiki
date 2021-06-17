@@ -650,7 +650,7 @@ DailyQuote code and API document can be found in pdf form [here](https://github.
 For more info please contact [me](https://github.com/zudiay).
 
 
-<h1> Random Activity Generator API </h1>
+<h1> Random Activity Generator API description - Author : Ozan Kılıç</h1>
 <h2>Brief explanation of the API</h2>
 <p>Random activity generator API is an application programming interface which shows different activities every time it asked. It generates different types of activities with different number of people.
 Target user of the API is bored people as it is written at the top of the html page. For generating random activities, as a third party API, boredAPI (https://www.boredapi.com/) is used.</p>
