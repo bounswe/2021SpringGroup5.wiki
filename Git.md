@@ -33,7 +33,7 @@
 
 - `git clone sourceFolder destinationFolder` → *downloads a remote repository into the users local destinationFolder*
 - `git pull origin branchName` → *origin refers a shorthand name for the remote repository that a project was originally cloned from*
-- `git push origin —tags` → *push new tags to origin*
+- `git push origin —-tags` → *push new tags to origin*
 
 <br />
 
