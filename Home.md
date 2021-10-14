@@ -1,13 +1,12 @@
-# Welcome to the 2021 Spring Group 5 Wiki!
+# Welcome to the bounswe 2021 Spring Group 5 Wiki!
 
 ## About Us
-We are junior students at Boğaziçi University. We are CMPE 451/352 Group 5.
-
+We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 
 ## Research
 [Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Repository-Research)\
-[Git Research](https://github.com/bounswe/2021SpringGroup5/wiki/Git)
-
+[Git Research](https://github.com/bounswe/2021SpringGroup5/wiki/Git) \
+[Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
 ## Team Members
 * [Berkay Bör](https://github.com/berkaybor)
 * [Gözde Ünver](https://github.com/GozdeUnver)
@@ -19,7 +18,9 @@ We are junior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Umut Gün](https://github.com/umutgun17)
 * [Zuhal Didem Aytaç](https://github.com/zudiay)
 
-## Weekly Meeting Notes
+## 451 Weekly Meeting Notes
+
+## 351 Weekly Meeting Notes
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
 * [Meeting 2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%232-Notes---28.03.2021)
 * [Meeting 3 (30.03.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%233-Notes----30.03.2021)
@@ -30,5 +31,8 @@ We are junior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Meeting 9 (30.04.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%239-Notes---30.04.2021)
 * [Meeting 10 (01.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2310-Notes---1.05.2021)
 * [Meeting 11 (07.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2311-Notes-07.05.2021)
+* [Meeting 12 (14.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Note-%2312--14.05.2021)
 * [Meeting 13 (22.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-note-%2313-22.05.2021)
+* [Meeting 14 (23.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-note-%2314-23.05.2021)
 * [Meeting 15 (30.05.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-note-%2315-30.05.2021)
+* [Meeting 17 (07.06.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Note-%2317--07.06.2021)
