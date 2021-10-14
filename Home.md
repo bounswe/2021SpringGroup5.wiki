@@ -1,7 +1,7 @@
 # Welcome to the 2021 Spring Group 5 Wiki!
 
 ## About Us
-We are junior students at Boğaziçi University. We are CMPE 352 Group 5.
+We are junior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 
 
 ## Research
@@ -14,7 +14,7 @@ We are junior students at Boğaziçi University. We are CMPE 352 Group 5.
 * [Kemal Çağın Sertkaya](https://github.com/cagin24)
 * [Mehmet Fatih Aksoy](https://github.com/e7hdk)
 * [Muhammed Furkan Atasoy](https://github.com/atasoyfurkan)
-* [Ozan Kılıç](https://github.com/Oozankilic)
+* <strike>[Ozan Kılıç](https://github.com/Oozankilic)</strike>
 * [Salih Bedirhan Eker](https://github.com/salih997)
 * [Umut Gün](https://github.com/umutgun17)
 * [Zuhal Didem Aytaç](https://github.com/zudiay)
