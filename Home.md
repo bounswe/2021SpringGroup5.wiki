@@ -2,6 +2,9 @@
 
 ## About Us
 We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
+* Backend: Gözde Ünver, Salih Bedirhan Eker, Mehmet Fatih Aksoy
+* Frontend: Muhammed Furkan Atasoy, Zuhal Didem Aytaç, Umut Gün
+* Android: Berkay Bör, Kemal Çağın Sertkaya
 
 ## Research
 [Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Repository-Research)\
