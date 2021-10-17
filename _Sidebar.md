@@ -4,6 +4,8 @@
 
 ### [🥇 Weekly Efforts](https://github.com/bounswe/2021SpringGroup5/wiki/Weekly-Efforts)
 
+### [🔍 Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/RAM.pdf)
+
 ### 👤 Personal Wiki Pages
 - [Gözde Ünver](https://github.com/bounswe/2021SpringGroup5/wiki/G%C3%B6zde-%C3%9Cnver)
 - [Zuhal Didem Aytaç](https://github.com/bounswe/2021SpringGroup5/wiki/Zuhal-Didem-Ayta%C3%A7)
