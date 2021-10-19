@@ -61,3 +61,4 @@
 - [352 Milestone 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M2-Group5-updated.pdf)
 - [Practice-app API documentation](https://github.com/bounswe/2021SpringGroup5/wiki/Practice-app-API-documentation)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/RAM.pdf)
+- [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/Project-Plan-451.png)
