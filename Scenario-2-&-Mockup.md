@@ -25,7 +25,7 @@ John is an avid fan of street basketball and used the app to organize a few even
 ### Acceptance Criteria
 - ***1.1.4.1*** Users shall be able to sign in with their username (or email) and password.
 - **1.1.2.4** Users shall be able to select badges from the options that system provides.<br>
-- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
+- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - ***1.2.3.1.1*** Events shall be discoverable by users that are of their interests and that are nearby. <br>
 - ***1.2.3.1.2*** Events shall be applicable by users that satisfy the skill set constraint. <br>
 - ***1.2.3.1.4*** The following information about the event shall be shown: <br>
