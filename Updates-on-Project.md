@@ -23,7 +23,7 @@
    * When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. 
 * 1.1.2.16 (removed)
 * 1.1.2.20 (removed)
-* 1.2.1.2.3 ()
+* 1.2.1.2.3 (We added "Users receive a random code as their new password.")
    * ~System shall provide reset password functionality using the verified e-mail address~
    * System shall provide reset password functionality using the verified e-mail address, and shall sent their new randomly generated passwords to e-mail address.
 * 1.2.5.1.2 (We removed map option from search part instead map will be in filter part)
