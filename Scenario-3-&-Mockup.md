@@ -25,8 +25,8 @@ Ali Öztürk is a 19 years old freshman in computer engineering. He is very well
 6. Filtered results are listed on the page. He clicks the first event post that occurs on the page.
 
 ## Acceptance Criteria 
-- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
-- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.
+- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of a sport. <br>
+- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar.
 - **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event.<br>
 - ***1.2.3.1.4*** The following information about the event shall be shown: <br>
     - ***1.2.3.1.4.1*** event’s date and time <br>
