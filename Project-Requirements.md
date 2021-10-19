@@ -31,13 +31,12 @@ recommendations from the system.<br/>
 - ***1.1.1.3*** Users shall be able to add profile picture. <br>
 - **1.1.1.4** There is a default profile picture. <br>
 - ***1.1.1.5*** Users shall be able to show or hide badges that other users sent to them. <br>
-- ***1.1.1.6*** Users shall be able to show their interested sports. <br>
+- ***1.1.1.6*** Users will be able to show the sports they are interested in. <br>
 - **1.1.1.7** Users shall be able to add/modify their skill levels in sports that they are interested in.<br>
 - ***1.1.1.8*** Users shall be able to show the events they previously joined. <br>
 - ***1.1.1.9*** Users who created an event before shall be able to show the events they previously created. <br>
 - ***1.1.1.10*** Users shall be able to change the informations given at sign in. <br>
 - ***1.1.1.11*** Coming events the user created or will be participated shall be seen on the profile page. <br>
-- **1.1.1.12** Users shall be able to show their nationality/country/location information.<br/>
 
 ### 1.1.2 Users <br>
 
@@ -49,24 +48,22 @@ recommendations from the system.<br/>
     - **1.1.2.3.3** Users shall be able to receive badges from other users that participated in the same event.<br/>
 - **1.1.2.4** Users shall be able to select badges from the options that system provides.<br>
 - ***1.1.2.5*** Users shall discover potential sport events of interest. <br>
-    - ***1.1.2.5.1*** This discovery shall be done by stating the type of the event, the type of sports, time of the event and location that are specified by the user. <br>
+    - ***1.1.2.5.1*** This discovery shall be done by stating the name of the event, the type of sports, time of the event and location that are specified by the user. <br>
     - ***1.1.2.5.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.5.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
-- ***1.1.2.6*** Users shall be able to discover other users. This shall be done by a recommendation from the system or the user itself by viewing the participant list of the event that they participate.. <br>
+- ***1.1.2.6*** Users shall be able to discover other users. The user itself by viewing the participant list of the event that they participate. <br>
 - **1.1.2.7** Users shall be able to search sports equipments. 
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
-- ***1.1.2.9*** Users shall receive notifications and recommendations to events, other users, sports gears, tools, merchandise according to their interests that they provide to the system. <br>
-- ***1.1.2.10*** Users can customize the notifications. <br>
+- ***1.1.2.9*** Users shall receive notifications about status of the join request to event and changes on the date of the event. <br>
+- ***1.1.2.10*** Users can turn on/off notifications <br>
 - ***1.1.2.11*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, types of participants, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
 - ***1.1.2.13*** Users shall be able to communicate through posts.<br/>
-- ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
-- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of events, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- ***1.1.2.16*** Event creators shall be able to see users near the location of the event they created. <br>
+- ***1.1.2.14*** Event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
+- ***1.1.2.15*** When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
 - **1.1.2.18** Users shall be able to block other users. <br/>
 - **1.1.2.19** Users shall be able to report posts and other users.<br/>
-- **1.1.2.20** Users shall be able to follow each other so that they shall be able to hear about the events created by them.<br/>
-- **1.1.2.21** User shall feedback other users' skill levels and according to these feedbacks skill levels may increase or decrease.
+- **1.1.2.20** Users shall be able to follow each other.<br/>
 - **1.1.2.22** Admin shall be able to delete comments. <br/>
 - **1.1.2.23** Admin shall be able to delete posts. <br/>
 - **1.1.2.24** Admin shall be able to ban a user who violate rules. <br/>
@@ -77,7 +74,7 @@ recommendations from the system.<br/>
 
 - ***1.1.3.1*** Users shall input their name, surname, email, username and password. 
 - ***1.1.3.2*** Users shall accept the terms & conditions.
-- ***1.1.3.3*** After successful sign up, users shall be able to provide detailed information such as age, gender, location, favourite sports etc. on their profile page.
+- ***1.1.3.3*** After successful sign up, users shall be able to provide detailed information that are age, gender, location, favourite sports on their profile page.
 
 
 ### 1.1.4 Sign In <br>
@@ -105,7 +102,7 @@ recommendations from the system.<br/>
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
 - ***1.2.1.2.2*** System shall block users who entered password wrong 3 consecutive times and shall ask the user to reset their password using their verified e-mail address.
-- ***1.2.1.2.3*** System shall provide reset password functionality using the verified e-mail address
+- ***1.2.1.2.3*** System shall provide reset password functionality using the verified e-mail address, and shall sent their new randomly generated passwords to e-mail address.
 
 ### 1.2.2 Sports Constraints <br>
 
@@ -142,17 +139,17 @@ recommendations from the system.<br/>
 
 ### **1.2.4 Sports equipment posts**
 
-- **1.2.4.1** In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested.<br>
-- **1.2.4.2** In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open.
-- **1.2.4.3** In the posts about sports equipments, there shall be a place to specify the location of the shop if the shop is not only online and also has a store.
+- **1.2.4.1** In the sports equipment posts, there shall be a section to write the types of sports whose equipments are offered, description of the sports equipments and why they are suggested. These informations are required<br>
+- **1.2.4.2** In the posts about sports equipments, there shall be a place to put a link to a site where the sport equipment can be found. When the link is clicked, a new page to the site shall open. This information is optional.
+- **1.2.4.3** In the posts about sports equipments, there shall be a place to specify the location of the shop if the shop is not only online and also has a store. This information is optional.
 - **1.2.4.4** In the posts about sports equipments, there shall be comment section where users are able to ask questions about the post.
 
 ### 1.2.5 Search
 
 ***1.2.5.1*** ***Game/Event*** <br>
 
-- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of an event. <br>
-- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar or finding events near a location on a map like structure.<br>
+- **1.2.5.1.1** The system shall allow users to be able to search for events according to a name, location or type of a sport. <br>
+- **1.2.5.1.2** Event search can be done by typing the keywords on a search bar<br>
 - **1.2.5.1.3** Event feed shall be filterable according to the specifications stated in date, location, game rate, incomplete number of participants in event. <br>
 - **1.2.5.1.4** Default feed sorting shall be changeable by the user to different options (such as but not limited to: newest event, nearest location, nearest date or increasing fee). <br>
 - **1.2.5.1.5** When user wants to filter the event posts near a location, he/she shall be able to change the radius of the location circle so that events in the circle are presented. 
@@ -160,7 +157,6 @@ recommendations from the system.<br/>
 **1.2.5.2 Sports equipments**
 
 - **1.2.5.2.1** On the page to discover user posts about sports equipments, posts shall be searched according to the type of sports, location information that is stated in the post.
-- **1.2.5.2.2** Location information shall not be mandatory but type of the sports shall be mandatory for equipment posts. 
 - **1.2.5.2.3** Posts that don't have location information shall not be listed when user filters the results according to a location.
 - **1.2.5.2.4** When user wants to filter the sport equipment posts near a location, he/she shall be able to change the radius of the location circle so that events in the circle are presented. 
 
@@ -173,17 +169,12 @@ recommendations from the system.<br/>
 ### 1.2.7 Notifications <br>
 
 - ***1.2.7.1*** People who are selected and not selected for an event shall be notified by the event creator. <br>
-- ***1.2.7.2*** People shall be notified about system recommendation (events, people, sports related content) <br>
-- ***1.2.7.3*** Users shall be able to customize the type of notifications they will receive. <br>
-- **1.2.7.4** When a user's request to participate in an event is accepted or rejected by the event creator, system shall send a notification to these users.<br>
+- ***1.2.7.2*** Users shall be able to turn on/off the notifications <br>
+- **1.2.7.3** When a user's request to participate in an event is accepted or rejected by the event creator, system shall send a notification to these users.<br>
 
 ### 1.2.8 Location Services <br>
 
 - ***1.2.8.1*** Users shall be able to see sports events near a specified region by searching. <br>
-- ***1.2.8.2*** Event creators specify whether the events take in a special place and the system shall highlight these places. <br>
-
-### 1.2.9 Badges
-- **1.2.9.1** System shall provide a number of badge options that users are able to choose one of them and semantically tag them.<br>
 
 # 2.Non-Functional Requirements <br>
 
@@ -202,8 +193,7 @@ recommendations from the system.<br/>
 ## 2.3. Privacy <br>
 
 - ***2.3.1*** The system shall respect the user privacy laws. <br>
-- ***2.3.2*** System shall provide notifications about user feeds and updates on projects and events. <br>
-- ***2.3.3*** System shall follow rules defined by GPDR and KVKK. <br>
+- ***2.3.2*** System shall follow rules defined by GPDR and KVKK. <br>
 
 ## 2.4. Deployment <br>
 
