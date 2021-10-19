@@ -11,7 +11,6 @@ Title: Meeting #19 Notes 15.10.2021
 * Berkay Bor
 * Salih Bedirhan Eker
 * Umut Gun
-* Ozan Kilic
 * Kemal Cagin Sertkaya
 * Gozde Unver
 
