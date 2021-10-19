@@ -26,6 +26,7 @@
 -  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 -  [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
 -  [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
+- [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
 
 ### 📔 451 Meeting Notes
 - [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
