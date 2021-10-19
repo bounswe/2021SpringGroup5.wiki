@@ -28,6 +28,7 @@
 -  [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
 
 ### 📔 451 Meeting Notes
+- [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
 
 ### 📔 352 Meeting Notes
 - [Meeting #1 Notes - 26.03.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%231-Notes---26.03.2021)
@@ -47,7 +48,6 @@
 - [Meeting #15 Notes - 30.05.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-note-%2315-30.05.2021)
 - [Meeting #16 Notes - 30.05.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-16--Notes----05.06.2021)
 - [Meeting #17 Notes - 07.06.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Note-%2317--07.06.2021)
-- [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
 - [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-Notes-Template)
 
 ### 🧪 Research
