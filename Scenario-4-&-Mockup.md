@@ -35,8 +35,8 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 
 ### Acceptance Criteria
 - ***1.1.1.11*** Coming events the user created or will be participated shall be seen on the profile page. <br>
-- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, types of participants, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
-- ***1.1.2.14*** When there are sufficient numbers of interested users for their events, event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information. <br>
+- ***1.1.2.14*** Event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
 - **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
 
 ### Mockup
