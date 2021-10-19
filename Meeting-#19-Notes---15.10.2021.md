@@ -25,7 +25,7 @@ Title: Meeting #19 Notes 15.10.2021
 * We decided to review programming language and libraries we will use in the semester
 * Didem Aytac will update RAM
 * Berkay Bor and Kemal Cagin will talk with teacher to ask about whether to use Flutter
-* We splitted to groups and every group talked about their tasks and plans
+* We splited to groups and every group talked about their tasks and plans
 * We decided to send and e-mail to teacher about additional person
 
 ## Action Items
