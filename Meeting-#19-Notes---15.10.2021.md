@@ -28,8 +28,8 @@ Title: Meeting #19 Notes 15.10.2021
 * We decided to send and e-mail to teacher about additional person
 
 ## Action Items
-|    Responsible      |      Action      |      Due Date      |
-|---------------------|------------------|--------------------|
+|    Responsible      |      Action      | 
+|---------------------|------------------|
 | Umut Gun | Update project plan via ProjectLibre |
 | Didem Aytac | Update RAM |
 | Berkay Bor and Kemal Cagin | Talk with teacher to ask about whether to use Flutter |
