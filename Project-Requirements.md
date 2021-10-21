@@ -102,13 +102,13 @@ recommendations from the system.<br/>
 ***1.2.1.2*** ***Sign In*** <br>
 - ***1.2.1.2.1*** Sign In shall require a e-mail or username and password. 
 - ***1.2.1.2.2*** System shall block users who entered password wrong 3 consecutive times and shall ask the user to reset their password using their verified e-mail address.
-- ***1.2.1.2.3*** System shall provide reset password functionality using the verified e-mail address, and shall sent their new randomly generated passwords to e-mail address.
+- ***1.2.1.2.3*** System shall provide reset password functionality using the verified e-mail address, and shall send a new randomly generated password to e-mail address.
 
 ### 1.2.2 Sports Constraints <br>
 
 - ***1.2.2.1*** The system shall support different kinds of amateur spots. <br>
 - ***1.2.2.2*** Each sport shall have some specifications, which are: <br>
-    - ***1.2.2.2.1*** number of people who can participate (can be limitless) <br>
+    - ***1.2.2.2.1*** number of people who can participate (can be limitless or tentative) <br>
     - ***1.2.2.2.2*** general rules <br>
     - ***1.2.2.2.3*** equipment requirement <br>
     - ***1.2.2.2.4*** special location requirement <br>
@@ -124,11 +124,11 @@ recommendations from the system.<br/>
     - ***1.2.3.1.4.3*** sport type <br>
     - ***1.2.3.1.4.4*** skill level requirement <br>
     - ***1.2.3.1.4.5*** quota of the sport <br>
-    - ***1.2.3.1.4.6*** participant count <br>
+    - ***1.2.3.1.4.6*** participant/spectator count <br>
     - ***1.2.3.1.4.7*** status (upcoming, live or passed / full or open to application) <br>
     - ***1.2.3.1.4.8*** name of the event <br>
     - ***1.2.3.1.4.9*** comment section <br>
-    - **1.2.3.1.4.10** required equipment<br>
+    - **1.2.3.1.4.10** required equipment(s) if any<br>
     - **1.2.3.1.4.11** rules<br>
     - **1.2.3.1.4.12** badges that might be given at the end of the event<br>
     - **1.2.3.1.4.13** description of the event<br>
@@ -188,7 +188,7 @@ recommendations from the system.<br/>
 
 - ***2.2.1*** The system shall have a web application. <br>
 - ***2.2.2*** The system shall have an android application. <br>
-- **2.2.3** The system shall support English language.<br>
+- ***2.2.3*** The system shall support English language.<br>
 
 ## 2.3. Privacy <br>
 
@@ -197,7 +197,7 @@ recommendations from the system.<br/>
 
 ## 2.4. Deployment <br>
 
-- Deployment details will be announced. <br>
+- ***2.4.1*** Deployment details will be announced. <br>
 
 ## 2.5. Protocol <br>
 
