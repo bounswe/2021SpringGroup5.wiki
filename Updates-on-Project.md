@@ -42,4 +42,7 @@ Project plan was well documented including CMPE451 last semester.
 
 ## RAM
 
-The RAM assignments are updated according to new task distribution. Backend responsibles are Gözde Ünver, Salih Bedirhan Eker, Mehmet Fatih Aksoy. Frontend responsibles are Muhammed Furkan Atasoy, Zuhal Didem Aytaç, Umut Gün. Android responsbiles are Berkay Bör, Kemal Çağın Sertkaya. Ozan Kılıç’s tasks are labeled None. Additional tasks may be added during implementation.
+- The RAM assignments are updated according to new task distribution. 
+- Backend responsibles are Gözde Ünver, Salih Bedirhan Eker, Mehmet Fatih Aksoy. Frontend responsibles are Muhammed Furkan Atasoy, Zuhal Didem Aytaç, Umut Gün. Android responsbiles are Berkay Bör, Kemal Çağın Sertkaya. 
+- Ozan Kılıç’s tasks are labeled None. 
+- Additional tasks may be added during implementation.
