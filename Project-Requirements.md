@@ -8,7 +8,7 @@ recommendations from the system.<br/>
 * **Badge**: An emblem received by users from other users, system or event creator.
 * **Notification**: Remarks/messages about the application that users receive automatically. They can happen when the user is both in or out of the application. 
 * **Recommendation**: User is recommended about events, users and sports equipments by the system according to the information that the user provided. Recommendations are made to users according to their interests.
-* **Blocking**: When a user blocks another user, he/she doesn't see the posts or the events that the other user participates or creates.
+* **Blocking**: When a user blocks another user, they don't see the posts or the events that the other user participates or creates.
 * **Report**: Users are able to report posts or other users when they post or write inappropriately. System administrators may punish these accounts.
 * **Follow**: A user can follow another users to be informed of the events they create.
 * **Encrypted**: Encryption is the process of encoding information. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext.
@@ -27,16 +27,16 @@ recommendations from the system.<br/>
 ### 1.1.1 User profile <br>
 
 - ***1.1.1.1*** Users shall have a profile page. <br>
-- ***1.1.1.2*** Users shall be able to make selected information private or public. These information are all informations other than username. <br>
+- ***1.1.1.2*** Users shall be able to make selected information private or public. These information are all information other than username. <br>
 - ***1.1.1.3*** Users shall be able to add profile picture. <br>
-- **1.1.1.4** There is a default profile picture. <br>
+- ***1.1.1.4*** There is a default profile picture. <br>
 - ***1.1.1.5*** Users shall be able to show or hide badges that other users sent to them. <br>
 - ***1.1.1.6*** Users will be able to show the sports they are interested in. <br>
-- **1.1.1.7** Users shall be able to add/modify their skill levels in sports that they are interested in.<br>
+- ***1.1.1.7*** Users shall be able to add/modify their skill levels in sports that they are interested in.<br>
 - ***1.1.1.8*** Users shall be able to show the events they previously joined. <br>
 - ***1.1.1.9*** Users who created an event before shall be able to show the events they previously created. <br>
-- ***1.1.1.10*** Users shall be able to change the informations given at sign in. <br>
-- ***1.1.1.11*** Coming events the user created or will be participated shall be seen on the profile page. <br>
+- ***1.1.1.10*** Users shall be able to change the informations given at sign up. <br>
+- ***1.1.1.11*** Upcoming events the user created or will participate shall be shown on the profile page. <br>
 
 ### 1.1.2 Users <br>
 
@@ -50,31 +50,31 @@ recommendations from the system.<br/>
 - ***1.1.2.5*** Users shall discover potential sport events of interest. <br>
     - ***1.1.2.5.1*** This discovery shall be done by stating the name of the event, the type of sports, time of the event and location that are specified by the user. <br>
     - ***1.1.2.5.2*** Users shall be able to do such discoveries with the information that is stated in 1.1.2.5.1 directly by searching the keywords and/or indirectly by the system recommendations. <br>
-- ***1.1.2.6*** Users shall be able to discover other users. The user itself by viewing the participant list of the event that they participate. <br>
+- ***1.1.2.6*** Users shall be able to discover other users. The user can view the participant list of the event that they participate. <br>
 - **1.1.2.7** Users shall be able to search sports equipments. 
 - **1.1.2.8** Users shall be able to post the link to a sports equipment which is useful/ has a good price etc. so that other users may benefit from them.
 - ***1.1.2.9*** Users shall receive notifications about status of the join request to event and changes on the date of the event. <br>
-- ***1.1.2.10*** Users can turn on/off notifications <br>
+- ***1.1.2.10*** Users can turn notifications on/off. <br>
 - ***1.1.2.11*** Users shall be able to tag any item with semantic tags (from Wikidata). <br>
-- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, equipment required for an event, day-time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
+- ***1.1.2.12*** Users shall be able to see the limit to the number of people that can participate in an event, name of the event, equipment required for an event, date and time, detailed location information, rules, skill requirement, status, badges that might be given at the end of the event and description of an event. Event creators can edit these information.<br>
 - ***1.1.2.13*** Users shall be able to communicate through posts.<br/>
 - ***1.1.2.14*** Event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
 - ***1.1.2.15*** When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- **1.1.2.17** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
-- **1.1.2.18** Users shall be able to block other users. <br/>
-- **1.1.2.19** Users shall be able to report posts and other users.<br/>
-- **1.1.2.20** Users shall be able to follow each other.<br/>
-- **1.1.2.22** Admin shall be able to delete comments. <br/>
-- **1.1.2.23** Admin shall be able to delete posts. <br/>
-- **1.1.2.24** Admin shall be able to ban a user who violate rules. <br/>
-- **1.1.2.25** Admin shall be able to remove ban of a user. <br/>
-- **1.1.2.26** Admin shall be able to review report. <br/>
+- **1.1.2.16** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
+- **1.1.2.17** Users shall be able to block other users. <br/>
+- **1.1.2.18** Users shall be able to report posts and other users.<br/>
+- **1.1.2.19** Users shall be able to follow each other.<br/>
+- **1.1.2.20** Admin shall be able to delete comments. <br/>
+- **1.1.2.21** Admin shall be able to delete posts. <br/>
+- **1.1.2.22** Admin shall be able to ban a user who violate rules. <br/>
+- **1.1.2.23** Admin shall be able to remove ban of a user. <br/>
+- **1.1.2.24** Admin shall be able to review report. <br/>
 
 ### 1.1.3 Sign Up <br>
 
 - ***1.1.3.1*** Users shall input their name, surname, email, username and password. 
 - ***1.1.3.2*** Users shall accept the terms & conditions.
-- ***1.1.3.3*** After successful sign up, users shall be able to provide detailed information that are age, gender, location, favourite sports on their profile page.
+- ***1.1.3.3*** After successful sign up, users shall be able to provide detailed information that are age, gender, location, favorite sports on their profile page.
 
 
 ### 1.1.4 Sign In <br>
