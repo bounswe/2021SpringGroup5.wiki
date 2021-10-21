@@ -1,7 +1,7 @@
 <img width = "300" src= "https://user-images.githubusercontent.com/48058901/113913013-7a973680-97e4-11eb-8416-94f72d249257.jpg">
 
 ## About Me 🙋🏽‍♀️
-Hi! I'm a Computer Engineering junior in Bogazici University. I am also a part of a start-up and spare my time between work and school. Apart from these, I like to cook & eat and play with my dog. I am interested in machine learning and cybersecurity.
+Hi! I'm a Computer Engineering senior in Bogazici University. I am also a part of a start-up and spare my time between work and school. Apart from these, I like to cook & eat and play with my dog. I am interested in machine learning and cybersecurity.
 
 ## Languages 💻
 * Python
