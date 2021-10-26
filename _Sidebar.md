@@ -17,16 +17,14 @@
 
 ### 💻 Project
 -  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
--  [Customer Questions](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Questions)
--  Scenarios & Mockups
-   * [Scenario 1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)
-   * [Scenario 2](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-2-&-Mockup)
-   * [Scenario 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
-   * [Scenario 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
+-  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/RAM.pdf)
+-  [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/Project-Plan-451.png)
+-  [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
+
+### Design
 -  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 -  [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
 -  [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
-- [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
 
 ### 📔 451 Meeting Notes
 - [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
@@ -58,6 +56,7 @@
 - [Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
 
 ### Deliverables
+-  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 - [352 Milestone 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M1-Group5.pdf)
 - [352 Milestone 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/M2-Group5-updated.pdf)
 - [Practice-app API documentation](https://github.com/bounswe/2021SpringGroup5/wiki/Practice-app-API-documentation)
