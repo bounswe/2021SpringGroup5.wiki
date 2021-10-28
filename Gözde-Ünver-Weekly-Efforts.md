@@ -6,6 +6,7 @@
    Type of work: Meeting, documentation<br>
 
 </details>
+
 # 352
 <details>
 <summary>Weekly effort (08.06.2021 - 14.06.2021)</summary>
