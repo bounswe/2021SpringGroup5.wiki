@@ -3,7 +3,7 @@ Title: Meeting #<20> Notes   <19.10.2021>
 * Date: <19.10.2021>
 * Time: <15.00>
 * Platform: Zoom
-* Note-taker: <Mehmet Fatih Aksoy>
+* Note-taker: Mehmet Fatih Aksoy
 ### Attendees
 * Mehmet Fatih Aksoy 
 * Muhammed Furkan Atasoy
