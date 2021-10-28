@@ -1,4 +1,11 @@
 # 451
+<details>
+<summary>Weekly effort (26.10.2021-02.11.2021)</summary>
+1. Task: We had a backend meeting and I took the notes. The issue about the meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup5/issues/256)<br>
+   Duration: 3,5 hours<br>
+   Type of work: Meeting, documentation<br>
+
+</details>
 # 352
 <details>
 <summary>Weekly effort (08.06.2021 - 14.06.2021)</summary>
