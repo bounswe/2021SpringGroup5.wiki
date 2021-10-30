@@ -26,10 +26,9 @@ Title: Meeting #18 Notes 12.10.2021
 * Salih Bedirhan Eker will update mockups according to updated requirements.
 
 ## Action Items
-|    Responsible      |      Action      | 
-|---------------------|------------------|
-| Everyone | Think about the name of the project |
-| Everyone | Skim requirements |
-| Salih Bedirhan Eker | Update mockups |
-| Furkan Atasoy | Send a message to TA |
-
+|    Responsible      |      Action      |       Due Date      |
+|---------------------|------------------|  --------------------|
+| Everyone | Think about the name of the project | 16.10.2021 | 
+| Everyone | Reviewed requirements | 17.10.2021 | 
+| Salih Bedirhan Eker | Update mockups | 17.10.2021 | 
+| Furkan Atasoy | Send a message to TA | 18.10.2021 | 
