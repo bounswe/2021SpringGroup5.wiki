@@ -1,6 +1,5 @@
 ### Sport event creation
-<img width="630"  src="https://user-images.githubusercontent.com/56361766/116696955-3a823880-a9cb-11eb-9e0b-81375ab2dc34.png">
-
+<img width="640"  src="https://user-images.githubusercontent.com/56361766/139531832-7e52cf23-e58c-4719-a5bb-af92c478554f.png">
 
 ***
 
