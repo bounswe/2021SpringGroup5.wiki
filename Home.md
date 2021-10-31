@@ -24,6 +24,7 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 ## 451 Weekly Meeting Notes
 * [Meeting 19 (15.10.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
 * [Meeting 20 (19.10.2021)](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021)
+* [Frontend Meeting #2- 30.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) 
 
 
 ## 352 Weekly Meeting Notes
