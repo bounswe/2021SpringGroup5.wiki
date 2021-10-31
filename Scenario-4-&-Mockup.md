@@ -58,20 +58,20 @@ Uncle Drew is a 50 years old street ball legend. He was a star when he was young
 <img width="600" alt="Screen Shot 2021-04-18 at 21 03 35" src="https://user-images.githubusercontent.com/48058901/115155793-1ef16680-a08a-11eb-82a6-c96ec15b76d9.png">
 
 5. He is in the Participants page. There are no selected participants yet and there are 3 applicants. The applicants are listed with their profile pictures, names and usernames. He sees that all 3 applicants are his old friends. He starts approving.
-<img width="250" alt="Screen Shot 2021-04-18 at 14 07 21" src="https://user-images.githubusercontent.com/48058901/115143648-4a0b9400-a051-11eb-88d1-a1148abdea1d.png">
-<img width="600" alt="Screen Shot 2021-04-18 at 21 03 51" src="https://user-images.githubusercontent.com/48058901/115155805-2dd81900-a08a-11eb-833d-fbb0993a18e5.png">
+<img width="250" alt="5-and" src="https://user-images.githubusercontent.com/48058901/139576448-1bb5ec9f-2b56-4b6e-97c9-278122ffdb60.png">
+<img width="600" alt="5-web" src="https://user-images.githubusercontent.com/48058901/139576450-c15daf67-2caf-45dd-95a7-b6e9cbec64a5.png">
 
 6. As he approves the applicants, the participant counts in the above bar change. Also, the accepted participants profile page border turns green and their event participation status below their username is updated.
-<img width="250" alt="Screen Shot 2021-04-18 at 14 07 28" src="https://user-images.githubusercontent.com/48058901/115143654-4d068480-a051-11eb-9b4f-406e268b30a8.png">
-<img width="600" alt="Screen Shot 2021-04-18 at 21 04 06" src="https://user-images.githubusercontent.com/48058901/115155808-329ccd00-a08a-11eb-83ab-abcfa9f8334f.png">
+<img width="250" alt="6-and" src="https://user-images.githubusercontent.com/48058901/139576454-062113cf-5e62-438f-835c-df69a9b34ee5.png">
+<img width="600" alt="6-web" src="https://user-images.githubusercontent.com/48058901/139576457-9eb4825a-fe0c-443a-af8a-8fa1986922c2.png">
 
 7. He continues to approve. For the approved applicants, the approve button changes to withdraw, which allows the event creator to take the user back to waiting state.
-<img width="250" alt="Screen Shot 2021-04-18 at 14 07 36" src="https://user-images.githubusercontent.com/48058901/115143659-50017500-a051-11eb-805b-9d92a51631ed.png">
-<img width="600" alt="Screen Shot 2021-04-18 at 21 04 16" src="https://user-images.githubusercontent.com/48058901/115155814-34ff2700-a08a-11eb-85bc-c831d89c48a9.png">
+<img width="250" alt="7-and" src="https://user-images.githubusercontent.com/48058901/139576458-2c912450-78b9-4d56-b2c3-54e39cb84968.png">
+<img width="600" alt="7-web" src="https://user-images.githubusercontent.com/48058901/139576461-fe3187ee-df1b-4c41-bed3-c9227c705630.png">
 
 8. He finishes approving all his 3 old friends' requests. He wonders the participant analytics as he haven't heard from them for a while. He clicks the View Participant Analytics button.
-<img width="250" alt="Screen Shot 2021-04-18 at 14 07 53" src="https://user-images.githubusercontent.com/48058901/115143660-51cb3880-a051-11eb-9851-38af606448a7.png">
-<img width="600" alt="Screen Shot 2021-04-18 at 21 04 29" src="https://user-images.githubusercontent.com/48058901/115155818-39c3db00-a08a-11eb-849c-31c49d0e8bce.png">
+<img width="250" alt="8-and" src="https://user-images.githubusercontent.com/48058901/139576463-b65623a1-361c-443b-b594-5144777d5829.png">
+<img width="600" alt="8-web" src="https://user-images.githubusercontent.com/48058901/139576465-7372f878-3ed7-4d13-ac79-b984d9dc2d4a.png">
 
 9. He views the statistics about the participants of the event in this page. 
 <img width="250" alt="Screen Shot 2021-04-18 at 14 08 06" src="https://user-images.githubusercontent.com/48058901/115143690-7fb07d00-a051-11eb-8597-9da14f8c654f.png">
