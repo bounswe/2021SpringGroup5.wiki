@@ -1,5 +1,12 @@
 # 451
 <details>
+<summary>Weekly effort (02.11.2021-08.11.2021)</summary>
+1. Task: Taking meeting notes #21 The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/266) and the link to the meeting notes can be found in this issue.<br>
+   Duration:10 mins<br>
+   Type of work: Documentation<br>
+</details>
+
+<details>
 <summary>Weekly effort (26.10.2021-02.11.2021)</summary>
 1. Task: We had a backend meeting and I took the notes. The issue about the meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup5/issues/256)<br>
    Duration: 3,5 hours<br>
