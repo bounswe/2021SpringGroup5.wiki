@@ -62,13 +62,8 @@ recommendations from the system.<br/>
 - ***1.1.2.15*** When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
 - **1.1.2.16** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
 - **1.1.2.17** Users shall be able to block other users. <br/>
-- **1.1.2.18** Users shall be able to report posts and other users.<br/>
 - **1.1.2.19** Users shall be able to follow each other.<br/>
-- **1.1.2.20** Admin shall be able to delete comments. <br/>
-- **1.1.2.21** Admin shall be able to delete posts. <br/>
-- **1.1.2.22** Admin shall be able to ban a user who violate rules. <br/>
-- **1.1.2.23** Admin shall be able to remove ban of a user. <br/>
-- **1.1.2.24** Admin shall be able to review report. <br/>
+- **1.1.2.20** PostCreator shall be able to delete comments of the post he/she opened. <br/>
 
 ### 1.1.3 Sign Up <br>
 
