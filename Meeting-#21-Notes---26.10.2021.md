@@ -29,6 +29,6 @@ Title: Meeting #21 Notes 26.10.2021
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
 |Muhammed Furkan Atasoy   |Updating sidebar on wiki page |28.10.2021 |
-|Frontend Team   |Meet and decide their plans |02.11.2011 |
-|Backend Team   |Meet and decide their plans |02.11.2011 |
-|Mobile Team   |Meet and decide their plans |02.11.2011 |
+|Frontend Team   |Meet and decide their plan |02.11.2011 |
+|Backend Team   |Meet and decide their plan |02.11.2011 |
+|Mobile Team   |Meet and decide their plan |02.11.2011 |
