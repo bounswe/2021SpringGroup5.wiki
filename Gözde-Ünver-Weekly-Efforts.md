@@ -5,6 +5,10 @@
 1. Task: Taking meeting notes #21 The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/266) and the link to the meeting notes can be found in this issue.<br>
    Duration:10 mins<br>
    Type of work: Documentation<br>
+
+2. Task: I wrote jsons for login- logout- registiration- equipment and event post functionalities. The issues are [here](https://github.com/bounswe/2021SpringGroup5/issues/262) and [here](https://github.com/bounswe/2021SpringGroup5/issues/254)<br>
+   Duration: 6 hours<br>
+   Type of work: Development, documentation<br>
 </details>
 
 <details>
@@ -14,6 +18,28 @@
    Type of work: Meeting, documentation<br>
 
 </details>
+
+<details>
+<summary>Weekly effort (19.10.2021-26.10.2021)</summary>
+1. Task: I created a branch called "gozdeBackend" and created an initial structure for Equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/250) I created Sport, Post, EquipmentPost and Comment models, their serializers and EquipmentPostApi and CommentPostApi which have get, post, put and delete methods using mixins from rest framework. I modified settings.py so that the application key is hidden and the database is postgresql. The pull request is [here](https://github.com/bounswe/2021SpringGroup5/tree/gozdeBackend)<br>
+   Duration: 3 hours<br>
+   Type of work: Development<br>
+
+2. Task: I studied rest framework mixins and class api structure so that I could use them in the development<br>
+   Duration: 4 hours<br>
+   Type of work: Study<br>
+</details>
+
+<details>
+<summary>Weekly effort (12.10.2021-19.10.2021)</summary>
+1. Task: I studied django and activity stream structure. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/242)<br>
+   Duration: 7 hours<br>
+   Type of work: Study<br>
+
+2. Task: I wrote the reasons why we changed some of the requirements in the [wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project) and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/245)<br>
+   Duration:30 mins<br>
+   Type of work: Documentation<br>
+</detais>
 
 # 352
 <details>
