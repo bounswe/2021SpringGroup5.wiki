@@ -39,7 +39,7 @@
 2. Task: I wrote the reasons why we changed some of the requirements in the [wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project) and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/245)<br>
    Duration:30 mins<br>
    Type of work: Documentation<br>
-</detais>
+</details>
 
 # 352
 <details>
