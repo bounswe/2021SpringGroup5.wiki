@@ -6,9 +6,17 @@
    Duration:10 mins<br>
    Type of work: Documentation<br>
 
-2. Task: I wrote jsons for login- logout- registiration- equipment and event post functionalities. The issues are [here](https://github.com/bounswe/2021SpringGroup5/issues/262) and [here](https://github.com/bounswe/2021SpringGroup5/issues/254)<br>
-   Duration: 6 hours<br>
+2. Task: I wrote jsons for equipment and event post functionalities. The issues is [here](https://github.com/bounswe/2021SpringGroup5/issues/254)<br>
+   Duration: 4 hours<br>
    Type of work: Development, documentation<br>
+
+3. Task: I created a branch called "docker" and it contained Dockerfile and docker-compose.yml files which were the files from our previous semester's api project because we have the same structure now. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/274) and the pull request is [here](https://github.com/bounswe/2021SpringGroup5/pull/272)<br>
+   Duration: 15 mins<br>
+   Type of work: Development<br>
+
+4. Task: I created the "feature_post" branch. I created Equipment post, comment, application, badgeofferedbyevent and sport models. Salih and I implemented EventPost model. Him and I wrote an abstract functional structure and its url path to describe how we will implement functions in views.py. I wrote serializers. I tested the models by makemigration and migrate commands. I pushed the branch as "feature_post" name but not created a pull request yet because it is not finished yet. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/275)<br>
+   Duration: 3,5 hours<br>
+   Type of work: Development<br>
 </details>
 
 <details>
@@ -17,6 +25,9 @@
    Duration: 3,5 hours<br>
    Type of work: Meeting, documentation<br>
 
+2. Task:  I wrote jsons for login, logout, registration. The issue is [here]([here](https://github.com/bounswe/2021SpringGroup5/issues/262))<br>
+   Duration:3,5 hours<br>
+   Type of work: Development, documentation<br>
 </details>
 
 <details>
