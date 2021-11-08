@@ -9,7 +9,7 @@
 
 <details>
 <summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
-* Task: [Frontend meeting 2](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) <br/>
+* Task: [Frontend meeting #2](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) <br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
 </details>
