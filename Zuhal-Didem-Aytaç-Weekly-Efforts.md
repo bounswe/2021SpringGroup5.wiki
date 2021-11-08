@@ -1,3 +1,24 @@
+# 451
+<details>
+<summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
+
+</details>
+
+<details>
+<summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
+
+</details>
+
+<details>
+<summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
+</details>
+
+<details>
+<summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
+</details>
+
+# 352
+
 <details>
 <summary>Sprint Effort (22.03.2021 - 28.03.2021)</summary>
 
