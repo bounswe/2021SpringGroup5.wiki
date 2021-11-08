@@ -17,6 +17,23 @@
 4. Task: I created the "feature_post" branch. I created Equipment post, comment, application, badgeofferedbyevent and sport models. Salih and I implemented EventPost model. Him and I wrote an abstract functional structure and its url path to describe how we will implement functions in views.py. I wrote serializers. I tested the models by makemigration and migrate commands. I pushed the branch as "feature_post" name but not created a pull request yet because it is not finished yet. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/275)<br>
    Duration: 3,5 hours<br>
    Type of work: Development<br>
+
+5. Task: I modifiedfeature_post branch so it became more appropriate to implement the functionalities. I created new tables and especially I created tables to store activity stream logs for event and equipment post activities. Detailed information can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/275)<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+6. Task: I implemented creating event and equipment post functionalities. I wrote their unit tests and they are working well. The detailed information about the development of these can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/287)<br>
+   Duration: 8 hours<br>
+   Type of work: Development<br>
+
+7. Task: I implemented delete equipment post functionality. It passes its tests. When an equipment post is wanted to be deleted it is not actually deleted from the db but instead its "active" state becomes False. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/290)<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+8. Task: I watched a video on how to deploy a docker image to amazon. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/288)<br>
+   Duration: 15 mins<br>
+   Type of work: Study<br>
+
 </details>
 
 <details>
