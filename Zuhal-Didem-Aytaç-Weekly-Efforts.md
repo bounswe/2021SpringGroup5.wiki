@@ -1,16 +1,24 @@
 # 451
 <details>
 <summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
+* Task: [Frontend meeting #3](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Meeting <br/>
 
 </details>
 
 <details>
 <summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
-
+* Task: [Frontend meeting 2](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
 </details>
 
 <details>
 <summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
+* Task: [Frontend meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021)<br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
 </details>
 
 <details>
