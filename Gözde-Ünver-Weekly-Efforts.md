@@ -34,6 +34,10 @@
    Duration: 15 mins<br>
    Type of work: Study<br>
 
+9. Task: I reviewed Mehmet Fatih Aksoy's register push request but it was still not ready to merge with the master branch. I wrote the reasons why in the push request [page](https://github.com/bounswe/2021SpringGroup5/pull/265) as comments.<br>
+   Duration:15 mins<br>
+   Type of work: Review<br>
+
 </details>
 
 <details>
