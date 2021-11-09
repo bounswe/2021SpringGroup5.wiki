@@ -24,6 +24,7 @@
 ---------------------
 Genel (5) ** Furkan
 1. Header footer sider
+2. Application routing desing
 
 Auth (5) ** didem
 1. Login
