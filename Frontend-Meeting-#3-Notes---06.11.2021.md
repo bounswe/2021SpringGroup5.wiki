@@ -30,16 +30,15 @@ Auth (5) ** didem
 2. Registration 
 3. Forget password
 
-Burada başvur falan var - status vs
-Event (14)  - Furkan
-1. Event page
-2. Event page - create
-3. Event page - edit
-
-Search (15) 
+Search (15) - Furkan
 1. Search event page
 2. Search equipment page
 3. Search - filter
+
+Event (14)
+1. Event page
+2. Event page - create
+3. Event page - edit
 
 Event Detail (10)
 1. Event page - participants
