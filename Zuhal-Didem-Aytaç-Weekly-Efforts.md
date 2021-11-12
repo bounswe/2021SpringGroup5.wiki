@@ -1,28 +1,70 @@
 # 451
 <details>
+<summary>Weekly Effort (09.11.2021-15.11.2021)</summary>
+
+* Task: Creating Logo Alternatives [issue](https://github.com/bounswe/2021SpringGroup5/issues/291) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design <br/> 
+
+</details>
+<details>
 <summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
+
+* Task: Studying Activity Stream [issue](https://github.com/bounswe/2021SpringGroup5/issues/263) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Study <br/> 
+
 * Task: [Frontend meeting #3](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021) <br/>
   Duration: 30 minutes <br/>
   Type of work: Meeting <br/>
+
+* Task: Studying React [issue](https://github.com/bounswe/2021SpringGroup5/issues/264) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Study <br/>
+  Type of work: Meeting <br/>
+
+* Task: Reviewing Header&Sidebar Pull Request [issue](https://github.com/bounswe/2021SpringGroup5/issues/282) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Code Review <br/> 
 
 </details>
 
 <details>
 <summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
+
 * Task: [Frontend meeting #2](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) <br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
+
+* Task: Reviewing Project Material [issue](https://github.com/bounswe/2021SpringGroup5/issues/249) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Updating Frontend Meeting #2 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/257) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Updating Mockups [issue](https://github.com/bounswe/2021SpringGroup5/issues/258) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
 </details>
 
 <details>
 <summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
-* Task: [Frontend meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021)<br/>
+
+* Task: Updating RAM [issue](https://github.com/bounswe/2021SpringGroup5/issues/239) <br/>
+  Duration: 20 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: [Frontend Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 </details>
 
 <details>
 <summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
+I was not available this week due to family health issues.
 </details>
 
 # 352
