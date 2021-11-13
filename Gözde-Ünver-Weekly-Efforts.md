@@ -1,6 +1,6 @@
 # 451
 <details>
-<summary>Weekly effort (02.11.2021-08.11.2021)</summary>
+<summary>Weekly effort (08.11.2021-16.11.2021)</summary>
 
 1. Task: I studied Amazon deployment. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/288) but I realized that the method that I studied is not actually expected and instead ec2 instances are going to be used.<br>
    Duration:20 mins<br>
