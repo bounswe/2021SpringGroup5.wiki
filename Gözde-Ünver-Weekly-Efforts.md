@@ -14,6 +14,11 @@
    Duration: 2 hours<br>
    Type of work: Review<br>
 
+4. Task: I wrote the things I did in RAM and project plan. I also wrote the things I did for the milestone 1 in our group docs sheet.<br>
+   Duration: 40 mins<br>
+   Type of work: Documentation<br>
+
+
 
 </details>
 
