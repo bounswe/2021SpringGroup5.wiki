@@ -69,6 +69,10 @@
    Duration: 3,5 hours<br>
    Type of work: Meeting, documentation<br>
 
+3. Task: Mehmet Fatih, Salih and I created an ER diagram to understand our model structures better.The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/255)<br>
+   Duration: 40 mins<br>
+   Type of work: Design<br>
+
 2. Task:  I wrote jsons for login, logout, registration. The issue is [here]([here](https://github.com/bounswe/2021SpringGroup5/issues/262))<br>
    Duration:3,5 hours<br>
    Type of work: Development, documentation<br>
