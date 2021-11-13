@@ -2,6 +2,24 @@
 <details>
 <summary>Weekly effort (02.11.2021-08.11.2021)</summary>
 
+1. Task: I studied Amazon deployment. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/288) but I realized that the method that I studied is not actually expected and instead ec2 instances are going to be used.<br>
+   Duration:20 mins<br>
+   Type of work: Studying<br>
+
+2. Task: Mehmet Fatih Aksoy, Salih Bedirhan Eker and I tried our last year's ec2 instance deploy our this years project using my "docker" branch. It worked so we will use the same instance to deploy our final project before milestone 1. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/299)<br> 
+   Duration: 1 hour<br>
+   Type of work: Deployment<br>
+
+3. Task: I reviewed Mehmet Fatih Aksoy's pull requests. The first one which is [here](https://github.com/bounswe/2021SpringGroup5/issues/301) was located at a wrong place and contained errors so he opened a new branch according to my review comments. I reviewed that branch as well and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/302). It still contained some points needed to be modified. Detailed information can be found in the pull request linked in the issue<br>
+   Duration: 2 hours<br>
+   Type of work: Review<br>
+
+
+</details>
+
+<details>
+<summary>Weekly effort (02.11.2021-08.11.2021)</summary>
+
 1. Task: Taking meeting notes #21 The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/266) and the link to the meeting notes can be found in this issue.<br>
    Duration:10 mins<br>
    Type of work: Documentation<br>
@@ -18,7 +36,7 @@
    Duration: 3,5 hours<br>
    Type of work: Development<br>
 
-5. Task: I modifiedfeature_post branch so it became more appropriate to implement the functionalities. I created new tables and especially I created tables to store activity stream logs for event and equipment post activities. Detailed information can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/275)<br>
+5. Task: I modified feature_post branch so it became more appropriate to implement the functionalities. I created new tables and especially I created tables to store activity stream logs for event and equipment post activities. Detailed information can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/275)<br>
    Duration: 4 hours<br>
    Type of work: Development<br>
 
