@@ -18,6 +18,13 @@
    Duration: 40 mins<br>
    Type of work: Documentation<br>
 
+5. Task: I implemented change event post and equipment post functions. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/309) the related pull request is in the issue. These functions only change the modified fields of the posts.<br>
+   Duration:4 hours<br>
+   Type of work: Development<br>
+
+6. Task: I corrected save badge, sport and skill level functions because they used to have errors and did not save the data into the database. The issue and the detailed information can be found [here](https://github.com/bounswe/2021SpringGroup5/issues/310)<br>
+   Duration: 30 mins<br>
+   Type of work: Development<br>
 
 
 </details>
