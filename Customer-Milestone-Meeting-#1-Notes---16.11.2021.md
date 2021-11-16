@@ -1,5 +1,3 @@
-## LUDO First Customer Meeting
-
 Time: 16.11.2021 15.00 <br>
 Platform: Zoom <br>
 
