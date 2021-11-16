@@ -35,7 +35,9 @@
    Duration: 30 mins<br>
    Type of work: Development<br>
 
-
+7. Task: I modified the code of Mehmet Fatih Aksoy's in newaksoybranch by pulling it to my local and manually merging and resolving the code errors. The detailed information is in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/319) and the pull request is [here](https://github.com/bounswe/2021SpringGroup5/pull/315)
+   Duration: 3 hour<br>
+   Type of work: Development<br>
 </details>
 
 <details>
