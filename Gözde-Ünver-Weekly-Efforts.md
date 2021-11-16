@@ -1,4 +1,12 @@
 # 451
+
+<details>
+<summary>Weekly effort (16.11.2021-23.11.2021)</summary>
+1. Task: I made modification on the change-create-delete post functions as they had some errors to refer to the user table from the register app. The merge of the register app was in the last minute and I had to correct the errors of the newaksoybranch and deployment at the same time on my own so I missed checking some of my own function unfortunately. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/318) and the detailed explanation of the pull request is [here](https://github.com/bounswe/2021SpringGroup5/pull/317)<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+</details>
+
 <details>
 <summary>Weekly effort (08.11.2021-16.11.2021)</summary>
 
