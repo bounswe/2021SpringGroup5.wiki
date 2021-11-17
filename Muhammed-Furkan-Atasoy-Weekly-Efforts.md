@@ -1,3 +1,234 @@
+## Week 1 - 12.10.2021 / 19.10.2021
+
+---
+
+### Attend [Meeting #18 Notes - 12.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021)
+
+I attended to [Meeting #18 Notes - 12.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021).
+
+### Organize questions and ask to advisor #237
+
+I organized the questions we decided on first team meeting about requirements and sent to advisor via Discord. Then, I shared the responds of the advisor with my group.
+
+### Attend [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
+
+I attended to [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
+
+### Take Meeting #19 Note
+
+I took the meeting note 19 which we talked about general progress of the project and editing requirements and diagrams. It can be accessible in [Meeting Note #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
+
+### Start to learn React #261
+
+I started to learn React with help of youtube tutorial ([https://www.youtube.com/watch?v=Ke90Tje7VS0&t=2915s](https://www.youtube.com/watch?v=Ke90Tje7VS0&t=2915s)). The things I learned are:
+
+- Build reusable components
+- Build tables and lists with pagination, sorting and searching
+- Build forms with validation
+- Implement routing with React Router
+- Call HTTP services with Axios
+
+## Week 2 - 19.10.2021 / 26.10.2021
+
+---
+
+### Attend [Meeting #20 Notes - 19.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021)
+
+I attended [Meeting #20 Notes - 19.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021).
+
+### Updates on Project (Furkan) #244
+
+I created a new page called Updates on Project can be accessible in [here](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project). Also, I added the old and new versions of the requirements.
+
+### Check the Class Diagram
+
+- I checked the Class Diagram to decide whether there is any changes required.
+- Class Diagram can be found on: [link](https://www.notion.so/2457e3af579f41799175d7e44401d0e4)
+
+### Continue to learn React #261
+
+I continued to learn react with help of youtube tutorial ([https://www.youtube.com/watch?v=Ke90Tje7VS0&t=2915s](https://www.youtube.com/watch?v=Ke90Tje7VS0&t=2915s)). The things I learned are:
+
+- Implement authentication and authorization
+- Handle and log errors effectively
+- All about Function Components and Hooks
+- Share data using React Context
+
+### Organize Sidebar of the Wiki #252
+
+I organized the sidebar: I placed the Customer Questions and Scenarios & Mockups into Project Requirements. Also, I created a Design subtitle.
+
+### Attend [Frontend Meeting #1 Notes- 25.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021)
+
+I attended [Frontend Meeting #1 Notes- 25.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021).
+
+### Writing frontend meeting notes 1 #277
+
+I wrote frontend meeting note 1. I added it to wiki sidebar. It is accessible from [here](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021).
+
+### Initializing the repo and project #259
+
+I created a react app called 'app'. I initialized the react app with necessary libraries with help of node package manager. I pushed the react app to /project/frontend/app. 
+
+## Week 3 - 26.10.2021 / 02.10.2021
+
+---
+
+### Attend [Meeting #21 Notes - 26.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2321-Notes---26.10.2021)
+
+I attended [Meeting #21 Notes - 26.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2321-Notes---26.10.2021).
+
+### Connecting the repo to Heroku #260
+
+I tried to connect the repo to Heroku but because the repo is a team repo it needs permission to do that. Then, I talked with advisor and learned that Heroku is not allowed. We talked in group meetings and decided to use Amazon for hosting domain and hosting services. New issue: [#296](https://github.com/bounswe/2021SpringGroup5/issues/296)
+
+### Update Class Diagram #267
+
+- I updated Class Diagram according to team meeting
+- I deleted Admin part
+- I changed EventPost functions
+- I changed Filter functions
+- I removed Admin and added PostCreator for the role of the admin for the event he/she created.
+- I added DeleteComment feature to user.
+- Class Diagram can be found on: [link](https://www.notion.so/2457e3af579f41799175d7e44401d0e4)
+
+### Update Requirements #268
+
+I removed Admin feature from the requirements (instead of admin, post creator will control the event he/she opened).
+
+### Finish to learn React #261
+
+I used official documentation to learn react ([https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)). The things I learned are:
+
+1. Render Props
+2. Components and Props
+3. State and Lifecycle
+4. Handling Events
+5. Code-Splitting
+6. Context
+7. Error Boundaries
+8. Forwarding Refs
+9. Fragments
+10. Higher-Order Components
+
+### Attend [Frontend Meeting #2 Notes- 30.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021)
+
+I attended [Frontend Meeting #2 Notes- 30.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021).
+
+## Week 4 - 02.10.2021 / 09.10.2021
+
+---
+
+### Attend [Meeting #22 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021)
+
+I attended [Meeting #22 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021).
+
+### Implement Header and Drawer of the frontend #279
+
+I created a branch called ['header-and-drawer'](https://github.com/bounswe/2021SpringGroup5/tree/header-and-drawer) I implemented header and drawer. I used material-ui for UI. I designed it according to theme color. Header contains project name, and drawer contains routings for the project. I created a pull request to merge it with main branch. Pull request can be found in [here.](https://github.com/bounswe/2021SpringGroup5/pull/282)
+
+- Header contains two components which are Logo and menu button.
+- Drawer contains four buttons and functionality to open and close. The four buttons functionalities are routing between the pages.
+
+### Attend [Frontend Meeting #3 Notes- 06.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021)
+
+I attended [Frontend Meeting #3 Notes- 06.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021).
+
+### Writing frontend meeting notes 3 #278
+
+I wrote frontend meeting note 3. It can be accessible from [here](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021). I added it to wiki sidebar.
+
+### Decide to theme color of the web app #280
+
+- I decided to theme color of the web app. It will be used as a primary and secondary color of the web app
+- [https://coolors.co/palettes/trending](https://coolors.co/palettes/trending) I used this website to decide.
+
+I searched for the theme color. Then, I decided to use a color palette which compatible with Material-ui. Therefore, I decided to use these colors:
+
+palette.success.light #4caf50, palette.success.main #2e7d32, palette.success.dark #1b5e20
+
+### Construct router of the web app #281
+
+I searched and used 'react-router-dom' library. I construct the mechanism in the App.js file. The other team members can use the same structure for routing.
+
+### Learn Material-ui #294
+
+I learned the components of Material-ui, there are a lot of different components and we can use them in our project to develop an interface which looks better and more professional. I learned design paradigms of Material-ui which are where to put components how to decide to color and etc. I learned how to construct responsive layout with Material-ui, that is changing position of the components according to different window size.
+
+### Learn Bootstrap 5 #295
+
+I learned the components of Bootstrap 5, there are a lot of different components but they are not compatible with React so we will not use it in our project. I learned how to construct responsive layout with Bootstrap 5 and it is easier than Material-ui so I will use Bootstrap 5 to construct responsive layouts.
+
+## Week 5 - 09.10.2021 / 16.10.2021
+
+---
+
+### Attend [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021)
+
+I attended [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021).
+
+### Connecting repo to Amazon #296
+
+I build the react code, and deploy it to Amazon Amplify. Also, I opened an Amazon account to be able to deploy.
+
+### Implement Search screen of the frontend #297
+
+I firstly searched how to manipulate states in React. I read a couple of reading on Stackoverflow. After, understanding I created states and props of the search screen. I searched for layout of search screen and as a result I designed to use the desing I used in the mockups. The pull request can be found in [here.](https://github.com/bounswe/2021SpringGroup5/pull/293)
+
+I created 3 different components for search screen:
+
+- CustomCard (which includes information of events)
+- Searchbar (which includes functionality to search among events)
+- Notification (notify the user about success/error status of the join request)
+
+### Preparing presentation for milestone 1 (customer presentation) #321
+
+I communicated with other team members and the everything is ready to create a proper scenario. I prepared the scenario. It consist of four parts:
+
+- Information about application
+- Registration
+- Login
+- Searching 'basketball' in the search page and join to an event
+
+I also prepared an outline.
+
+### Review pull requests: Feature/register, Feature/forgot password, Feature/login #323
+
+I reviewed pull requests: Feature/register #311, Feature/forgot password #306, Feature/login #304. All of them were exactly like how should be. I merged the branches one by one to master branch.
+
+## Week 6 - 16.10.2021 / 23.10.2021
+
+---
+
+### Attend [Customer Milestone Meeting #1 Notes - 16.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021)
+
+I attended [Customer Milestone Meeting #1 Notes - 16.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021).
+
+### Watch and review other groups presentations #324
+
+I watched and reviewed groups 2, 9, 11. I submitted my review to Moodle.
+
+### Write individual milestone report #322
+
+I wrote individual milestone report.
+
+
+
+
+
+
+
+
+
+
+
+
+-----------------------------------------------
+-----------------------------------------------
+-----------------------------------------------
+
+
+
 <details>
 <summary><b>Week 1 (22.03.2021 - 28.03.2021)</b></summary>
 
