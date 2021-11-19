@@ -96,7 +96,7 @@
    Duration:3,5 hours<br>
    Type of work: Development, documentation<br>
 
-4. Task: I updated the create event sequence diagram and it can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/328)
+4. Task: I updated the create event sequence diagram and it can be found in this [issue](https://github.com/bounswe/2021SpringGroup5/issues/328)<br>
    Duration: 5 mins<br>
    Type of work: Documentation<br>
 
