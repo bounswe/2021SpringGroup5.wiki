@@ -37,6 +37,7 @@
 - [Backend Meeting #1 Notes - 21.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Backend-Meeting-%231-Notes-21.10.2021)
 - [Backend Meeting #2 Notes- 28.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Backend-Meeting-%232-Notes-28.10.2021)
 - [Backend Meeting #3 Notes- 31.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Backend-Meeting-%233--Notes-31.10.2021)
+- [Android Meeting #1 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%231)
 - [Meeting #22 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021)
 - [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021)
 - [Customer Milestone Meeting #1 Notes - 16.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021)
