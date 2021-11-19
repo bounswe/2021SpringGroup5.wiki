@@ -92,7 +92,7 @@
    Duration: 40 mins<br>
    Type of work: Design<br>
 
-3. Task:  I wrote jsons for login, logout, registration. The issue is [here]([here](https://github.com/bounswe/2021SpringGroup5/issues/262))<br>
+3. Task:  I wrote jsons for login, logout, registration. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/262)<br>
    Duration:3,5 hours<br>
    Type of work: Development, documentation<br>
 
