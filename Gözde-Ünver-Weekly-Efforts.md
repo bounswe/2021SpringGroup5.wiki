@@ -83,6 +83,7 @@
 
 <details>
 <summary>Weekly effort (26.10.2021-02.11.2021)</summary>
+
 1. Task: We had a backend meeting and I took the notes. The issue about the meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup5/issues/256)<br>
    Duration: 3,5 hours<br>
    Type of work: Meeting, documentation<br>
@@ -98,6 +99,7 @@
 
 <details>
 <summary>Weekly effort (19.10.2021-26.10.2021)</summary>
+
 1. Task: I created a branch called "gozdeBackend" and created an initial structure for Equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/250) I created Sport, Post, EquipmentPost and Comment models, their serializers and EquipmentPostApi and CommentPostApi which have get, post, put and delete methods using mixins from rest framework. I modified settings.py so that the application key is hidden and the database is postgresql. The pull request is [here](https://github.com/bounswe/2021SpringGroup5/tree/gozdeBackend)<br>
    Duration: 3 hours<br>
    Type of work: Development<br>
@@ -109,11 +111,16 @@
 
 <details>
 <summary>Weekly effort (12.10.2021-19.10.2021)</summary>
+
 1. Task: I studied django and activity stream structure. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/242)<br>
    Duration: 7 hours<br>
    Type of work: Study<br>
 
-2. Task: I wrote the reasons why we changed some of the requirements in the [wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project) and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/245)<br>
+2. Task: We had a team meeting and I also reviewed the requirements to update them. Salih took the notes of the modifications. The issue can be found [here](https://github.com/bounswe/2021SpringGroup5/issues/234)<br>
+   Duration: 1 hour<br>
+   Type of work: Review<br>
+
+3. Task: I wrote the reasons why we changed some of the requirements in the [wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project) and issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/245)<br>
    Duration:30 mins<br>
    Type of work: Documentation<br>
 </details>
