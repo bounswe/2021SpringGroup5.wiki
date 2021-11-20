@@ -119,6 +119,7 @@ I was at abroad so I could not do anything.
 
 <details>
 <summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
+
 * Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
@@ -126,8 +127,8 @@ I was at abroad so I could not do anything.
 * Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
+  
 </details>
-
 # 352
 
 ## Assignment 1 (22.03.2021 - 28.03.2021)
