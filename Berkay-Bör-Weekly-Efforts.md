@@ -10,6 +10,10 @@
    Duration: 4 hours<br>
    Type of work: Meeting<br>
 
+3. Task: I updated the RAM page and wrote executive summary part for the group milestone 1 report.<br>
+   Duration: 2 hours<br>
+   Type of work: Documentation<br>
+
 ## (08.11.2021 - 14.11.2021)
 
 1. Task: We had a team meeting on the LAB session. We discussed requirements and we divided jobs for milestone 1. I took the meeting notes, they are [here](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021).<br>
