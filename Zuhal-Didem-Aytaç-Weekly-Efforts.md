@@ -3,7 +3,7 @@
 <details>
 <summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
 
-* Task: Taking First Customer Meeting Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/312) [Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
+* Task: Taking First Customer Meeting Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/312) [Wiki-page](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
   Duration: 1 hour <br/>
   Type of work: Documentation <br/> 
 
@@ -30,19 +30,19 @@
   Duration: 1 hour <br/>
   Type of work: Design <br/> 
 
-* Task: Implementing Login Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/286) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/304) <br/>
+* Task: Implementing Login Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/286) [pull-request](https://github.com/bounswe/2021SpringGroup5/pull/304) <br/>
   Duration: 6 hours <br/>
   Type of work: Development <br/> 
 
-* Task: Implementing Forgot Password Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/305) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/306) <br/>
+* Task: Implementing Forgot Password Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/305) [pull-request](https://github.com/bounswe/2021SpringGroup5/pull/306) <br/>
   Duration: 2 hours <br/>
   Type of work: Development <br/> 
 
-* Task: Implementing Register Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/307) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/311) <br/>
+* Task: Implementing Register Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/307) [pull-request](https://github.com/bounswe/2021SpringGroup5/pull/311) <br/>
   Duration: 4 hours <br/>
   Type of work: Development <br/> 
 
-* Task: Reviewing Search Page Pull Request [issue](https://github.com/bounswe/2021SpringGroup5/issues/298) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/293) <br/>
+* Task: Reviewing Search Page Pull Request [issue](https://github.com/bounswe/2021SpringGroup5/issues/298) [pull-request](https://github.com/bounswe/2021SpringGroup5/pull/293) <br/>
   Duration: 4 hours <br/>
   Type of work: Development <br/> 
 
@@ -82,11 +82,11 @@
   Duration: 3 hours <br/>
   Type of work: Documentation <br/> 
 
-* Task: Updating Frontend Meeting #2 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/257) <br/>
+* Task: Updating Frontend Meeting #2 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/257) [Wiki-page](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021)<br/>
   Duration: 30 minutes <br/>
   Type of work: Documentation <br/> 
 
-* Task: Updating Mockups [issue](https://github.com/bounswe/2021SpringGroup5/issues/258) <br/>
+* Task: Updating Mockups [issue](https://github.com/bounswe/2021SpringGroup5/issues/258) [Wiki-page](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)<br/>
   Duration: 30 minutes <br/>
   Type of work: Documentation <br/> 
 
