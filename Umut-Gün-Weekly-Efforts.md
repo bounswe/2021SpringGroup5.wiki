@@ -64,7 +64,7 @@ I was at abroad so I could not do anything.
   Duration: 2 hours <br/>
   Type of work: Learning <br/>
 
-* Task: Researching Template [issue](https://github.com/bounswe/2021SpringGroup5/issues/339) <br/><br/>
+* Task: Researching Template [issue](https://github.com/bounswe/2021SpringGroup5/issues/339) <br/>
   Duration: 1 hours <br/>
   Type of work: Research <br/> 
 
@@ -119,12 +119,13 @@ I was at abroad so I could not do anything.
 
 <details>
 <summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
- * Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
- Duration: 1 hour <br/>
- Type of work: Meeting <br/>
- * Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
- Duration: 1 hour <br/>
- Type of work: Meeting <br/>
+* Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
 </details>
 
 # 352
