@@ -1,6 +1,129 @@
 # 451
 
+<details>
+<summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
 
+* Task: [Customer Milestone Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Giving Feedback Other Group Presentations [issue](https://github.com/bounswe/2021SpringGroup5/issues/337) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Documenting Personal Summary of Work Done for M1 [issue](https://github.com/bounswe/2021SpringGroup5/issues/340) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Preparing Individual Milestone Report [issue](https://github.com/bounswe/2021SpringGroup5/issues/343) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Updating Project Plan for M1 [issue](https://github.com/bounswe/2021SpringGroup5/issues/341) <br/>
+  Duration: 1 hour 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Preparing and Uploading Group M1 [issue](https://github.com/bounswe/2021SpringGroup5/issues/342) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+
+
+</details>
+
+
+<details>
+<summary>Weekly Effort (09.11.2021-15.11.2021)</summary>
+
+I was at abroad so I could not do anything.
+
+
+</details>
+<details>
+<summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
+
+* Task: Checking Activity Stream <br/>
+  Duration: 1 hours <br/>
+  Type of work: Study <br/> 
+
+  * Task: [Meeting #22](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: [Frontend meeting #3](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Meeting <br/>
+
+  * Task: Learning Bootstrap [issue](https://github.com/bounswe/2021SpringGroup5/issues/336) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Learning <br/>
+
+  * Task: Learning Material UI [issue](https://github.com/bounswe/2021SpringGroup5/issues/338) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Learning <br/>
+
+* Task: Researching Template [issue](https://github.com/bounswe/2021SpringGroup5/issues/339) <br/><br/>
+  Duration: 1 hours <br/>
+  Type of work: Research <br/> 
+
+
+</details>
+
+<details>
+<summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
+
+* Task: [Meeting #21](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2321-Notes---26.10.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: Taking Notes Meeting #21 [issue](https://github.com/bounswe/2021SpringGroup5/issues/269) <br/>
+  Duration: 1 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: [Frontend meeting #2](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+  * Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Learning <br/>
+
+</details>
+
+<details>
+<summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
+
+* Task: Updating Project Plan [issue](https://github.com/bounswe/2021SpringGroup5/issues/243) <br/>
+  Duration: 40 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: [Frontend Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Meeting #20](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+ * Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
+ Duration: 2 hours <br/>
+ Type of work: Learning <br/>
+
+ * Task: Check the CMPE352 Project [issue](https://github.com/bounswe/2021SpringGroup5/issues/270) <br/>
+ Duration: 30 minutes <br/>
+ Type of work: Documentation <br/>
+
+</details>
+
+<details>
+<summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
+* Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+* Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+</details>
 
 # 352
 
