@@ -1,4 +1,68 @@
-# (26.04.2021 - 02.05.2021)
+# 451
+
+## (15.11.2021 - 21.11.2021)
+
+1. Task: Kemal and I made the app ready for customer milestone meeting and we practiced the presentation.<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+2. Task: I attended customer milestone meeting and gave feedback to other groups.<br>
+   Duration: 4 hours<br>
+   Type of work: Meeting<br>
+
+## (08.11.2021 - 14.11.2021)
+
+1. Task: We had a team meeting on the LAB session. We discussed requirements and we divided jobs for milestone 1. I took the meeting notes, they are [here](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021).<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I extended sign in flows with adding a few pages, such as verification code page, favorite sport page and username enter page.<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+## (01.11.2021 - 07.11.2021)
+
+1. Task: We had a team meeting on the LAB session. We discussed questions from the backend meeting and frontend meeting results with the whole group.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: Kemal and I had an Android meeting. We discussed how we should proceed with the development and divided jobs among us. Meeting notes are [here](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%231---06.11.2021).
+   Duration: 1.5 hours<br>
+   Type of work: Meeting<br>
+
+## (25.10.2021 - 31.10.2021)
+
+1. Task: We had a team meeting on the LAB session. We discussed activity stream, sequence diagrams and requirements.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: Kemal and I started developing the app on "android" branch. Issue: [#276](https://github.com/bounswe/2021SpringGroup5/issues/276)<br>
+   Duration: 3 hours<br>
+   Type of work: Development<br>
+
+## (18.10.2021 - 24.10.2021)
+
+1. Task: We had a team meeting on the LAB session. We discussed using Flutter for Android, activity stream and its uses.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+1. Task: I continued to study Flutter and Dart language. Issue: [#273](https://github.com/bounswe/2021SpringGroup5/issues/273)<br>
+   Duration: 10 hours<br>
+   Type of work: Study<br>
+
+## (11.10.2021 - 17.10.2021)
+
+1. Task: I studied Flutter and Dart language. Issue: [#273](https://github.com/bounswe/2021SpringGroup5/issues/273)<br>
+   Duration: 8 hours<br>
+   Type of work: Study<br>
+
+2. Task: We had a team meeting and we reviewed the requirements to update them.<br>
+   Duration: 1 hour<br>
+   Type of work: Review<br>
+
+# 352
+
+## (26.04.2021 - 02.05.2021)
 1. Task: Created the first draft of use case diagram with Mehmet Fatih Aksoy and Salih Bedirhan Eker.<br/>
    Duration: 2 hours<br/>
    Type of work: Documentation<br/>
@@ -11,7 +75,7 @@
    Duration: 2.5 hours<br>
    Type of work: Documentation<br>
 
-# (19.04.2021 - 25.04.2021)
+## (19.04.2021 - 25.04.2021)
 1. Task: Team meeting to share tasks. We started a sketch of class digram.<br/>
    Duration: 2 hours<br/>
    Type of work: Team meeting, task sharing<br/>
@@ -19,7 +83,7 @@
    Duration: 15 minutes<br/>
    Type of work: Documentation<br/>
 
-# (09.04.2021 - 18.04.2021)
+## (09.04.2021 - 18.04.2021)
 1. Task: Team meeting about scenarios and mock-ups <br/>
    Duration: 2 hours<br/>
    Type of work: Team meeting<br/>
@@ -32,7 +96,7 @@
    Duration: 1 hour <br>
    Type of work: Scenario creation, documentation, meeting <br>
 
-# (29.03.2021 - 08.04.2021)
+## (29.03.2021 - 08.04.2021)
 
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
@@ -50,7 +114,7 @@
    Duration: 10 minutes<br/>
    Type of work: Editing<br/>
 
-# (22.03.2021 - 28.03.2021)
+## (22.03.2021 - 28.03.2021)
 
 1. Task: First team meeting<br/>
    Duration: 1 hour<br/>
