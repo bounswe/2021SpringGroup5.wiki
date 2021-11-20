@@ -1,10 +1,52 @@
 # 451
+
+<details>
+<summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
+
+* Task: Taking First Customer Meeting Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/312) [Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Documenting Personal Summary of Work Done for M1 [issue](https://github.com/bounswe/2021SpringGroup5/issues/313) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Preparing Individual Milestone Report [issue](https://github.com/bounswe/2021SpringGroup5/issues/314) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Documenting Requirements Adressed for M1 [issue](https://github.com/bounswe/2021SpringGroup5/issues/320) <br/>
+  Duration: 20 minutes <br/>
+  Type of work: Documentation <br/> 
+
+
+</details>
+
+
 <details>
 <summary>Weekly Effort (09.11.2021-15.11.2021)</summary>
 
 * Task: Creating Logo Alternatives [issue](https://github.com/bounswe/2021SpringGroup5/issues/291) <br/>
   Duration: 1 hour <br/>
   Type of work: Design <br/> 
+
+* Task: Implementing Login Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/286) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/304) <br/>
+  Duration: 6 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Implementing Forgot Password Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/305) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/306) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Implementing Register Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/307) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/311) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Reviewing Search Page Pull Request [issue](https://github.com/bounswe/2021SpringGroup5/issues/298) [pull request](https://github.com/bounswe/2021SpringGroup5/pull/293) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Development <br/> 
+
+
 
 </details>
 <details>
