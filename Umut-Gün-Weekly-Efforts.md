@@ -129,6 +129,8 @@ I was at abroad so I could not do anything.
   Type of work: Meeting <br/>
   
 </details>
+
+
 # 352
 
 ## Assignment 1 (22.03.2021 - 28.03.2021)
