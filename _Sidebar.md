@@ -18,7 +18,7 @@
 ### 💻 Project
 -  [Project Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Project-Requirements)
 -  [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/RAM.pdf)
--  [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/Project-Plan-451.png)
+-  [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
 -  [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
 
 ### Design
