@@ -39,6 +39,8 @@ I was at abroad so I could not do anything.
 
 
 </details>
+
+
 <details>
 <summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
 
@@ -46,7 +48,7 @@ I was at abroad so I could not do anything.
   Duration: 1 hours <br/>
   Type of work: Study <br/> 
 
-  * Task: [Meeting #22](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021) <br/>
+* Task: [Meeting #22](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021) <br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
 
@@ -54,11 +56,11 @@ I was at abroad so I could not do anything.
   Duration: 30 minutes <br/>
   Type of work: Meeting <br/>
 
-  * Task: Learning Bootstrap [issue](https://github.com/bounswe/2021SpringGroup5/issues/336) <br/>
+* Task: Learning Bootstrap [issue](https://github.com/bounswe/2021SpringGroup5/issues/336) <br/>
   Duration: 1 hour <br/>
   Type of work: Learning <br/>
 
-  * Task: Learning Material UI [issue](https://github.com/bounswe/2021SpringGroup5/issues/338) <br/>
+* Task: Learning Material UI [issue](https://github.com/bounswe/2021SpringGroup5/issues/338) <br/>
   Duration: 2 hours <br/>
   Type of work: Learning <br/>
 
@@ -84,7 +86,7 @@ I was at abroad so I could not do anything.
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
 
-  * Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
+* Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
   Duration: 3 hours <br/>
   Type of work: Learning <br/>
 
@@ -117,12 +119,12 @@ I was at abroad so I could not do anything.
 
 <details>
 <summary>Weekly Effort (12.10.2021-19.10.2021)</summary>
-* Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
-  Duration: 1 hour <br/>
-  Type of work: Meeting <br/>
-* Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
-  Duration: 1 hour <br/>
-  Type of work: Meeting <br/>
+ * Task: [Meeting #18](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021) <br/>
+ Duration: 1 hour <br/>
+ Type of work: Meeting <br/>
+ * Task: [Meeting #19](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021) <br/>
+ Duration: 1 hour <br/>
+ Type of work: Meeting <br/>
 </details>
 
 # 352
