@@ -128,6 +128,7 @@ Type of work: Communicate<br>
 <details>
  <summary>Week 6 (16.11.2021-23.11.2021)</summary>
 </details>
+
 # 352
 <details>
  <summary>Week 1 (22.03.2021 - 28.03.2021)</summary>
