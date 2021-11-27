@@ -1,4 +1,11 @@
 # 451
+<details>
+<summary>Weekly effort (23.11.2021-30.11.2021)</summary>
+1. Task: I made another push to modifications_after_milestone_1 branch because methods in the post/views.py had login_required decorator and it was redirecting the request to a non existing url so I added LOGIN_URL and LOGIN_REDIRECT_URL variables so now it is redirected to the login_user function in the register/views.py and it does it by sending a get request. So I added get method to that login function and it only returns an error message saying you need to login first. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/350)<br>
+   Duration:30 mins<br>
+   Type of work: Development<br>
+
+</details>
 
 <details>
 <summary>Weekly effort (16.11.2021-23.11.2021)</summary>
