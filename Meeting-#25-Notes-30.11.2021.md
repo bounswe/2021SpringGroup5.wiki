@@ -16,7 +16,7 @@ Title: Meeting #25 Notes 30.11.2021
 * Salih Bedirhan Eker
 
 ##  Meeting Objectives & Agenda
-* We gathered to talk about activity stream, sequence diagrams and requirements.
+* We gathered to talk about especially on how to develop geo-location functionality and search/filter tabs.
 
 ## Meeting Notes & Discussions
 
