@@ -31,7 +31,7 @@ Title: Meeting #25 Notes 30.11.2021
 ## Action Items
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
-|Mehmet Fatih Aksoy   |Amazon |28.10.2021 |
+|Mehmet Fatih Aksoy   |Uploading images to amazon functionality and wiki-data |06.12.2021 |
 |Frontend Team   |Connecting to the backend. |06.12.2011 |
 |Backend Team   |Will create database for the x-y coordinates of areas.  |06.12.2011 |
 |Mobile Team   |Connecting to the backend and prepare map functionality.|06.12.2011 |
