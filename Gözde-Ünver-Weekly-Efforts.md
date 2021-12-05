@@ -1,4 +1,23 @@
 # 451
+
+<details>
+<summary>Weekly effort (07.12.2021-14.12.2021)</summary>
+
+1. Task: I modified create change get detail post methods and event and equipment models so that now they store longitude and latitude values. I updated create change get detail post methods so that they work fine with the json convention that we decided. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/350)<br>
+   Duration: 3 hours<br>
+   Type: Development<br>
+
+</details>
+
+<details>
+<summary>Weekly effort (30.11.2021-07.12.2021)</summary>
+
+1. Task: I implemented get event and equipment post details functions. The issue and the related information is [here](https://github.com/bounswe/2021SpringGroup5/issues/357)<br>
+   Duration: 3 hours<br>
+   Type of work: Development<br>
+
+</details>
+
 <details>
 <summary>Weekly effort (23.11.2021-30.11.2021)</summary>
 
