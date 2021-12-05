@@ -7,6 +7,9 @@
    Duration: 3 hours<br>
    Type: Development<br>
 
+2. Task: I deployed my branch longitude_latitude_post_updates to AWS to check if everything works fine and also to provide frontend and android to send http requests to check whether everything works fine. I came across db problems but eventually I solved it by erasing data/ folder and postgres image and then rebuilt the image. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/360)<br>
+   Duration: 2 hours<br>
+   Type of work: Deployment<br>
 </details>
 
 <details>
