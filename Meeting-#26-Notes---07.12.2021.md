@@ -41,6 +41,6 @@
 ## Action Items
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
-|<responsible_name_1> |<action_detail_1> |<due_date_hour_min> |
-|<responsible_name_2> |<action_detail_2> |<due_date_hour_min> |
+|Everybody| Completing tasks required for CM2 |11.12.2021 |
+|Everybody| Attending Alignment Meeting|12.12.2021 |
 
