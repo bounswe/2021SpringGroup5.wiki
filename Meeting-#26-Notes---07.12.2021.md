@@ -14,11 +14,6 @@
 * Kemal Cagin Sertkaya
 * Gozde Unver
 
-##  Meeting Objectives & Agenda
-*  Connection of Backend to Frontend&Android
-*  Search by Geolocation Alignment
-*  
-
 ## Meeting Notes & Discussions
 
 * Search by Geolocation Alignment
