@@ -3,6 +3,7 @@
 * Time: 15.00
 * Platform: Zoom
 * Note-taker: Zuhal Didem Aytac
+
 ### Attendees
 * Muhammed Furkan Atasoy
 * Zuhal Didem Aytac
@@ -35,6 +36,11 @@
    * Umut - Gözde (Events)
    * Didem - Mehmet Fatih (Auth)
    * Furkan - Salih (Search&Filter)
+
+* We talked with the TA about the contents of and the requirements for next week's milestone assignment. He pointed 3 points:
+   * Activity Streams
+   * Geolocation
+   * Wikidata
    
 
 ## Action Items
