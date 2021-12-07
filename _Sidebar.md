@@ -43,6 +43,7 @@
 - [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021)
 - [Meeting #24 Notes - 23.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2324-Notes-23.11.2021)
 - [Meeting #25 Notes - 30.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2325-Notes-30.11.2021)
+- [Meeting #26 Notes - 07.12.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2326-Notes---07.12.2021)
 - [Customer Milestone Meeting #1 Notes - 16.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021)
 
 ### 📔 352 Meeting Notes
