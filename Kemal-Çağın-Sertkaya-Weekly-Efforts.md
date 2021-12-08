@@ -174,9 +174,9 @@
   Type of Work: Documentation
 </details>
 
-<details>
+
 <summary>Weekly Effort 3 (12.04.2021-19.04.2021)</summary>
-<details>
+
 * Task: Team meeting about scenarios and mockups.
 
   Duration: 2 hours
