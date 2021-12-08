@@ -133,8 +133,8 @@
   Type of work: Discussion and review of completed tasks
 <details>
 
-<details>
 <summary>Weekly Effort 2 (29.03.2021-05.03.2021)</summary>
+<details>
 * Task: Team meeting for choosing the project
 
   Duration: 60 min
@@ -166,8 +166,8 @@
   Type of Work: Documentation
 <details>
 
-<details>
 <summary>Weekly Effort 3 (12.04.2021-19.04.2021)</summary>
+<details>
 * Task: Team meeting about scenarios and mockups.
 
   Duration: 2 hours
