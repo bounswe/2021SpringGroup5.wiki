@@ -24,6 +24,10 @@
   Duration: 1 hour <br/>
   Type of work: Documentation <br/> 
 
+* Task: I attended to the meeting #24 [Meeting #24 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2324-Notes-23.11.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
 * Task: I gave feedback about other groups' customer demos. <br/>
   Duration: 45 minutes <br/>
   Type of work: Documentation <br/> 
@@ -48,6 +52,10 @@
 * Task: I created android branch [issue](https://github.com/bounswe/2021SpringGroup5/issues/302) <br/>
   Duration: 1 hours <br/>
   Type of work: Documentation <br/> 
+
+* Task: I attended to the meeting #23 [Meeting #23 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
 
 * Task: I prepared login-signup pages [issue](https://github.com/bounswe/2021SpringGroup5/issues/302) <br/>
   Duration: 2 hours <br/>
@@ -77,10 +85,6 @@
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
 
-* Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
-  Duration: 3 hours <br/>
-  Type of work: Learning <br/>
-
 </details>
 
 <details>
@@ -94,8 +98,9 @@
   Duration: 1 hour <br/>
   Type of work: Meeting <br/>
 
-* Task: [Meeting #20](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021) <br/>
-  Dura
+* Task: I attended [Meeting #20](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
 </details>
   
 # Weekly Efforts 351
