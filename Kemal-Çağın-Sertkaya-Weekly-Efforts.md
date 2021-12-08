@@ -101,7 +101,8 @@
 </details>
 
 
-## Week 1 (22.03.2021 - 28.03.2021)
+<details>
+<summary>Weekly Effort 3 (22.03.2021-28.03.2021)</summary>
 * Task: First team meeting
 
   Duration: 1 hour
@@ -131,10 +132,10 @@
   Duration: 30 min
 
   Type of work: Discussion and review of completed tasks
+<details>
 
-## Week 2 (29.03.2021 - 05.03.2021)
-
-
+<details>
+<summary>Weekly Effort 3 (29.03.2021-05.03.2021)</summary>
 * Task: Team meeting for choosing the project
 
   Duration: 60 min
@@ -164,9 +165,10 @@
   Duration: 10 min
 
   Type of Work: Documentation
+<details>
 
-## Week 3 (12.04.2021 - 19.04.2021)
-
+<details>
+<summary>Weekly Effort 3 (12.04.2021-19.04.2021)</summary>
 * Task: Team meeting about scenarios and mockups.
 
   Duration: 2 hours
@@ -190,3 +192,4 @@
   Duration: 1 hour
 
   Type of work: Meeting 
+<details>
