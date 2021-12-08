@@ -1,3 +1,106 @@
+# Weekly Efforts 451
+
+<details>
+<summary>Weekly Effort (23.11.2021-1.11.2021)</summary>
+
+* Task: I attended to the meeting #25 <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: I wrote down meeting notes #25 [Meeting #25 Notes](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2325-Notes-30.11.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I searched for how to do Google Maps functionality. <br/>
+  Duration: 3 hours <br/>
+  Type of work: Search <br/> 
+
+</details>
+
+<details>
+<summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
+
+* Task: [Customer Milestone Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I gave feedback about other groups' customer demos. <br/>
+  Duration: 45 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I wrote my personal efforts to the group milestone report <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I prepared my Individual Milestone Report [issue](https://github.com/bounswe/2021SpringGroup5/issues/332) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I attended to Android team meeting [Android Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%231---06.11.2021) <br/>
+  Duration: 1 hour 30 minutes <br/>
+  Type of work: Meeting <br/> 
+
+</details>
+
+<details>
+<summary>Weekly Effort (09.11.2021-15.11.2021)</summary>
+
+* Task: I created android branch [issue](https://github.com/bounswe/2021SpringGroup5/issues/302) <br/>
+  Duration: 1 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I prepared login-signup pages [issue](https://github.com/bounswe/2021SpringGroup5/issues/302) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Documentation <br/> 
+
+</details>
+
+
+<details>
+<summary>Weekly Effort (02.11.2021-08.11.2021)</summary>
+
+* Task: I started Android development [issue](https://github.com/bounswe/2021SpringGroup5/issues/276) <br/>
+  Duration: 1 hours <br/>
+  Type of work: Study <br/> 
+
+* Task: I attended [Meeting #22](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+
+</details>
+
+<details>
+<summary>Weekly Effort (26.10.2021-02.11.2021)</summary>
+
+* Task: I attended [Meeting #21](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2321-Notes---26.10.2021) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: Learning React [issue](https://github.com/bounswe/2021SpringGroup5/issues/271) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Learning <br/>
+
+</details>
+
+<details>
+<summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
+
+* Task: Updating Project Plan [issue](https://github.com/bounswe/2021SpringGroup5/issues/243) <br/>
+  Duration: 40 minutes <br/>
+  Type of work: Documentation <br/>
+
+* Task: [Frontend Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Meeting #20](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021) <br/>
+  Dura
+</details>
+  
+</details>
+
+
 ## Week 1 (22.03.2021 - 28.03.2021)
 * Task: First team meeting
 
