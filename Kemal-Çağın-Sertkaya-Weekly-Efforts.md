@@ -99,10 +99,10 @@
 </details>
   
 </details>
-
+# Weekly Efforts 351
 
 <details>
-<summary>Weekly Effort 3 (22.03.2021-28.03.2021)</summary>
+<summary>Weekly Effort 1 (22.03.2021-28.03.2021)</summary>
 * Task: First team meeting
 
   Duration: 1 hour
@@ -135,7 +135,7 @@
 <details>
 
 <details>
-<summary>Weekly Effort 3 (29.03.2021-05.03.2021)</summary>
+<summary>Weekly Effort 2 (29.03.2021-05.03.2021)</summary>
 * Task: Team meeting for choosing the project
 
   Duration: 60 min
