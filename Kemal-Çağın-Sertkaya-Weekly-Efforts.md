@@ -32,6 +32,10 @@
   Duration: 45 minutes <br/>
   Type of work: Documentation <br/> 
 
+* Task: I gave a presentation about android app on zoom. <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Presentation <br/> 
+
 * Task: I wrote my personal efforts to the group milestone report <br/>
   Duration: 30 minutes <br/>
   Type of work: Documentation <br/> 
@@ -42,7 +46,12 @@
 
 * Task: I attended to Android team meeting [Android Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%231---06.11.2021) <br/>
   Duration: 1 hour 30 minutes <br/>
-  Type of work: Meeting <br/> 
+  Type of work: Meeting <br/>
+ 
+* Task: I created a pull request for android [issue](https://github.com/bounswe/2021SpringGroup5/issues/335) <br/>
+  Duration: 1 hour 30 minutes <br/>
+  Type of work: <br/> 
+
 
 </details>
 
@@ -90,13 +99,7 @@
 <details>
 <summary>Weekly Effort (19.10.2021-26.10.2021)</summary>
 
-* Task: Updating Project Plan [issue](https://github.com/bounswe/2021SpringGroup5/issues/243) <br/>
-  Duration: 40 minutes <br/>
-  Type of work: Documentation <br/>
 
-* Task: [Frontend Meeting #1](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021) <br/>
-  Duration: 1 hour <br/>
-  Type of work: Meeting <br/>
 
 * Task: I attended [Meeting #20](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021) <br/>
   Duration: 2 hours <br/>
