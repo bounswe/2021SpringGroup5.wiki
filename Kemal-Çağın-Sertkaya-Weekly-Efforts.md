@@ -102,6 +102,7 @@
 
 <details>
 <summary>Weekly Effort 1 (22.03.2021-28.03.2021)</summary>
+
 * Task: First team meeting
 
   Duration: 1 hour
