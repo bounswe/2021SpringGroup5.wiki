@@ -98,7 +98,6 @@
   Dura
 </details>
   
-</details>
 # Weekly Efforts 351
 
 <details>
