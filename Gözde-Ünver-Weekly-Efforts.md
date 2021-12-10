@@ -18,6 +18,10 @@
 4. Task: I modified storing the created date time of the posts because it used to store utc values and now it stores utc+3 values. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/377)<br>
    Duration: 30 mins<br>
    Type of work: Development<br>
+
+ 5. Task: I implemented returning inadequate user applications in the get_event_post_details function. Inadequate user means his or her skill level doesn't meet the skill requirement of the event post. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/385)<br>
+   Duration: 15 mins<br>
+   Type of work: Development<br>
 </details>
 
 <details>
