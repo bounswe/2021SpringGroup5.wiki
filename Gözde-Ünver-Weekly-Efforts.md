@@ -22,6 +22,10 @@
  5. Task: I implemented returning inadequate user applications in the get_event_post_details function. Inadequate user means his or her skill level doesn't meet the skill requirement of the event post. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/385)<br>
    Duration: 15 mins<br>
    Type of work: Development<br>
+
+6. Task: I updated Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
+   Duration: 5 mins<br>
+   Type of work: Review<br>
 </details>
 
 <details>
