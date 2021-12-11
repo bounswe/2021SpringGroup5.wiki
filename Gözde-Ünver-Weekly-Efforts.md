@@ -26,6 +26,18 @@
 6. Task: I updated Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
    Duration: 5 mins<br>
    Type of work: Review<br>
+
+7. Task: I reviewed Mehmet Fatih's login-registration updates. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394)<br>
+   Duration:15 mins<br>
+   Type of work: Review<br>
+
+8. Task: I reviewed Mehmet Fatih's image path field update. He added Amazon url directly to the URL field of the models. Issue is [here](https://github.com/bounswe/2021SpringGroup5/pull/387)<br>
+   Duration:5 mins<br>
+   Type of work: Review<br>
+
+9. Task: I deleted image path fields from event and equipment post models because frontend can directly send requests to Amazon to retrieve the images. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/395)<br>
+   Duration: 15 mins<br>
+   Type of work: Development<br>
 </details>
 
 <details>
