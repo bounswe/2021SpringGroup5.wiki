@@ -38,6 +38,15 @@
 9. Task: I deleted image path fields from event and equipment post models because frontend can directly send requests to Amazon to retrieve the images. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/395)<br>
    Duration: 15 mins<br>
    Type of work: Development<br>
+
+10. Task: I attended the group meeting we had before milestone 2.<br>
+   Duration 2 hours<br>
+   Type of work: Meeting<br>
+
+11. Task: I and Salih deployed our current master branch to Amazon because in my [PR](https://github.com/bounswe/2021SpringGroup5/issues/360) I added CORS library to the settings so that frontend and mobile can send requests to backend.<br>
+   Duration: 1 hour<br>
+   Type of work: Deployment<br>
+
 </details>
 
 <details>
