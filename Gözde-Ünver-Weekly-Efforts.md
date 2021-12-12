@@ -47,6 +47,10 @@
    Duration: 1 hour<br>
    Type of work: Deployment<br>
 
+12. Task: I reviewed Mehmet Fatih's branch and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394). He has errors in his tests so if he updates them he can merge it with master<br>
+   Duration: 15 mins<br>
+   Type of work: Review<br>
+
 </details>
 
 <details>
