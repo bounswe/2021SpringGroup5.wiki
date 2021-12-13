@@ -51,6 +51,10 @@
    Duration: 15 mins<br>
    Type of work: Review<br>
 
+14. Task: I implemented image sent to Amazon S3 bucket for create event and equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/421)<br>
+    Duration: 2 hours<br>
+    Type of work: Development<br>
+
 </details>
 
 <details>
