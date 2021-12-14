@@ -1,6 +1,27 @@
 # 451
 
 <details>
+<summary>Weekly Effort (14.12.2021-20.12.2021)</summary>
+
+* Task: Attending Second Customer Meeting & Giving Feedback to 3 Groups <br/>
+  Duration: 4 hours <br/>
+  Type of work: Coursework <br/> 
+
+</details>
+
+<details>
+<summary>Weekly Effort (07.12.2021-13.12.2021)</summary>
+</details>
+
+<details>
+<summary>Weekly Effort (30.11.2021-06.12.2021)</summary>
+</details>
+
+<details>
+<summary>Weekly Effort (23.11.2021-29.11.2021)</summary>
+</details>
+
+<details>
 <summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
 
 * Task: Taking First Customer Meeting Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/312) [Wiki-page](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021) <br/>
