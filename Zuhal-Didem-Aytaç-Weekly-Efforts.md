@@ -19,11 +19,23 @@
   Duration: 1 hour <br/>
   Type of work: Meeting <br/> 
 
+* Task: Uploading Meeting #26 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/363) [Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2326-Notes---07.12.2021)<br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/> 
+
 
 </details>
 
 <details>
 <summary>Weekly Effort (30.11.2021-06.12.2021)</summary>
+* Task: Attending Frontend Group Meeting<br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/> 
+
+* Task: Uploading Frontend Meeting #4 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/351) [Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%234-Notes-30.11.2021)<br/>
+  Duration: 30 minutes <br/>
+  Type of work: Meeting <br/> 
+
 </details>
 
 <details>
