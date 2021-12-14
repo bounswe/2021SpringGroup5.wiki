@@ -55,7 +55,7 @@
    Duration: 2 hours<br>
    Type of work: Development<br>
 
-15. Task: I reviewed Salih's multiple PR's. Issues are listed here: [issue #447](https://github.com/bounswe/2021SpringGroup5/issues/447), [issue 428](https://github.com/bounswe/2021SpringGroup5/issues/428), [issue 427](https://github.com/bounswe/2021SpringGroup5/issues/427), [issue 426] (https://github.com/bounswe/2021SpringGroup5/issues/426). <br>
+15. Task: I reviewed Salih's multiple PR's. Issues are listed here: [issue 447](https://github.com/bounswe/2021SpringGroup5/issues/447), [issue 428](https://github.com/bounswe/2021SpringGroup5/issues/428), [issue 427](https://github.com/bounswe/2021SpringGroup5/issues/427), [issue 426](https://github.com/bounswe/2021SpringGroup5/issues/426). <br>
    Duration: 1 hour<br>
    Type of work: Review<br>
 
