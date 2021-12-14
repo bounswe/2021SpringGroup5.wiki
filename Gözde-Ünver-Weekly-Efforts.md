@@ -43,7 +43,7 @@
    Duration 2 hours<br>
    Type of work: Meeting<br>
 
-11. Task: I and Salih deployed our current master branch to Amazon because in my [PR](https://github.com/bounswe/2021SpringGroup5/issues/360) I added CORS library to the settings so that frontend and mobile can send requests to backend.<br>
+11. Task: I and Salih deployed our current master branch to Amazon because in my [PR](https://github.com/bounswe/2021SpringGroup5/pull/404) I added CORS library to the settings so that frontend and mobile can send requests to backend.<br>
    Duration: 1 hour<br>
    Type of work: Deployment<br>
 
