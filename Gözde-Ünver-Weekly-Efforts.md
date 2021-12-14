@@ -52,8 +52,16 @@
    Type of work: Review<br>
 
 14. Task: I implemented image sent to Amazon S3 bucket for create event and equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/421)<br>
-    Duration: 2 hours<br>
-    Type of work: Development<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+15. Task: I reviewed Salih's multiple PR's. Issues are listed here: [issue #447](https://github.com/bounswe/2021SpringGroup5/issues/447), [issue 428](https://github.com/bounswe/2021SpringGroup5/issues/428), [issue 427](https://github.com/bounswe/2021SpringGroup5/issues/427), [issue 426] (https://github.com/bounswe/2021SpringGroup5/issues/426). <br>
+   Duration: 1 hour<br>
+   Type of work: Review<br>
+
+16. Task: I reviewed Mehmet Fatih's PR. He added some authentication code that provided frontend to store the authentication of a user when the user logged in and wanted to use the application. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/432). <br>
+   Duration: 30 mins<br>
+   Type of work: Review<br>
 
 </details>
 
