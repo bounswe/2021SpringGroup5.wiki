@@ -19,35 +19,39 @@
    Duration: 30 mins<br>
    Type of work: Development<br>
 
- 5. Task: I implemented returning inadequate user applications in the get_event_post_details function. Inadequate user means his or her skill level doesn't meet the skill requirement of the event post. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/385)<br>
+5. Task: I updated create event post function so that when user wants to create multiple events at a time, multiple events with the sam e information but 1 week apart event dates are created. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/373)<br>
+   Duration: 30 mins<br>
+   Type of work: Development<br>
+
+6. Task: I implemented returning inadequate user applications in the get_event_post_details function. Inadequate user means his or her skill level doesn't meet the skill requirement of the event post. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/385)<br>
    Duration: 15 mins<br>
    Type of work: Development<br>
 
-6. Task: I updated Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
+7. Task: I updated Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
    Duration: 5 mins<br>
    Type of work: Review<br>
 
-7. Task: I reviewed Mehmet Fatih's login-registration updates. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394)<br>
+8. Task: I reviewed Mehmet Fatih's login-registration updates. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394)<br>
    Duration:15 mins<br>
    Type of work: Review<br>
 
-8. Task: I reviewed Mehmet Fatih's image path field update. He added Amazon url directly to the URL field of the models. Issue is [here](https://github.com/bounswe/2021SpringGroup5/pull/387)<br>
+9. Task: I reviewed Mehmet Fatih's image path field update. He added Amazon url directly to the URL field of the models. Issue is [here](https://github.com/bounswe/2021SpringGroup5/pull/387)<br>
    Duration:5 mins<br>
    Type of work: Review<br>
 
-9. Task: I deleted image path fields from event and equipment post models because frontend can directly send requests to Amazon to retrieve the images. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/395)<br>
+10. Task: I deleted image path fields from event and equipment post models because frontend can directly send requests to Amazon to retrieve the images. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/395)<br>
    Duration: 15 mins<br>
    Type of work: Development<br>
 
-10. Task: I attended the group meeting we had before milestone 2.<br>
+11. Task: I attended the group meeting we had before milestone 2.<br>
    Duration 2 hours<br>
    Type of work: Meeting<br>
 
-11. Task: I and Salih deployed our current master branch to Amazon because in my [PR](https://github.com/bounswe/2021SpringGroup5/issues/360) I added CORS library to the settings so that frontend and mobile can send requests to backend.<br>
+12. Task: I and Salih deployed our current master branch to Amazon because in my [PR](https://github.com/bounswe/2021SpringGroup5/issues/360) I added CORS library to the settings so that frontend and mobile can send requests to backend.<br>
    Duration: 1 hour<br>
    Type of work: Deployment<br>
 
-12. Task: I reviewed Mehmet Fatih's branch and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394). He has errors in his tests so if he updates them he can merge it with master<br>
+13. Task: I reviewed Mehmet Fatih's branch and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394). He has errors in his tests so if he updates them he can merge it with master<br>
    Duration: 15 mins<br>
    Type of work: Review<br>
 
