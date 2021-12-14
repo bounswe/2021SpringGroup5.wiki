@@ -11,6 +11,15 @@
 
 <details>
 <summary>Weekly Effort (07.12.2021-13.12.2021)</summary>
+* Task: Attending Group Meeting (12.12.2012)<br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: Attending Group Meeting (13.12.2012)<br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/> 
+
+
 </details>
 
 <details>
