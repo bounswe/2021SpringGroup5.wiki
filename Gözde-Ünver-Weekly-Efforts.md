@@ -47,27 +47,23 @@
    Duration: 1 hour<br>
    Type of work: Deployment<br>
 
-12. Task: I reviewed Mehmet Fatih's branch and the issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/394). He has errors in his tests so if he updates them he can merge it with master<br>
-   Duration: 15 mins<br>
-   Type of work: Review<br>
-
-13. Task: I implemented the code for image sending to Amazon S3 bucket for create event and equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/421)<br>
+12. Task: I implemented the code for image sending to Amazon S3 bucket for create event and equipment posts. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/421)<br>
    Duration: 2 hours<br>
    Type of work: Development<br>
 
-14. Task: I reviewed Salih's multiple PR's. Issues are listed here: [issue 447](https://github.com/bounswe/2021SpringGroup5/issues/447), [issue 428](https://github.com/bounswe/2021SpringGroup5/issues/428), [issue 427](https://github.com/bounswe/2021SpringGroup5/issues/427), [issue 426](https://github.com/bounswe/2021SpringGroup5/issues/426). <br>
+13. Task: I reviewed Salih's multiple PR's. Issues are listed here: [issue 447](https://github.com/bounswe/2021SpringGroup5/issues/447), [issue 428](https://github.com/bounswe/2021SpringGroup5/issues/428), [issue 427](https://github.com/bounswe/2021SpringGroup5/issues/427), [issue 426](https://github.com/bounswe/2021SpringGroup5/issues/426). <br>
    Duration: 1 hour<br>
    Type of work: Review<br>
 
-15. Task: I reviewed Mehmet Fatih's PR. He added some authentication code that provided frontend to store the authentication of a user when the user logged in and wanted to use the application. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/432). <br>
+14. Task: I reviewed Mehmet Fatih's PR. He added some authentication code that provided frontend to store the authentication of a user when the user logged in and wanted to use the application. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/432). <br>
    Duration: 30 mins<br>
    Type of work: Review<br>
 
-16. Task: Salih and I deployed the final version of the project to Amazon. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/360). When we deployed backend, the deployed version of frontend tried to send requests but since their url was https, our ec2 instance was not allowing https requests but initially we didn't know that and tried to change the security protocols of the instance. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/437)<br>
+15. Task: Salih and I deployed the final version of the project to Amazon. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/360). When we deployed backend, the deployed version of frontend tried to send requests but since their url was https, our ec2 instance was not allowing https requests but initially we didn't know that and tried to change the security protocols of the instance. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/437)<br>
    Duration: 2 hours<br>
    Type of work: Deployment<br>
 
-17. Task: Before the milestone 2 presentation, I send 2 create equipment post requests to the backend server, if we may want to show these posts as well. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/441)<br>
+16. Task: Before the milestone 2 presentation, I send 2 create equipment post requests to the backend server, if we may want to show these posts as well. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/441)<br>
    Duration:10 mins<br>
   
 
