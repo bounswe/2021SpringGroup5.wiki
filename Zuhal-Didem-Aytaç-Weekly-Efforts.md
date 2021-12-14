@@ -11,6 +11,7 @@
 
 <details>
 <summary>Weekly Effort (07.12.2021-13.12.2021)</summary>
+
 * Task: Attending Group Meeting (12.12.2012)<br/>
   Duration: 2 hours <br/>
   Type of work: Meeting <br/> 
@@ -28,6 +29,7 @@
 
 <details>
 <summary>Weekly Effort (30.11.2021-06.12.2021)</summary>
+
 * Task: Attending Frontend Group Meeting<br/>
   Duration: 1 hour <br/>
   Type of work: Meeting <br/> 
