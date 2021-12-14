@@ -27,7 +27,7 @@
    Duration: 15 mins<br>
    Type of work: Development<br>
 
-7. Task: I updated Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
+7. Task: I reviewed Mehmet Fatih's code. He updated url fields of event and equipment posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/388)<br>
    Duration: 5 mins<br>
    Type of work: Review<br>
 
