@@ -67,6 +67,10 @@
    Duration: 2 hours<br>
    Type of work: Deployment<br>
 
+18. Task: Before the milestone 2 presentation, I send 2 create equipment post requests to the backend server, if we may want to show these posts as well. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/441)<br>
+   Duration:10 mins<br>
+  
+
 </details>
 
 <details>
