@@ -11,7 +11,7 @@
   Duration:  <br/>
   Type of work: Documentation <br/> 
 
-* Task: Preparing Individual Milestone Report for M2[issue](https://github.com/bounswe/2021SpringGroup5/issues/450) <br/>
+* Task: Preparing Individual Milestone Report for M2 [issue](https://github.com/bounswe/2021SpringGroup5/issues/450) <br/>
   Duration: 4 hours <br/>
   Type of work: Documentation <br/> 
 
@@ -34,6 +34,10 @@
 
 * Task: Implementing the Terms and Conditions - Final Checks [issue](https://github.com/bounswe/2021SpringGroup5/issues/353) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/397) <br/>
   Duration: 15 minutes <br/>
+  Type of work: Development <br/> 
+
+* Task: Complete Implementing the Logical Input Checks on Login-Register-Forgot Password [issue](https://github.com/bounswe/2021SpringGroup5/issues/352)  - [PR](https://github.com/bounswe/2021SpringGroup5/pull/417) <br/>
+  Duration: 1.5 hour <br/>
   Type of work: Development <br/> 
 
 * Task: Complete Implementing the Profile Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/361) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/420) <br/>
@@ -69,6 +73,10 @@
   Duration: 15 minutes <br/>
   Type of work: Development <br/> 
 
+* Task: Implementing the Logical Input Checks on Login-Register-Forgot Password [issue](https://github.com/bounswe/2021SpringGroup5/issues/352) <br/>
+  Duration: 1.5 hour <br/>
+  Type of work: Development <br/> 
+
 </details>
 
 <details>
@@ -78,6 +86,10 @@
   Type of work: Design/Development <br/> 
 
 * Task: Implementing the Terms and Conditions [issue](https://github.com/bounswe/2021SpringGroup5/issues/353) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Development <br/> 
+
+* Task: Implementing the Logical Input Checks on Login-Register-Forgot Password : Helper Functions [issue](https://github.com/bounswe/2021SpringGroup5/issues/352) <br/>
   Duration: 1 hour <br/>
   Type of work: Development <br/> 
 
