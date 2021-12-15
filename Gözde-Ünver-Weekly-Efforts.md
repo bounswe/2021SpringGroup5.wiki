@@ -1,5 +1,11 @@
 # 451
+<details>
+<summary>Weekly effort (15.12.2021-22.12.2021)</summary>
+1. Task: I wrote api documentation of some functions. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/449)<br>
+   Duration: 1 hour<br>
+   Type of work: Documentation<br>
 
+</details>
 <details>
 <summary>Weekly effort (07.12.2021-14.12.2021)</summary>
 
