@@ -7,6 +7,14 @@
   Duration: 4 hours <br/>
   Type of work: Coursework <br/> 
 
+* Task: Documenting Personal Summary of Work Done for M2 [issue](https://github.com/bounswe/2021SpringGroup5/issues/451) <br/>
+  Duration:  <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Preparing Individual Milestone Report for M2[issue](https://github.com/bounswe/2021SpringGroup5/issues/450) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Documentation <br/> 
+
 </details>
 
 <details>
@@ -24,6 +32,17 @@
   Duration: 1 hour <br/>
   Type of work: Meeting <br/> 
 
+* Task: Complete Implementing the Profile Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/361) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/420) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Connecting Frontend App to Backend [issue](https://github.com/bounswe/2021SpringGroup5/issues/418) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/419)<br/>
+  Duration: 15 minutes <br/>
+  Type of work: Development <br/> 
+
+* Task: Fixing Frontend Bugs After Merge [issue](https://github.com/bounswe/2021SpringGroup5/issues/434) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/435)<br/>
+  Duration: 30 minutes <br/>
+  Type of work: Bugfix <br/> 
 
 </details>
 
@@ -38,10 +57,18 @@
   Duration: 30 minutes <br/>
   Type of work: Meeting <br/> 
 
+* Task: Implementing the Profile Page - Style and Slider Menus [issue](https://github.com/bounswe/2021SpringGroup5/issues/361) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Development <br/> 
+
 </details>
 
 <details>
 <summary>Weekly Effort (23.11.2021-29.11.2021)</summary>
+* Task: Starting Implementing the Profile Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/361) <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Design/Development <br/> 
+
 </details>
 
 <details>
