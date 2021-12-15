@@ -20,12 +20,8 @@
 <details>
 <summary>Weekly Effort (07.12.2021-13.12.2021)</summary>
 
-* Task: Attending Group Meeting (12.12.2012)<br/>
-  Duration: 2 hours <br/>
-  Type of work: Meeting <br/> 
-
-* Task: Attending Group Meeting (13.12.2012)<br/>
-  Duration: 1 hour <br/>
+* Task: Attending Group Meeting #26 <br/>
+  Duration: 2 hour <br/>
   Type of work: Meeting <br/> 
 
 * Task: Uploading Meeting #26 Notes [issue](https://github.com/bounswe/2021SpringGroup5/issues/363) - [Wiki page](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2326-Notes---07.12.2021)<br/>
@@ -44,6 +40,14 @@
   Duration: 2 hours <br/>
   Type of work: Development <br/> 
 
+* Task: Attending Group Meeting (12.12.2012)<br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/> 
+
+* Task: Attending Group Meeting (13.12.2012)<br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/> 
+
 * Task: Connecting Frontend App to Backend [issue](https://github.com/bounswe/2021SpringGroup5/issues/418) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/419)<br/>
   Duration: 15 minutes <br/>
   Type of work: Development <br/> 
@@ -60,6 +64,10 @@
 
 <details>
 <summary>Weekly Effort (30.11.2021-06.12.2021)</summary>
+
+* Task: Attending Group Meeting #25 <br/>
+  Duration: 2 hour <br/>
+  Type of work: Meeting <br/> 
 
 * Task: Attending Frontend Group Meeting<br/>
   Duration: 1 hour <br/>
@@ -93,6 +101,11 @@
 
 <details>
 <summary>Weekly Effort (23.11.2021-29.11.2021)</summary>
+
+* Task: Attending Group Meeting #24 <br/>
+  Duration: 2 hour <br/>
+  Type of work: Meeting <br/> 
+
 * Task: Starting Implementing the Profile Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/361) <br/>
   Duration: 1.5 hours <br/>
   Type of work: Design/Development <br/> 
