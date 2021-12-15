@@ -52,6 +52,10 @@
   Duration: 30 minutes <br/>
   Type of work: Bugfix <br/> 
 
+* Task: Complete Implementing the Authorization [issue](https://github.com/bounswe/2021SpringGroup5/issues/391) - [PR](https://github.com/bounswe/2021SpringGroup5/pull/445) <br/>
+  Duration: 2.5 hours <br/>
+  Type of work: Development <br/> 
+
 </details>
 
 <details>
@@ -75,6 +79,10 @@
 
 * Task: Implementing the Logical Input Checks on Login-Register-Forgot Password [issue](https://github.com/bounswe/2021SpringGroup5/issues/352) <br/>
   Duration: 1.5 hour <br/>
+  Type of work: Development <br/> 
+
+* Task Implementing the Authorization [issue](https://github.com/bounswe/2021SpringGroup5/issues/391) <br/>
+  Duration: 3.5 hours <br/>
   Type of work: Development <br/> 
 
 </details>
