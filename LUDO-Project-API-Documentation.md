@@ -1,1 +1,36 @@
 # API documentation
+
+## Get event post details function
+This function returns all information of an event post. These information are post name, owner of the post, sport name that this post refers to, created day and time of the post, description of the post, longitude and latitude of the post that this event will take place, the day and time that this event will take place, player participation limit number of the event, spectator limit number, event rules which the creator of the event may want to specify, event's equipment requirements which the creator of the event may want to specify, status of the event such as upcoming/deleted/passed, capacity of the event such as open to applications/full, location requirement of the event if the creator of the event may want to specify such as only people from Istanbul should join etc., contact information of the creator of the event if he/she wants to specify such as telefon number or email etc., url of the image of the event post, skill requirement of the event so that only people who satisfy the skill requirement can join, current number of players that have been accepted by the event creator, badges of the event that event creator or the applicants of the event would send to each other, current number of spectators that have joined the event, comments written for that posts, accepted user information of the users that are players of the event posts, rejected user information of the users that wanted to be players of the post, spectator user information of the users that will spectate to the event, waiting user information of the users that are waiting to be accepted and user information of the users that had inadequate skill level to join the event. <br>
+Backend endpoint: http://3.122.41.188:8000/post/get_event_post_details/<br>
+Frontend endpoint:    <br>
+Mobile endpoint:    <br>
+
+## Get equipment post details function
+This function returns everything about an equipment post. Name of the equipment post, information of the user who created the post, sport name related to this post, created day and time of the post, description of the post in which the user could explain further his/her intention in this post, longitude and latitude of the location where the user want to specify an exact location of a shop, link of the store that the user want to put on the post, information about the post being active, url of the image that is present on the equipment post, comments written for the post.<br>
+Backend endpoint: http://3.122.41.188:8000/post/get_equipment_post_details/<br>
+
+## Delete equipment post function
+This function deletes the equipment post. It is actual not removing the function from the database, instead its "active" status field becomes passive. In the frontend it is not shown anymore when equipment posts are searched.<br>
+Backend endpoint: http://3.122.41.188:8000/post/delete_equipment_post/<br>
+
+## Change event post information function
+This function changes values of the fields that user modified on the event post. These fields can be badges of the event, name of the post, sport name related to the post, description of the post, longitude and latitude of the post, day and time that the event will take place, participation limit, spectator limit, rules of the event, equipment requirements of the event, location requirement of the event, contact information of the creator of the event, skill requirement of the event.<br>
+Backend endpoint: http://3.122.41.188:8000/post/chane_event_post/<br>
+
+## Change equipment post information function
+This function changes values of the fields that user modified on the equipment post. These fields can be name of the post, sport name that is related to this equipment post, description of the post, longitude and latitude of the post, link of the post. <br>
+Backend endpoint: http://3.122.41.188:8000/post/change_equipment_post/<br>
+
+## Save sports to the database
+This function saves sport names retrieved from Decathlon API to the database. This function is called for once by the admin.<br>
+Backend endpoint: http://3.122.41.188:8000/post/save_sports/<br>
+
+## Save skill levels to the database
+This function saves skill levels to the database. Skill levels are hardcoded in the code. This function is called once by the admin<br>
+Backend endpoint: http://3.122.41.188:8000/post/save_skill_levels/<br>
+
+## Save badges to the database
+This function saves badges to the database. Badges are hardcoded in the code but they are not taken from wiki data yet. This function is called once by the admin<br>
+Backend endpoint: http://3.122.41.188:8000/post/save_badges/<br>
+
