@@ -85,6 +85,10 @@
   Duration: 3.5 hours <br/>
   Type of work: Development <br/> 
 
+* Task: Researching CORS Error to Connect Frontend App to Backend [issue](https://github.com/bounswe/2021SpringGroup5/issues/418) <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Research <br/> 
+
 </details>
 
 <details>
