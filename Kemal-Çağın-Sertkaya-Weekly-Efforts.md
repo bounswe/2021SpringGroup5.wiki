@@ -1,7 +1,43 @@
 # Weekly Efforts 451
+<details>
+<summary>Weekly Effort (10.12.2021-17.12.2021)</summary>
+
+* Task: I reviewed Berkay's PR#438 [Meeting #25 Notes](https://github.com/bounswe/2021SpringGroup5/issues/443) <br/> 
+  Duration: 30 minutes <br/>
+  Type of work: Work <br/> 
+
+* Task: I presentated our Android Application in the lesson <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Presentation <br/> 
+
+* Task: I reviewed and gave feedback about 3 group's presentation. <br/>
+  Duration: 1 hours <br/>
+  Type of work: Documentation <br/> 
+
+</details>
+<details>
+<summary>Weekly Effort (02.12.2021-09.12.2021)</summary>
+
+* Task: I added Google Maps functionality to android application #25 <br/>
+  Duration: 4 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I added Search functionality to Android application(The functionality totally work & run on front-end)<br/>
+  Duration: 3 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I added filter page which contains filter by date, filter by map, filter by location.. as mockup. <br/>
+  Duration: 2,5 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I added create new event page for Android application. <br/>
+  Duration: 2 hours <br/>
+  Type of work: Code <br/> 
+
+</details>
 
 <details>
-<summary>Weekly Effort (23.11.2021-1.11.2021)</summary>
+<summary>Weekly Effort (23.11.2021-1.12.2021)</summary>
 
 * Task: I attended to the meeting #25 <br/>
   Duration: 2 hours <br/>
