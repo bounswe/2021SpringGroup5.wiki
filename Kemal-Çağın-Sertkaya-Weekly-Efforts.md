@@ -2,7 +2,7 @@
 <details>
 <summary>Weekly Effort (10.12.2021-17.12.2021)</summary>
 
-* Task: I reviewed Berkay's PR#438 [Meeting #25 Notes](https://github.com/bounswe/2021SpringGroup5/issues/443) <br/> 
+* Task: I reviewed Berkay's PR#438<br/> 
   Duration: 30 minutes <br/>
   Type of work: Work <br/> 
 
