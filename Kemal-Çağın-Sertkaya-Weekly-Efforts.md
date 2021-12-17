@@ -14,10 +14,6 @@
   Duration: 1 hours <br/>
   Type of work: Documentation <br/> 
 
-</details>
-<details>
-<summary>Weekly Effort (02.12.2021-09.12.2021)</summary>
-
 * Task: I added Google Maps functionality to android application #25 <br/>
   Duration: 4 hours <br/>
   Type of work: Code <br/> 
@@ -35,6 +31,20 @@
   Type of work: Code <br/> 
 
 </details>
+<details>
+<summary>Weekly Effort (02.12.2021-09.12.2021)</summary>
+
+* Task: I started to learn about Google Maps functionality and Google maps API <br/>
+  Duration: 4 hours <br/>
+  Type of work: Search <br/> 
+
+* Task: I started to learn about Flutter and backend integration. <br/>
+  Duration: 5 hours <br/>
+  Type of work: Search <br/> 
+
+
+
+</details>
 
 <details>
 <summary>Weekly Effort (23.11.2021-1.12.2021)</summary>
@@ -47,9 +57,6 @@
   Duration: 2 hours <br/>
   Type of work: Documentation <br/> 
 
-* Task: I searched for how to do Google Maps functionality. <br/>
-  Duration: 3 hours <br/>
-  Type of work: Search <br/> 
 
 </details>
 
