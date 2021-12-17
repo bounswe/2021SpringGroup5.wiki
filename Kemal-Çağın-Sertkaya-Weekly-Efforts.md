@@ -18,7 +18,7 @@
   Duration: 1 hours <br/>
   Type of work: Documentation <br/> 
 
-* Task: I added Google Maps functionality to android application #25 <br/>
+* Task: I added Google Maps functionality to android application. <br/>
   Duration: 4 hours <br/>
   Type of work: Code <br/> 
 
