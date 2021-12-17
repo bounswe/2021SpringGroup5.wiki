@@ -2,9 +2,13 @@
 <details>
 <summary>Weekly Effort (10.12.2021-17.12.2021)</summary>
 
-* Task: I reviewed Berkay's PR#438<br/> 
-  Duration: 30 minutes <br/>
-  Type of work: Work <br/> 
+* Task: I wrote down My Individual Milestone Report [issue #463](https://github.com/bounswe/2021SpringGroup5/issues/463) <br/> 
+  Duration: 2.5 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: I contributed Group milestone report  [issue #462](https://github.com/bounswe/2021SpringGroup5/issues/462) <br/> 
+  Duration: 45 minutes <br/>
+  Type of work: Documentation <br/> 
 
 * Task: I presentated our Android Application in the lesson <br/>
   Duration: 10 minutes <br/>
@@ -29,6 +33,10 @@
 * Task: I added create new event page for Android application. <br/>
   Duration: 2 hours <br/>
   Type of work: Code <br/> 
+
+* Task: I reviewed Berkay's Pull Request. [issue #443](https://github.com/bounswe/2021SpringGroup5/issues/443) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Review <br/> 
 
 </details>
 <details>
