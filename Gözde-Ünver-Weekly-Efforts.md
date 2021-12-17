@@ -5,7 +5,19 @@
    Duration: 1 hour<br>
    Type of work: Documentation<br>
 
+2. Task: I opened google docs and excel documents for the milestone 2 group reports. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/455)<br>
+   Duration: 15 mins<br>
+   Type of work: Documentation<br>
+
+3. Task: I wrote how we used activity stream in our project in the milestone 2 group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/454)<br>
+   Duration: 15 min<br>
+   Type of work documentation<br>
+
+4. Task: I wrote my personal effort for the group milestone 2 report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/453)<br>
+   Duration: 15 mins<br>
+   Type of work: Documentation<br>
 </details>
+
 <details>
 <summary>Weekly effort (07.12.2021-14.12.2021)</summary>
 
