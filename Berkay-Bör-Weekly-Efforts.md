@@ -1,5 +1,65 @@
 # 451
 
+## (13.12.2021 - 19.12.2021)
+
+1. Task: I attended customer milestone meeting and gave feedback to other groups.<br>
+   Duration: 4 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I reviewed Kemal's pull request.<br>
+   Duration: 30 minutes<br>
+   Type of work: Review<br>
+
+3. Task: I wrote individual milestone 2 report.<br>
+   Duration: 2 hours<br>
+   Type of work: Documentation<br>
+
+4. Task: I implemented a better way of connecting the pages.<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+4. Task: I merged my pull request and prepared the app for customer milestone 2 meeting.<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
+
+## (06.12.2021 - 12.12.2021)
+
+1. Task: We had a team meeting on the LAB session.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I connected the backend for user creation<br>
+   Duration: 6 hours<br>
+   Type of work: Development<br>
+
+3. Task: I connected the backend for logging in<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+4. Task: I connected the backend for logging in<br>
+   Duration: 2 hours<br>
+   Type of work: Development<br>
+
+## (29.11.2021 - 05.12.2021)
+
+1. Task: We had a team meeting on the LAB session.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I learned and implemented passing data between pages.<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+## (22.11.2021 - 28.11.2021)
+
+1. Task: We had a team meeting on the LAB session.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I learned and implemented getting data from text fields<br>
+   Duration: 3 hours<br>
+   Type of work: Development<br>
+
 ## (15.11.2021 - 21.11.2021)
 
 1. Task: Kemal and I made the app ready for customer milestone meeting and we practiced the presentation.<br>
