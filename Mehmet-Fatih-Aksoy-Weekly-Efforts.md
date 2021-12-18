@@ -127,8 +127,91 @@ Type of work: Communicate<br>
 
 <details>
  <summary>Week 6 (16.11.2021-23.11.2021)</summary>
+
+1.Task: I tried to fix errors on register functions.<br>
+Duration: 4 hours<br>
+Type of work: Development<br>
+
+2.Task: I learned Amazon S3 Bucket usage.<br>
+Duration: 2 hours<br>
+Type of work: Study<br>
 </details>
 
+<details>
+<summary>Week 7 (23.11.2021-30.11.2021)</summary>
+
+1.Task: I solved errors in mail verification.<br>
+Duration: 4 hours<br>
+Type of work: Bug fix<br>
+
+2.Task: I created Amazon S3 Bucket and configured it.<br>
+Duration: 3 hours<br>
+Type of work: Development<br>
+</details>
+
+<details>
+<summary> Week 8 (30.11.2021-07.12.2021)</summary>
+
+1.Task: Review Pull Requests<br>
+Duration: 3 hours<br>
+Type of work: Review<br>
+
+2.Task: Creating Amazon Lambda Function<br>
+Duration: 2 hours<br>
+Type of work: Development<br>
+
+3.Task: Creating Amazon API Gateway<br>
+Duration: 2 hours<br>
+Type of work: Development<br>
+</details>
+
+<details>
+<summary>  Week 9 (07.11.2021-14.12.2021)</summary>
+
+1.Task: I created access token generator <br>
+Duration: 3 hours<br>
+Type of work: Development<br>
+
+2.Task: I created profile backend<br>
+Duration: 1 hour<br>
+Type of work: Development<br>
+
+3.Task: Review Salih's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/412)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+
+4.Task: Review Salih's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/411)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+
+5.Task: Review Salih's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/399)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+
+6.Task: Review Salih's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/389)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+
+7.Task: Review Gözde's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/374)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+
+8.Task: Review Salih's PR([Here](https://github.com/bounswe/2021SpringGroup5/issues/370)<br>
+Duration: 30 minutes<br>
+Type of work: Review<br>
+</details>
+
+<details>
+<summary>  Week 10 (14.11.2021-21.12.2021)</summary>
+
+1.Task: Writing my personal effort for Group Milestone #2<br>
+Duration: 1 hour<br>
+Type of work: Documentation<br>
+
+2.Task: Writing my individual Milstone #2 Report<br>
+Duration: 3 hours<br>
+Type of work: Documentation<br>
+</details>
 # 352
 <details>
  <summary>Week 1 (22.03.2021 - 28.03.2021)</summary>
