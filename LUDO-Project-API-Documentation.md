@@ -35,6 +35,10 @@ Backend endpoint: http://3.122.41.188:8000/post/get_equipment_post_details/<br>
 This function deletes the equipment post. It is actual not removing the function from the database, instead its "active" status field becomes passive. In the frontend it is not shown anymore when equipment posts are searched.<br>
 Backend endpoint: http://3.122.41.188:8000/post/delete_equipment_post/<br>
 
+## Delete event post function
+This function deletes an event post. It updates the event post but the data still remains in the database. Function make 'false' 'active' field. While searching this event post is not shown. Also as return values function returns a message 'Event post is deleted'.<br>
+Backend endpoint: http://3.122.41.188:8000/delete_event_post/<br>
+
 ## Change event post information function
 This function changes values of the fields that user modified on the event post. These fields can be badges of the event, name of the post, sport name related to the post, description of the post, longitude and latitude of the post, day and time that the event will take place, participation limit, spectator limit, rules of the event, equipment requirements of the event, location requirement of the event, contact information of the creator of the event, skill requirement of the event.<br>
 Backend endpoint: http://3.122.41.188:8000/post/chane_event_post/<br>
@@ -42,6 +46,26 @@ Backend endpoint: http://3.122.41.188:8000/post/chane_event_post/<br>
 ## Change equipment post information function
 This function changes values of the fields that user modified on the equipment post. These fields can be name of the post, sport name that is related to this equipment post, description of the post, longitude and latitude of the post, link of the post. <br>
 Backend endpoint: http://3.122.41.188:8000/post/change_equipment_post/<br>
+
+## Apply to event
+This function basically creates an entry in 'Application' table if necessarry conditions are met. Function checks if event post is available to apply. After that function creates an entry and its field 'status' is 'waiting' or 'inadequate' (if applicants skill level is not adequate then status will be inadequate) and 'applicant_type' 'player'. In return it responses with a success message.<br>
+Backend endpoint: http://3.122.41.188:8000/post/apply_to_event/<br>
+
+## Spectate to event
+This function basically creates an entry in 'Application' table if necessarry conditions are met. Function checks if event post is available to spectate. After that function creates an entry and its field 'status' is 'accepted' (note that it does not become waiting) and 'applicant_type' 'spectator'. In return it responses with a success message.<br>
+Backend endpoint: http://3.122.41.188:8000/post/spectate_to_event/<br>
+
+## Accept applications
+This function just updates an application entry. If necessarry conditions are met, field 'status' become 'accepted' (from 'waiting' or 'inadequate'). In return it responses with a success message.<br>
+Backend endpoint: http://3.122.41.188:8000/post/accept_application/<br>
+
+## Search event post
+This function allows to search for an equipment post. You can provide a search keyword, a sort function results are sorted by location or by created date (default is date), and a filter function. All filter shoices are optional. In filter function you can filter posts by location and a radius, by sport type, by date interval. Also if you do not provide a search keyword function brings you all posts. The function retuns a sorted list contains events.<br>
+Backend endpoint: http://3.122.41.188:8000/search/search_event/<br>
+
+## Search equipment post
+This function allows to search for an event. You can provide a search keyword, a sort function results are sorted by location or by date (default is date), and a filter function. All filter shoices are optional. In filter function you can filter posts by location and a radius, by sport type, by date interval. Also if you do not provide a search keyword function brings you all posts.  The function retuns a sorted list contains events.<br>
+Backend endpoint: http://3.122.41.188:8000/search/search_equipment/<br>
 
 ## Save sports to the database
 This function saves sport names retrieved from Decathlon API to the database. This function is called for once by the admin.<br>
