@@ -21,6 +21,7 @@
 -  [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
 -  [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
 - [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
+- [Example API calls postman collection](https://github.com/bounswe/2021SpringGroup5/wiki/Example-API-calls-Postman-Collection)
 
 ### Design
 -  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
