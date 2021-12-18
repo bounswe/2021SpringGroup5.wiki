@@ -17,6 +17,12 @@
 4. Task: I wrote my personal effort for the group milestone 2 report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/453)<br>
    Duration: 15 mins<br>
    Type of work: Documentation<br>
+
+5. Task: I wrote the changes our team has planned/implemented to improve the development process for M2 group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/464)<br>
+   Duration: 5 mins<br>
+   Type of work: Documöentation:<br>
+
+
 </details>
 
 <details>
