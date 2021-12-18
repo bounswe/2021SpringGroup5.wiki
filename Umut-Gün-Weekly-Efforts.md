@@ -2,15 +2,19 @@
 <details>
 <summary>Weekly Effort (14.12.2021-20.12.2021)</summary>
 
-* Task: [Attending Customer Meeting 2 & Giving Feedback to 3 Groups] (https://github.com/bounswe/2021SpringGroup5/issues/468) <br/>
+* Task: [Preparing Sceario and Presentation Customer Meeting 2 ](https://github.com/bounswe/2021SpringGroup5/issues/465) <br/>
   Duration: 4 hours <br/>
   Type of work: Coursework <br/>
 
-* Task: [Writing Personal Summary Work for Milestone 2] (https://github.com/bounswe/2021SpringGroup5/issues/473) <br/>
+* Task: [Attending Customer Meeting 2 & Giving Feedback to 3 Groups](https://github.com/bounswe/2021SpringGroup5/issues/468) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Coursework <br/>
+
+* Task: [Writing Personal Summary Work for Milestone 2](https://github.com/bounswe/2021SpringGroup5/issues/473) <br/>
   Duration: 30 mins <br/>
   Type of work: Documentation<br/>
 
-* Task: [Writing Individual Milestone Report for Milestone 2] (https://github.com/bounswe/2021SpringGroup5/issues/466) <br/>
+* Task: [Writing Individual Milestone Report for Milestone 2](https://github.com/bounswe/2021SpringGroup5/issues/466) <br/>
   Duration: 2 hours<br/>
   Type of work: Documentation<br/>
 
@@ -43,11 +47,11 @@
   Duration: 1 hour <br/>
   Type of work: Design/Development <br/>
 
-* Task: [Complete the Event Detail Page Event Post Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
+* Task: [Complete the Event Detail Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
   Duration: 2 hour <br/>
   Type of work: Design/Development <br/>
 
-* Task: [Fixed Bugs & Minor Improvements](https://github.com/bounswe/2021SpringGroup5/issues/472)  <br/>
+* Task: [Fixed Bugs & Minor Improvement](https://github.com/bounswe/2021SpringGroup5/issues/472)  <br/>
   Duration: 1 hour <br/>
   Type of work: Design/Development <br/>
 
@@ -84,7 +88,7 @@
   Duration: 1 hour <br/>
   Type of work: Design/Development <br/>
 
-* Task: [Implementing the Event Detail Page Event Post Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
+* Task: [Implementing the Event Detail Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
   Duration: 2 hour <br/>
   Type of work: Design/Development <br/>
 
