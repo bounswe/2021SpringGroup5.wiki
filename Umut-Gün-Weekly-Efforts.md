@@ -1,4 +1,112 @@
 # 451
+<details>
+<summary>Weekly Effort (14.12.2021-20.12.2021)</summary>
+
+* Task: [Attending Customer Meeting 2 & Giving Feedback to 3 Groups] (https://github.com/bounswe/2021SpringGroup5/issues/468) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Coursework <br/>
+
+* Task: [Writing Personal Summary Work for Milestone 2] (https://github.com/bounswe/2021SpringGroup5/issues/473) <br/>
+  Duration: 30 mins <br/>
+  Type of work: Documentation<br/>
+
+* Task: [Writing Individual Milestone Report for Milestone 2] (https://github.com/bounswe/2021SpringGroup5/issues/466) <br/>
+  Duration: 2 hours<br/>
+  Type of work: Documentation<br/>
+
+* Task: Preparing and Submiting Milestone 2 <br/>
+  Duration: 1 Hour <br/>
+  Type of work: Documentation<br/>
+
+
+</details>
+
+
+
+<details>
+<summary>Weekly Effort (07.12.2021-13.12.2021)</summary>
+
+
+* Task: Attending Group Meeting #26 <br/>
+  Duration: 2 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: Attending Group Meeting (12.12.2012) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Meeting <br/>
+
+* Task: Attending Group Meeting (13.12.2012) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Complete the Creating Event Post Page](https://github.com/bounswe/2021SpringGroup5/issues/469) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: [Complete the Event Detail Page Event Post Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
+  Duration: 2 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: [Fixed Bugs & Minor Improvements](https://github.com/bounswe/2021SpringGroup5/issues/472)  <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: [Implementing the Comment Feature](https://github.com/bounswe/2021SpringGroup5/issues/471) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design/Development <br/>
+
+
+</details>
+
+
+
+<details>
+<summary>Weekly Effort (30.11.2021-06.12.2021)</summary>
+
+
+* Task: Attending Group Meeting #25 <br/>
+  Duration: 2 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: Attending Frontend Group Meeting <br/>
+  Duration: 1 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Implementing the Creating Event Post Page - Form Validity](https://github.com/bounswe/2021SpringGroup5/issues/469) <br/>
+  Duration: 2 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: [Implementing the Creating Event Post Page - Sport Category Other Option](https://github.com/bounswe/2021SpringGroup5/issues/469) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: Fixed Left Menu Issue (Open and Close Situation) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Design/Development <br/>
+
+* Task: [Implementing the Event Detail Page Event Post Page](https://github.com/bounswe/2021SpringGroup5/issues/470) <br/>
+  Duration: 2 hour <br/>
+  Type of work: Design/Development <br/>
+
+</details>
+
+
+<details>
+<summary>Weekly Effort (23.11.2021-29.11.2021)</summary>
+
+* Task: Attending Group Meeting #24 <br/>
+  Duration: 2 hour <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Taking Group Meeting Note #24](https://github.com/bounswe/2021SpringGroup5/issues/359) <br/>
+  Duration: 2 hour <br/>
+  Type of work: Documentation <br/>
+
+* Task: [Implementing the Creating Event Post Page - Design](https://github.com/bounswe/2021SpringGroup5/issues/469) <br/>
+  Duration: 3 hour <br/>
+  Type of work: Design/Development <br/>
+
+</details>
 
 <details>
 <summary>Weekly Effort (16.11.2021-22.11.2021)</summary>
