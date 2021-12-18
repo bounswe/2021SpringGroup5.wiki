@@ -1,4 +1,19 @@
 # API documentation
+## Register Function
+This function takes username, name, surname, mail, password, interests and level of that interests and creates a user with these given credentials. Register function also sends mails to given mail address to mail verification. This function controls if given 2 passwords are equal to each other, given username length is smaller than 8 or not and given username, mail address already exist or not. 
+Backend endpoint: http://3.122.41.188:8000/register
+
+## Login Function
+This function takes username and password and find a user with these given credentials. If user's mail is not verificated, login functionreturns a error response. If user is not found, also there is a response for that situtation. After checks, functions logs user in, and creates token for user. This function returns token generated for user.
+Backend endpoint: http://3.122.41.188:8000/login
+
+## Logout function
+This function simply logs out user from system.
+Backend endpoint: http://3.122.41.188:8000/logout_user
+
+## Activate Function
+This function is triggered when registered user clicks link on the verification mail. It takes generated token and uid, tries to find a user with that token, when find it changes the field is_mail_verificated to True. 
+Backend endpoint: http://3.122.41.188:8000/activate-user/<uidb64>/<token>
 
 ## Create event post function
 This function creates an event post using these information: post name, owner of the post, sport name that this post refers to, description of the post, longitude and latitude of the post that this event will take place, the day and time that this event will take place, player participation limit number of the event, spectator limit number, event rules which the creator of the event may want to specify, event's equipment requirements which the creator of the event may want to specify, location requirement of the event if the creator of the event may want to specify such as only people from Istanbul should join etc., contact information of the creator of the event if he/she wants to specify such as telefon number or email etc., image of the event post, skill requirement of the event so that only people who satisfy the skill requirement can join, badges of the event that event creator or the applicants of the event would send to each other. When an event is created, its created day and time are automatically recorded, the capacity is initially "open to applications", its status is upcoming, current number of players that have been accepted by the event creator is 0, current spectator is 0. Users can either choose one of the sports names stored in the system or choose the "other" option and specify their unique sport name for the event. <br>
