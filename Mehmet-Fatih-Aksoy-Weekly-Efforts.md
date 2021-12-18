@@ -212,6 +212,7 @@ Type of work: Documentation<br>
 Duration: 3 hours<br>
 Type of work: Documentation<br>
 </details>
+
 # 352
 <details>
  <summary>Week 1 (22.03.2021 - 28.03.2021)</summary>
