@@ -213,7 +213,263 @@ I watched and reviewed groups 2, 9, 11. I submitted my review to Moodle.
 I wrote individual milestone report.
 
 
+## Week 7 - 23.10.2021 / 30.10.2021
 
+---
+
+### Search Map Component
+
+- [Link of related issues](https://github.com/bounswe/2021SpringGroup5/issues/362)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- [Link to related commit](https://github.com/bounswe/2021SpringGroup5/commit/8252dc117615e739a2dd1d3aff4f782eb19ec5c9)
+
+**Description of my personal contribution:**
+
+- I searched for map component. I found out there are multiple implementation of Google Maps in React, after elaborate investigation, i found one component called [@react-google-maps/api](https://www.npmjs.com/package/@react-google-maps/api). As I understand, it is what we want
+- I discovered that Google Maps is no longer free. Therefore, there is a watermark which says 'development purpose only' on the map. Hence, i decided to use another map component since it's not appropriate in our condition to have watermark on the map.
+- I searched and I found out that Open Street Map is free, and there are official implementation in React called ['React Leaflet'](https://react-leaflet.js.org/docs/start-setup/)so I will use it.
+- React Leaflet has support to add a marker, a circle around the marker, and functionality of changing radius.
+
+### Decide JSON format of Search, Filter, and Sort page
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/364)
+
+**Description of my personal contribution:**
+
+**[@salih997](https://github.com/salih997)**, **[@cagin24](https://github.com/cagin24)** and I decided to functionalities of the pages in team meeting. We recorded it to[a google sheet](https://docs.google.com/spreadsheets/d/1nTP6YCbftro9izp67gA3ic5Sz3R2mvjUxVNsyxNVQIk/edit#gid=0).
+
+We looked at scenarios and class diagrams while deciding which functionalities should be included.
+
+## Week 8 - 30.10.2021 / 07.11.2021
+
+---
+
+### Implement Map component in React
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/365)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- [Links to related commits](https://github.com/bounswe/2021SpringGroup5/commit/8252dc117615e739a2dd1d3aff4f782eb19ec5c9)
+
+**Description of my personal contribution:**
+
+- I had problem with radius since it was not in kilometer or lan/ltd type. I made several experiences and researches, then I found coefficient to convert it kilometer and lan/ltd.
+- I had problem in setup of react-leaflet. After careful researches, I found the problem was related with version so I updated the version according to solution, and it solved.
+- I made component generic after implementation because other team members will use it.
+
+## Week 9 - 07.11.2021 / 14.11.2021
+
+---
+
+### Implement Map component in React
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/365)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- [Links to related commits](https://github.com/bounswe/2021SpringGroup5/commit/8252dc117615e739a2dd1d3aff4f782eb19ec5c9)
+
+**Description of my personal contribution:**
+
+- I also added functionality to locate users since it will give a better user experience to the user while he/she is searching for events.
+
+### Implement Search Page 2
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/371)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- Links to related commits
+    - https://github.com/bounswe/2021SpringGroup5/commit/8252dc117615e739a2dd1d3aff4f782eb19ec5c9
+    - https://github.com/bounswe/2021SpringGroup5/commit/231d620ff3527b85d9b875890bc0b142b51d14a4
+
+**Description of my personal contribution:**
+
+- I implemented Sort Ui and Sort functionality. I used Menu component of the Material-ui.
+- I implemented filter UI and functionalities. I had problem with Date but I solved it with help of Material-ui. I also added another functionality to date that start data cannot be earlier than end date. If it happens, an error message will appear.
+- I had problem with Map component since its radius value did not correspond with kilometer so I multiplied it with a value to normalize it. (I found the value by trying)
+
+## Week 10 - 21.11.2021 / 28.11.2021
+
+---
+
+### Implement Search Page 2
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/371)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- Links to related commits
+    - https://github.com/bounswe/2021SpringGroup5/commit/8252dc117615e739a2dd1d3aff4f782eb19ec5c9
+    - https://github.com/bounswe/2021SpringGroup5/commit/231d620ff3527b85d9b875890bc0b142b51d14a4
+
+**Description of my personal contribution:**
+
+- I learned how to send request to backend with React. I found a package called '[axios](https://www.npmjs.com/package/axios)' and it helps to do REST api calls. Also, i researched about how to send information in header so the authentication can be made. I also found that '[axios](https://www.npmjs.com/package/axios)' package has this functionality. Hence, I will use it.
+- I searched how to write unit tests in react. I looked for some resources such as:
+    - [https://reactjs.org/docs/testing.html](https://reactjs.org/docs/testing.html)
+    - [https://dev.to/kelvin9877/how-to-write-tests-for-react-in-2020-4oai](https://dev.to/kelvin9877/how-to-write-tests-for-react-in-2020-4oai)
+    - [https://www.freecodecamp.org/news/testing-react-hooks/](https://www.freecodecamp.org/news/testing-react-hooks/)
+    
+    I understood the mechanism and i will use it to write unit tests.
+    
+- I moved the unit test topic to another [issue](https://github.com/bounswe/2021SpringGroup5/issues/489) since it deserves separate issue
+- I will move the connection problem to another [issue](https://github.com/bounswe/2021SpringGroup5/issues/490) since it deserves a separate issue.
+
+### Writing Test for Search Page
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/489)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/499)
+- [Links to related commits](https://github.com/bounswe/2021SpringGroup5/commit/84460000ee5aea44540d7aea8aa141b73d27147c)
+
+**Description of my personal contribution:**
+
+- I wrote the test for date functionality and map radius functionality.
+
+## Week 11 - 29.11.2021 / 06.12.2021
+
+---
+
+### Review pull request: Profile Page #420
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/481)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/420)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Review pull request: Frontend-Backend Connection #419
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/482)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/419)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request. There were parts that don't work but they were because of the backend.
+
+### Review pull request: Login, Register, Forgot Password Validaitons and Tests #417
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/483)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/417)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I find some bugs so I contacted the assignee. Then, the bugs are resolved and I merged the pull request.
+
+### Review pull request: feature/terms-and-conditions #397
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/484)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/397)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Connect search page to backend
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/490)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/433)
+- Links to related commits
+    - https://github.com/bounswe/2021SpringGroup5/commit/231d620ff3527b85d9b875890bc0b142b51d14a4
+
+**Description of my personal contribution:**
+
+- I communicated with the backend namely Salih and Gozde about connecting the frontend to the backend.
+- At first, we encountered some errors caused by CORS, the backend resolved them.
+- Then, I used functionality that Didem wrote to send requests with an authentication token.
+- I resolved errors caused by missing parts like formatting date wrongly with help of Salih.
+- After the deployment, new errors occurred because of incompatibility between HTTPS and HTTP. I mentioned it in [this issue](https://github.com/bounswe/2021SpringGroup5/issues/491) .
+
+## Week 12 - 06.11.2021 / 14.11.2021
+
+---
+
+### Review pull request: fixed some bugs and changed backend ip #440
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/485)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/440)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Review pull request: Comment feature #408
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/486)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/408)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Review pull request: Event detail page #407
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/487)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/407)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Review pull request: implementation of the creation event page #398
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/488)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/398)
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Deploy Frontend to Amazon server
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/491)
+
+**Description of my personal contribution:**
+
+- I built the code with help of `npm run-script build` command and I deployed the built application to the Amazon server. I used Amazon Amplify for deployment.
+- An error occurred because of incompatibility between HTTPS and HTTP. Since Amplify deploys an application to HTTPS and it is hard for the backend to move the application to HTTPS. I will move the application to another deployment option (probably Amazon S3). I will do it in the next milestone, related issue: [issue](https://github.com/bounswe/2021SpringGroup5/issues/492)
+
+### Watch and review other groups presentations
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/493)
+
+**Description of my personal contribution:**
+
+- I watched and reviewed the groups and submitted my reviews to Moodle.
+
+### Create a mockup path for presentation in search page
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/494)
+- [Link to related pull request](https://github.com/bounswe/2021SpringGroup5/pull/442)
+- Links to related commits
+    - https://github.com/bounswe/2021SpringGroup5/commit/0447738f43a7bf22cba6658f10bf3557ef3665fb
+
+**Description of my personal contribution:**
+
+- I created the mockup path, When someone clicked an event, it redirects them to a static event page since it is not connected to the backend yet.
+
+### Write individual milestone 2 report
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/495)
+
+**Description of my personal contribution:**
+
+- I wrote personal milestone report as described.
+
+### Contribute to milestone 2 group report
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/496)
+
+**Description of my personal contribution:**
+
+I filled the part:
+
+- personal summary of work: according to Github issues
+- requirements: the parts I did in the requirements: search and filter page and map component
+- mapping: I filled the part according to map issues I opened
+- UI/UX: I added screenshot of the pages I implemented
+
+### Document personal summary of work for milestone 2
+
+- [Link of related issue](https://github.com/bounswe/2021SpringGroup5/issues/497)
+
+**Description of my personal contribution:**
+
+- I documented it according to Github issues.
 
 
 
