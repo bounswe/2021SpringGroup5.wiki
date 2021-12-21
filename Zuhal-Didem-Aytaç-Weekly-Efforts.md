@@ -8,7 +8,7 @@
   Type of work: Coursework <br/> 
 
 * Task: Documenting Personal Summary of Work Done for M2 [issue](https://github.com/bounswe/2021SpringGroup5/issues/451) <br/>
-  Duration:  <br/>
+  Duration: 30 minutes <br/>
   Type of work: Documentation <br/> 
 
 * Task: Preparing Individual Milestone Report for M2 [issue](https://github.com/bounswe/2021SpringGroup5/issues/450) <br/>
