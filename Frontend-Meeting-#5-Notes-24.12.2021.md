@@ -25,12 +25,12 @@ Title: Frontend Meeting #5   24.12.2021
 ## Action Items
 |    Responsible      |      Action      |      Due Date      |
 |---------------------|------------------|--------------------|
-|Furkan |Implementing Badge |CM2 |
-|Furkan |Implementing Event create map |CM2 |
-|Furkan |Implementing Equipment create map |CM2 |
-|Furkan |Implementing Search equipment page |CM2 |
-|Didem |Implementing Participant Listing |CM2 |
-|Didem |Implementing Comment |CM2 |
-|Umut |Implementing Equipment Page |CM2 |
-|Umut |Implementing Equipment Page Create |CM2 |
-|Umut |Implementing Homepage |CM2 |
+|Furkan |Implementing Badge |CM3 |
+|Furkan |Implementing Event create map |CM3 |
+|Furkan |Implementing Equipment create map |CM3 |
+|Furkan |Implementing Search equipment page |CM3 |
+|Didem |Implementing Participant Listing |CM3 |
+|Didem |Implementing Comment |CM3 |
+|Umut |Implementing Equipment Page |CM3 |
+|Umut |Implementing Equipment Page Create |CM3 |
+|Umut |Implementing Homepage |CM3 |
