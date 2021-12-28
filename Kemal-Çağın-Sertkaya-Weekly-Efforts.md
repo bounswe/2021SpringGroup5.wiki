@@ -1,10 +1,22 @@
 # Weekly Efforts 451
+<summary>Weekly Effort (25.12.2021-31.12.2021)</summary>
+
+* Task: I coded the profile page screen. User can see user info, previous events and badges here. [issue #535](https://github.com/bounswe/2021SpringGroup5/issues/535) <br/> 
+  Duration: 2 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I created user-service channel. [issue #536](https://github.com/bounswe/2021SpringGroup5/issues/536) <br/> 
+  Duration: 30 minutes <br/>
+  Type of work: Code <br/> 
+
+</details>
 <details>
 <summary>Weekly Effort (18.12.2021-25.12.2021)</summary>
 
-* Task: I wrote down My Individual Milestone Report [issue #463](https://github.com/bounswe/2021SpringGroup5/issues/463) <br/> 
-  Duration: 2.5 hours <br/>
-  Type of work: Documentation <br/> 
+* Task: I searched and learned http backend connection. <br/> 
+  Duration: 2 hours <br/>
+  Type of work: Learning  <br/> 
+
 
 </details>
 <details>
