@@ -83,3 +83,5 @@
 - [Practice-app API documentation](https://github.com/bounswe/2021SpringGroup5/wiki/Practice-app-API-documentation)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/RAM.pdf)
 - [Project Plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
+- [451 Customer Milestone 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM1-Group5.pdf)
+- [451 Customer Milestone 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM2-Group5.pdf)
