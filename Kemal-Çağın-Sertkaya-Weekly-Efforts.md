@@ -1,9 +1,11 @@
 # Weekly Efforts 451
 <details>
 <summary>Weekly Effort (18.12.2021-25.12.2021)</summary>
+
 * Task: I wrote down My Individual Milestone Report [issue #463](https://github.com/bounswe/2021SpringGroup5/issues/463) <br/> 
   Duration: 2.5 hours <br/>
   Type of work: Documentation <br/> 
+
 </details>
 <details>
 <summary>Weekly Effort (10.12.2021-17.12.2021)</summary>
