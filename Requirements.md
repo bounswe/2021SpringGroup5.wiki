@@ -37,6 +37,7 @@ recommendations from the system.<br/>
 - ***1.1.1.9*** Users who created an event before shall be able to show the events they previously created. <br>
 - ***1.1.1.10*** Users shall be able to change the informations given at sign up. <br>
 - ***1.1.1.11*** Upcoming events the user created or will participate shall be shown on the profile page. <br>
+- **1.1.1.12** Users shall be able to see the badges they have received<br>
 
 ### 1.1.2 Users <br>
 
@@ -60,10 +61,13 @@ recommendations from the system.<br/>
 - ***1.1.2.13*** Users shall be able to communicate through posts.<br/>
 - ***1.1.2.14*** Event creators shall choose among the applicants as participants of the event. Event creator shall be free to choose between the candidates. <br>
 - ***1.1.2.15*** When an event is being created, event creator shall choose among the types of sports, if there is no such event recognized by the system, event creator shall describe the type of the event in terms of its characteristics. <br>
-- **1.1.2.16** Event creators shall be able to see the analytics of the event they created: Average age, distance, skill level, event count per year and event count per lifetime of the participants shall be shown.<br>
+- **1.1.2.16** Event creators shall be able to see the analytics of the event they created: The average number of events that the accepted participants of this event have been accepted to.<br>
 - **1.1.2.17** Users shall be able to block other users. <br/>
 - **1.1.2.19** Users shall be able to follow each other.<br/>
-- **1.1.2.20** PostCreator shall be able to delete comments of the post he/she opened. <br/>
+- **1.1.2.20** Post creator shall be able to delete comments of the post he/she opened. <br/>
+- **1.1.2.21** Users can create an event and an equipment post.<br>
+- **1.1.2.22** Users can update the information of an event and an equipment post.<br>
+- **1.1.2.23** Users can delete an event and an equipment post.<br>
 
 ### 1.1.3 Sign Up <br>
 
