@@ -1,4 +1,5 @@
 # Weekly Efforts 451
+<details>
 <summary>Weekly Effort (25.12.2021-31.12.2021)</summary>
 
 * Task: I coded the profile page screen. User can see user info, previous events and badges here. [issue #535](https://github.com/bounswe/2021SpringGroup5/issues/535) <br/> 
