@@ -68,6 +68,8 @@ recommendations from the system.<br/>
 - **1.1.2.21** Users can create an event and an equipment post.<br>
 - **1.1.2.22** Users can update the information of an event and an equipment post.<br>
 - **1.1.2.23** Users can delete an event and an equipment post.<br>
+- **1.1.2.24** Users can apply to events but their applications are either accepted or rejected by the event creator.<br>
+- **1.1.2.25** Users can apply to events as spectators.<br>
 
 ### 1.1.3 Sign Up <br>
 
