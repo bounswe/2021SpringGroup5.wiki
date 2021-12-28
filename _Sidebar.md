@@ -22,6 +22,7 @@
 -  [Updates on Project](https://github.com/bounswe/2021SpringGroup5/wiki/Updates-on-Project)
 - [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
 - [Example API calls postman collection](https://github.com/bounswe/2021SpringGroup5/wiki/Example-API-calls-Postman-Collection)
+- [System manual](https://github.com/bounswe/2021SpringGroup5/wiki/System-manual)
 
 ### Design
 -  [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
