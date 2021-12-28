@@ -196,17 +196,13 @@ recommendations from the system.<br/>
 
 ## 2.4. Deployment <br>
 
-- ***2.4.1*** Deployment details will be announced. <br>
+- ***2.4.1*** Backend and frontend will be deployed to Amazon. <br>
 
 ## 2.5. Protocol <br>
 
 - ***2.5.1*** The system shall use the W3C Activity Stream standard 2.0 standard. Subscriptions and notifications shall follow this standard. <br>
 - ***2.5.2*** The semantic taggings shall be supported with [Wikidata.org](http://wikidata.org/). <br>
 
-## 2.6. Performance <br>
+## 2.6 Language <br>
 
-- Performance details will be announced. <br>
-
-## 2.7 Language <br>
-
-- Language details will be announced. <br>
+- For the backend, python will be used and django will be used as framework. For the frontend react will be used and for the mobile flutter will be used. <br>
