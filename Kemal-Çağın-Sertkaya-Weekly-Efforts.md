@@ -2,9 +2,22 @@
 <details>
 <summary>Weekly Effort (25.12.2021-31.12.2021)</summary>
 
+* Task: I write unit test for tapping. [issue #547](https://github.com/bounswe/2021SpringGroup5/issues/547) <br/> 
+  Duration: 1 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I write unit test for login functionality. [issue #546](https://github.com/bounswe/2021SpringGroup5/issues/546) <br/> 
+  Duration: 1 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I searched for unit testing for flutter. [issue #548](https://github.com/bounswe/2021SpringGroup5/issues/548) <br/> 
+  Duration: 4 hours <br/>
+  Type of work: Research and Learning <br/> 
+
 * Task: I coded the profile page screen. User can see user info, previous events and badges here. [issue #535](https://github.com/bounswe/2021SpringGroup5/issues/535) <br/> 
   Duration: 2 hours <br/>
   Type of work: Code <br/> 
+
 
 * Task: I created user-service channel. [issue #536](https://github.com/bounswe/2021SpringGroup5/issues/536) <br/> 
   Duration: 30 minutes <br/>
