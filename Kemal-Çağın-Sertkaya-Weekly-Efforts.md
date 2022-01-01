@@ -1,4 +1,17 @@
 # Weekly Efforts 451
+
+<details>
+<summary>Weekly Effort (1.12.2021-7.12.2021)</summary>
+
+* Task: I updated the create event page. [issue #581](https://github.com/bounswe/2021SpringGroup5/issues/581) <br/> 
+  Duration: 1.5 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I reviewed Berkay's backend connection code. <br/> 
+  Duration: 1 hours <br/>
+  Type of work: Review <br/> 
+
+</details>
 <details>
 <summary>Weekly Effort (25.12.2021-31.12.2021)</summary>
 
@@ -17,7 +30,6 @@
 * Task: I coded the profile page screen. User can see user info, previous events and badges here. [issue #535](https://github.com/bounswe/2021SpringGroup5/issues/535) <br/> 
   Duration: 2 hours <br/>
   Type of work: Code <br/> 
-
 
 * Task: I created user-service channel. [issue #536](https://github.com/bounswe/2021SpringGroup5/issues/536) <br/> 
   Duration: 30 minutes <br/>
