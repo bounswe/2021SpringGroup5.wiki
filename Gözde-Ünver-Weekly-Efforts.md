@@ -1,6 +1,80 @@
 # 451
 <details>
-<summary>Weekly effort (15.12.2021-22.12.2021)</summary>
+<summary>Weekly effort (28.12.2021-04.01.2022)</summary>
+
+</details>
+
+1. Task:
+<details>
+<summary>Weekly effort (28.12.2021-04.01.2022)</summary>
+
+1. Task: I implemented home page, badges owned by user and event analytics tests. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/538)<br>
+   Duration: 2 hours<br>
+   Type of work: Development, testing<br>
+
+2. Task: I reviewed Mehmet Fatih's code. He changed the profile function which returns user information.Instead of reading token from the header now he understands the user from the request.user object. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/539)<br>
+   Duration: 10 mins<br>
+   Type of work: Review<br>
+
+3. Task: I wrote wiki data usage in the final milestone group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/543)<br>
+   Duration: 15 mins<br>
+   Type of work: Documentation<br>
+
+4. Task: I reviewed Mehmet Fatih's code. He wrote a single profile function which returns all the information of the user whose profile is visited and also the events and equipment posts that were created by the user, badges owned by the user. He did that using the code of 3 other functions that were already implemented. Those functions are GetEventOfUser, GetEquipmentOfUser which he wrote and getBadgesOwnedByUser which I implemented. Issue is here[https://github.com/bounswe/2021SpringGroup5/issues/564]<br>
+   Duration: 15 mins<br>
+   Type of work: Review<br>
+
+5. Task: I reviewed Salih's code. There was an unnecessary check in the reject applicant function for the current actor about whether or not the user is recorded in the database but since if we can find the user from request.user there is no need to do this check so I advised him to erase that part.  Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/575)<br>
+   Duration: 30 mins<br>
+   Type of work: Review<br>
+
+6. Task: I reviewed Mehmet Fatih's code. He implemented follow functionality but it had a lot of errors. The detailed information is [here](https://github.com/bounswe/2021SpringGroup5/issues/576)<br>
+   Duration: 30 mins<br>
+   Type of work: Review<br>
+
+7. Task: I reviewed Mehmet Fatih's code. He implemented send badge function. He had errors the detailed information is [here](https://github.com/bounswe/2021SpringGroup5/issues/580)<br>
+   Duration: 30 mins<br>
+   Type of work: Review<br>
+
+8. Task: I continuously deployed backend to Amazon. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/584)<br>
+   Type of work: Deployment<br>
+
+9. Task: I created the final release tag of our project and emailed it to the account of this course. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/658)<br>
+   Duration: 2 mins<br>
+   Type of work: Project release<br>
+</details>
+
+<details>
+<summary>Weekly effort (21.12.2021-27.12.2021)</summary>
+
+1. Task: I implemented save badges function which saves badges which are created from wiki data keywords. I removed badge image url field from the Badge table because we decided not to use images for badges. I also implemented event analytics function. The Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/519)<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+2. Task: I implemented home functionality which returns the latest upcoming event created by the user who the current user follows. For this reason, I also created the Follow table which stores the follower-following user pairs. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/520)<br>
+   Duration: 1,5 hours<br>
+   Type of work: Development<br>
+
+3. Task: I reviewed Salih's pull request which he implemented activity stream save in the spectate functionality. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/521)<br>
+   Duration: 5 mins<br>
+   Type of work: Review<br>
+
+4. Task: I reviewed Salih's pull request where he handled apply to event activity stream. He first unnecessarily created ApplicationActivityStream table to store application activity stream but I advised him to delete it and use the event post activity stream. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/522)<br>
+   Duration: 15 mins<br>
+   Type of work: Review <br>
+
+5. Task: I reviewed Salih's pull request. He unnecessarily created EventPostActivityStream table but he should have saved the activities in the event post activity stream table. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/523)<br>
+   Duration: 15 mins<br>
+   Type of work: Review<br>
+
+6. Task: I reviewed Salih's pull request of reject application implementation and it seemed okay. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/524) <br>
+   Duration: 15 mins<br>
+   Type of work: Review<br>
+
+</details>
+
+<details>
+<summary>Weekly effort (15.12.2021-21.12.2021)</summary>
 
 1. Task: I wrote api documentation of some functions. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/449)<br>
    Duration: 1 hour<br>
