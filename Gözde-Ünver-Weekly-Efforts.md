@@ -1,6 +1,6 @@
 # 451
 <details>
-<summary>Weekly effort (28.12.2021-04.01.2022)</summary>
+<summary>Weekly effort (04.01.2022-11.01.2022)</summary>
 
 </details>
 
