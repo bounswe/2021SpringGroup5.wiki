@@ -3,6 +3,22 @@
 <details>
 <summary>Weekly Effort (1.12.2021-7.12.2021)</summary>
 
+* Task: I created pr #650. Last version of android app. [PR #650](https://github.com/bounswe/2021SpringGroup5/pull/650) <br/> 
+  Duration: 1 hours <br/>
+  Type of work: Bug Fixes <br/> 
+
+* Task: I created event_join_screen. [issue #636](https://github.com/bounswe/2021SpringGroup5/issues/636) <br/> 
+  Duration: 2.5 hours <br/>
+  Type of work: Code <br/> 
+
+* Task: I reviewed Berkay's PR. [issue #603](https://github.com/bounswe/2021SpringGroup5/issues/603) <br/> 
+  Duration: 15 minutes <br/>
+  Type of work: Review <br/> 
+
+* Task: I created Send Badge mockup. However, it is not connected to backend. Source code [here](https://github.com/bounswe/2021SpringGroup5/blob/androidapp/project/android/app/lib/screens/popup_send_badge/popup_send_badge.dart) [issue #601](https://github.com/bounswe/2021SpringGroup5/issues/601) <br/> 
+  Duration: 1.5 Hours <br/>
+  Type of work: Code <br/> 
+
 * Task: I updated the create event page. [issue #581](https://github.com/bounswe/2021SpringGroup5/issues/581) <br/> 
   Duration: 1.5 hours <br/>
   Type of work: Code <br/> 
