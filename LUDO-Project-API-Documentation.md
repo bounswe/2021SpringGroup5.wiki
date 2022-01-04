@@ -64,7 +64,7 @@ This function allows to search for an equipment post. You can provide a search k
 Backend endpoint: http://3.122.41.188:8000/search/search_event/<br>
 
 ## Search equipment post
-This function allows to search for an event. You can provide a search keyword, a sort function results are sorted by location or by date (default is date), and a filter function. All filter shoices are optional. In filter function you can filter posts by location and a radius, by sport type, by date interval. Also if you do not provide a search keyword function brings you all posts.  The function retuns a sorted list contains events.<br>
+This function allows to search for an event. You can provide a search keyword, a sort function results are sorted by location or by date (default is date), and a filter function. All filter choices are optional. In filter function you can filter posts by location and a radius, by sport type, by date interval. Also if you do not provide a search keyword function brings you all posts.  The function returns a sorted list contains events.<br>
 Backend endpoint: http://3.122.41.188:8000/search/search_equipment/<br>
 
 ## Save sports to the database
@@ -76,6 +76,17 @@ This function saves skill levels to the database. Skill levels are hardcoded in 
 Backend endpoint: http://3.122.41.188:8000/post/save_skill_levels/<br>
 
 ## Save badges to the database
-This function saves badges to the database. Badges are hardcoded in the code but they are not taken from wiki data yet. This function is called once by the admin<br>
+This function saves badges to the database. Badges are hardcoded in the code and they are from wikidata. This function is called once by the admin<br>
 Backend endpoint: http://3.122.41.188:8000/post/save_badges/<br>
 
+## Get event post analytics
+This function returns the average event participation of the accepted participants of the given event. <br>
+Backend endpoint: http://3.122.41.188:8000/post/get_event_analytics/<br>
+
+## Home page
+This function returns the latest upcoming event of the followed users of the current user. <br>
+Backend endpoint: http://3.122.41.188:8000/home/<br>
+
+## Badges owned by a user
+This function returns the badges owned by the given user<br>
+Backend endpoint: http://3.122.41.188:8000/getBadgesOwnedByUser/<br>
