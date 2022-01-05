@@ -37,9 +37,10 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Project plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
 * [Issues](https://github.com/bounswe/2021SpringGroup5/issues)
 * [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
+* [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
+
 
 ### Software Design Documents
-* [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
