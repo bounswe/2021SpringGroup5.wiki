@@ -34,6 +34,9 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 ## Documentation
 * [User Manual]()
 * [System Manual]()
+* [Project plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
+* [Issues](https://github.com/bounswe/2021SpringGroup5/issues)
+* [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
 
 ### Software Design Documents
 * [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
@@ -47,15 +50,11 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Scenario & Mockup 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
 * [Scenario & Mockup 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
 
-* [Project plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
-* [Issues](https://github.com/bounswe/2021SpringGroup5/issues)
-
 ### Milestone Reports
 * [Milestone Report 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM1-Group5.pdf)
 * [Milestone Report 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM2-Group5.pdf)
 * [Final Milestone Report]()
 
-* [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
 
 ## 451 Weekly Meeting Notes
 - [Meeting #18 Notes - 12.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021)
