@@ -36,12 +36,12 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [System Manual]()
 
 ### Software Design Documents
-* [Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
+* [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
 
-### User Scenarios and Mockups
+### User Scenarios and Mockups
 * [Scenario & Mockup 1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)
 * [Scenario & Mockup 2](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-2-&-Mockup)
 * [Scenario & Mockup 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
@@ -62,6 +62,13 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 - [Meeting #19 Notes - 15.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2319-Notes---15.10.2021)
 - [Meeting #20 Notes - 19.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2320-Notes---19.10.2021)
 - [Meeting #21 Notes - 26.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2321-Notes---26.10.2021)
+- [Meeting #22 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021)
+- [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021)
+- [Meeting #24 Notes - 23.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2324-Notes-23.11.2021)
+- [Meeting #25 Notes - 30.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2325-Notes-30.11.2021)
+- [Meeting #26 Notes - 07.12.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2326-Notes---07.12.2021)
+
+## 451 Teams Meeting Notes
 - [Frontend Meeting #1 Notes- 25.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%231-Notes---25.10.2021)
 - [Frontend Meeting #2 Notes- 30.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%232-Notes---30.10.2021)
 - [Frontend Meeting #3 Notes- 06.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%233-Notes---06.11.2021)
@@ -72,11 +79,7 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 - [Backend Meeting #3 Notes- 31.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Backend-Meeting-%233--Notes-31.10.2021)
 - [Android Meeting #1 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%231---06.11.2021)
 - [Android Meeting #2 Notes - 11.12.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Android-Meeting-%232-11.12.2021)
-- [Meeting #22 Notes - 02.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2322-Notes--02.11.2021)
-- [Meeting #23 Notes - 09.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2323-Notes-09.11.2021)
-- [Meeting #24 Notes - 23.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2324-Notes-23.11.2021)
-- [Meeting #25 Notes - 30.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2325-Notes-30.11.2021)
-- [Meeting #26 Notes - 07.12.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2326-Notes---07.12.2021)
+
 - [Customer Milestone Meeting #1 Notes - 16.11.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Customer-Milestone-Meeting-%231-Notes----16.11.2021)
 
 
