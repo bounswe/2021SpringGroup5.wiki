@@ -1,7 +1,18 @@
-# Welcome to the bounswe 2021 Spring Group 5 Wiki!
+# Welcome to LUDO 🟨 🟢
 
-## Our project
-* [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
+<img width="200" alt="Screen Shot 2021-12-15 at 18 01 27" src="https://user-images.githubusercontent.com/48058901/141101856-03ed6be4-fa70-4c4b-b95c-1e9fe3bf675b.png">
+
+LUDO is an amateur sports coordination platform, available as web app and android app. It brings people that are interested same kind of sports together so that they can meet new people, socialize and engage in sports they like.
+
+Users register to the system providing their name, surname, username, mail and 2 sport-skill levels.
+LUDO provides 2 main features: sports event posts and equipment posts. Users can discover these posts by searching them in the platform via the search page. Searches are based on post type. Event posts can be filtered based on sport type, capacity, date and location. Equipment posts can be filtered based on sport type, active status, date and location.
+
+Any user of the platform can create a sport event. The owner of the event accepts or rejects applications. Users can apply to the upcoming events via the event pages as players or simply spectators. Likewise, any user can create an equipment post.
+
+Users can communicate under the event and equipment posts by commenting. The platform also enables users to interact with each other by following them, sending and receiving badges. Badges are defined by the systems and can be send between users that has participated on the same passed event.
+On each users profile, their general information, previously created event and equipment posts, sport-skill levels and received badges are shown.
+
+All the features aim to provide users means of finding buddies for their sports activities and boost their interaction with other people of same interest. You can experience the above summarized features and many more on the web app or android app. LUDO is still being developed and aims to provide even more. Stay tuned! 🎉
 
 ## About Us
 We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
@@ -9,10 +20,6 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * Frontend: Muhammed Furkan Atasoy, Zuhal Didem Aytaç, Umut Gün
 * Android: Berkay Bör, Kemal Çağın Sertkaya
 
-## Research
-[Repository Research](https://github.com/bounswe/2021SpringGroup5/wiki/Repository-Research)\
-[Git Research](https://github.com/bounswe/2021SpringGroup5/wiki/Git) \
-[Related Software Systems](https://github.com/bounswe/2021SpringGroup5/wiki/Related-Software-Systems)
 ## Team Members
 * [Berkay Bör](https://github.com/berkaybor)
 * [Gözde Ünver](https://github.com/GozdeUnver)
@@ -23,6 +30,32 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Salih Bedirhan Eker](https://github.com/salih997)
 * [Umut Gün](https://github.com/umutgun17)
 * [Zuhal Didem Aytaç](https://github.com/zudiay)
+
+## Documentation
+* [User Manual]()
+* [System Manual]()
+
+### Software Design Documents
+* [Requirements](https://github.com/bounswe/2021SpringGroup5/wiki/Requirements)
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Class-Diagram)
+* [Sequence Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Sequence-Diagrams)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup5/wiki/Use-Case-Diagram)
+
+### User Scenarios and Mockups
+* [Scenario & Mockup 1](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-1-&-Mockup)
+* [Scenario & Mockup 2](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-2-&-Mockup)
+* [Scenario & Mockup 3](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-3-&-Mockup)
+* [Scenario & Mockup 4](https://github.com/bounswe/2021SpringGroup5/wiki/Scenario-4-&-Mockup)
+
+* [Project plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
+* [Issues](https://github.com/bounswe/2021SpringGroup5/issues)
+
+### Milestone Reports
+* [Milestone Report 1](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM1-Group5.pdf)
+* [Milestone Report 2](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/CM2-Group5.pdf)
+* [Final Milestone Report]()
+
+* [LUDO API Documentation](https://github.com/bounswe/2021SpringGroup5/wiki/LUDO-Project-API-Documentation)
 
 ## 451 Weekly Meeting Notes
 - [Meeting #18 Notes - 12.10.2021](https://github.com/bounswe/2021SpringGroup5/wiki/Meeting-%2318-Notes---12.10.2021)
