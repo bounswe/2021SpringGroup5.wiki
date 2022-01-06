@@ -8,7 +8,7 @@
 <details>
 <summary>Weekly effort (28.12.2021-04.01.2022)</summary>
 
-1. Task: I implemented home page, badges owned by user and event analytics tests. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/538)<br>
+1. Task: I implemented home page, badges owned by user and event analytics tests. I also changed user authentication method in the functions that I wrote. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/538)<br>
    Duration: 2 hours<br>
    Type of work: Development, testing<br>
 
@@ -20,7 +20,7 @@
    Duration: 15 mins<br>
    Type of work: Documentation<br>
 
-4. Task: I reviewed Mehmet Fatih's code. He wrote a single profile function which returns all the information of the user whose profile is visited and also the events and equipment posts that were created by the user, badges owned by the user. He did that using the code of 3 other functions that were already implemented. Those functions are GetEventOfUser, GetEquipmentOfUser which he wrote and getBadgesOwnedByUser which I implemented. Issue is here[https://github.com/bounswe/2021SpringGroup5/issues/564]<br>
+4. Task: I reviewed Mehmet Fatih's code. He wrote a single profile function which returns all the information of the user whose profile is visited and also the events and equipment posts that were created by the user, badges owned by the user. He did that using the code of 3 other functions that were already implemented. Those functions are GetEventOfUser, GetEquipmentOfUser which he wrote and getBadgesOwnedByUser which I implemented. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/564)<br>
    Duration: 15 mins<br>
    Type of work: Review<br>
 
