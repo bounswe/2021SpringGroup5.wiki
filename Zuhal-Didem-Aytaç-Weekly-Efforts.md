@@ -48,10 +48,25 @@
 <details>
 <summary>Weekly Effort (28.12.2021-03.01.2022)</summary>
 
-* Task: <br/>
-  Duration:  <br/>
-  Type of work: <br/> 
+* Task: Reviewing PR 653[issue](https://github.com/bounswe/2021SpringGroup5/issues/654) <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Review <br/> 
 
+* Task: Reviewing PR 639[issue](https://github.com/bounswe/2021SpringGroup5/issues/640) <br/>
+  Duration: 20 minutes <br/>
+  Type of work: Review <br/> 
+
+* Task: Reviewing PR 625[issue](https://github.com/bounswe/2021SpringGroup5/issues/638) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Review <br/> 
+
+* Task: Reviewing PR 610[issue](https://github.com/bounswe/2021SpringGroup5/issues/617) <br/>
+  Duration: 10 minutes <br/>
+  Type of work: Review <br/> 
+
+* Task: Reviewing PR 586[issue](https://github.com/bounswe/2021SpringGroup5/issues/598) <br/>
+  Duration: 5 minutes <br/>
+  Type of work: Review <br/> 
 </details>
 
 <details>
