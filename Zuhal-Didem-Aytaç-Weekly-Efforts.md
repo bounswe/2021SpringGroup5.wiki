@@ -52,13 +52,16 @@
 <details>
 <summary>Weekly Effort (28.12.2021-03.01.2022)</summary>
 
-
 * Task: Connecting Frontend App to Backend [issue](https://github.com/bounswe/2021SpringGroup5/issues/614) [PR](https://github.com/bounswe/2021SpringGroup5/pull/635) <br/>
   Duration: 3 hours <br/>
   Type of work: Development <br/> 
 
 * Task: Solving Token Issue [issue](https://github.com/bounswe/2021SpringGroup5/issues/611) [PR](https://github.com/bounswe/2021SpringGroup5/pull/613) <br/>
   Duration: 4 hours <br/>
+  Type of work: Bugfix, research, development <br/> 
+
+* Task: Fixing Frontend Bugs From Milestone 2 [issue](https://github.com/bounswe/2021SpringGroup5/issues/597) [PR](https://github.com/bounswe/2021SpringGroup5/pull/595) <br/>
+  Duration: 15 minutes <br/>
   Type of work: Bugfix, research, development <br/> 
 
 * Task: Reviewing PR 653 [issue](https://github.com/bounswe/2021SpringGroup5/issues/654) <br/>
@@ -85,9 +88,21 @@
 <details>
 <summary>Weekly Effort (21.12.2021-27.12.2021)</summary>
 
-* Task: <br/>
-  Duration:  <br/>
-  Type of work: <br/> 
+* Task: Implementing Comment Functionality on Frontend [issue](https://github.com/bounswe/2021SpringGroup5/issues/526) [PR](https://github.com/bounswe/2021SpringGroup5/pull/593) <br/>
+  Duration: 3.5 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Implementing Participant Listing on Frontend [issue](https://github.com/bounswe/2021SpringGroup5/issues/527) [PR](https://github.com/bounswe/2021SpringGroup5/pull/594) <br/>
+  Duration: 4.5 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Implementing Follow on Frontend [issue](https://github.com/bounswe/2021SpringGroup5/issues/542) [PR](https://github.com/bounswe/2021SpringGroup5/pull/596) <br/>
+  Duration: 2 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Writing Test for Profile [issue](https://github.com/bounswe/2021SpringGroup5/issues/546) [PR](https://github.com/bounswe/2021SpringGroup5/pull/596) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Testing <br/> 
 
 </details>
 
