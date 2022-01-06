@@ -8,15 +8,15 @@
 
 3. Task: I wrote our final release notes as a group in our group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/660)<br>
 
-4. Task: I wrote the definitions of those functions in our API documentation wiki page. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/659)<br>
+4. Task: I wrote the definitions of home-event analytics-badges owned by the user functions in our API documentation wiki page. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/659)<br>
 
 5. Task: I wrote how to start running docker to start the backend server in our system manual wiki page. Issue is[here](https://github.com/bounswe/2021SpringGroup5/issues/544)<br>
 
-6. Task: I created event and equipment posts for our database dump. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/661)<br>
+6. Task: I will create event and equipment posts for our database dump. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/661)<br>
 
 7. Task: I wrote down my personal effort in the group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/663)<br>
 
-8. Task: I wrote down API calls of the functions I created using activity stream. Issue is [here]( https://github.com/bounswe/2021SpringGroup5/issues/662)<br>
+8. Task: I will write down API calls of the functions I created using activity stream. Issue is [here]( https://github.com/bounswe/2021SpringGroup5/issues/662)<br>
 
 9. Task: I created a user and posts for the demo. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/631)<br>
 </details>
