@@ -51,7 +51,7 @@
    Duration: 4 hours<br>
    Type of work: Development<br>
 
-2. Task: I implemented home functionality which returns the latest upcoming event created by the user who the current user follows. For this reason, I also created the Follow table which stores the follower-following user pairs. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/520)<br>
+2. Task: I implemented get badges owned by the user and home functionality which returns the latest upcoming event created by the user who the current user follows. For this reason, I also created the Follow table which stores the follower-following user pairs. The issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/520)<br>
    Duration: 1,5 hours<br>
    Type of work: Development<br>
 
