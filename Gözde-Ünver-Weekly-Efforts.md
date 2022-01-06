@@ -16,7 +16,9 @@
 
 7. Task: I wrote down my personal effort in the group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/663)<br>
 
-7. Task: I wrote down API calls of the functions I created using activity stream. Issue is [here]( https://github.com/bounswe/2021SpringGroup5/issues/662)<br>
+8. Task: I wrote down API calls of the functions I created using activity stream. Issue is [here]( https://github.com/bounswe/2021SpringGroup5/issues/662)<br>
+
+9. Task: I created a user and posts for the demo. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/631)<br>
 </details>
 
 
