@@ -47,6 +47,10 @@ Backend endpoint: http://3.122.41.188:8000/post/chane_event_post/<br>
 This function changes values of the fields that user modified on the equipment post. These fields can be name of the post, sport name that is related to this equipment post, description of the post, longitude and latitude of the post, link of the post. <br>
 Backend endpoint: http://3.122.41.188:8000/post/change_equipment_post/<br>
 
+## Postpone event
+This functionality basically postpones an event. This is a 'patch' request. It basically get two fundamental information. Event id and new date. After necessary checks are done, new date is saved to database and information of the event will be returned as response.<br>
+Backend endpoint: http://3.122.41.188:8000/post/postpone_event/<br>
+
 ## Apply to event
 This function basically creates an entry in 'Application' table if necessarry conditions are met. Function checks if event post is available to apply. After that function creates an entry and its field 'status' is 'waiting' or 'inadequate' (if applicants skill level is not adequate then status will be inadequate) and 'applicant_type' 'player'. In return it responses with a success message.<br>
 Backend endpoint: http://3.122.41.188:8000/post/apply_to_event/<br>
@@ -58,6 +62,18 @@ Backend endpoint: http://3.122.41.188:8000/post/spectate_to_event/<br>
 ## Accept applications
 This function just updates an application entry. If necessarry conditions are met, field 'status' become 'accepted' (from 'waiting' or 'inadequate'). In return it responses with a success message.<br>
 Backend endpoint: http://3.122.41.188:8000/post/accept_application/<br>
+
+## Reject applications
+This function just updates an application entry. Field 'status' become 'rejected' (from 'waiting' or 'inadequate'). In return it responses with a success message.<br>
+Backend endpoint: http://3.122.41.188:8000/post/reject_application/<br>
+
+## Create event comment
+This functionality creates a comment for an event post. It is a post request and it needs event id. It creates a comment and the comment will be shown in event details page.<br>
+Backend endpoint: http://3.122.41.188:8000/post/create_event_comment/<br>
+
+## Create equipment comment
+This functionality creates a comment for an equipment post. It is a post request and it needs equipment post id. It creates a comment and the comment will be shown in equipment post details page.<br>
+Backend endpoint: http://3.122.41.188:8000/post/create_equipment_comment/<br>
 
 ## Search event post
 This function allows to search for an equipment post. You can provide a search keyword, a sort function results are sorted by location or by created date (default is date), and a filter function. All filter shoices are optional. In filter function you can filter posts by location and a radius, by sport type, by date interval. Also if you do not provide a search keyword function brings you all posts. The function retuns a sorted list contains events.<br>
