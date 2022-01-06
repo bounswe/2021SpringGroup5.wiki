@@ -1,10 +1,10 @@
 # 451
 <details>
 <summary>Weekly effort (04.01.2022-11.01.2022)</summary>
-
+1. Task:
 </details>
 
-1. Task:
+
 <details>
 <summary>Weekly effort (28.12.2021-04.01.2022)</summary>
 
@@ -36,10 +36,14 @@
    Duration: 30 mins<br>
    Type of work: Review<br>
 
-8. Task: I continuously deployed backend to Amazon. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/584)<br>
+8. Task: I deleted badge selection from create event posts. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/666)<br>
+   Duration: 30 mins<br>
+   Type of work: Development<br>
+
+9. Task: I continuously deployed backend to Amazon. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/584)<br>
    Type of work: Deployment<br>
 
-9. Task: I created the final release tag of our project and emailed it to the account of this course. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/658)<br>
+10. Task: I created the final release tag of our project and emailed it to the account of this course. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/658)<br>
    Duration: 2 mins<br>
    Type of work: Project release<br>
 </details>
