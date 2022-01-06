@@ -1,6 +1,69 @@
 # 451
 
 <details>
+<summary>Weekly Effort (04.01.2022-10.01.2022)</summary>
+
+* Task: Preparing and Performing Web App Demo [issue](https://github.com/bounswe/2021SpringGroup5/issues/657) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Demo <br/> 
+
+* Task: Preparing Individual Final Milestone Report [issue](https://github.com/bounswe/2021SpringGroup5/issues/665) <br/>
+  Duration: 3.5 hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Manuals [issue](https://github.com/bounswe/2021SpringGroup5/issues/557) <br/>
+  Duration: X hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Web App Screenshots [issue](https://github.com/bounswe/2021SpringGroup5/issues/556) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Features in Scenario [issue](https://github.com/bounswe/2021SpringGroup5/issues/555) <br/>
+  Duration: X hours <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report -  Personal Summary of Work Done [issue](https://github.com/bounswe/2021SpringGroup5/issues/554) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Reporting Requirements [issue](https://github.com/bounswe/2021SpringGroup5/issues/553) <br/>
+  Duration: 15 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Creating Realistic Posts [issue](https://github.com/bounswe/2021SpringGroup5/issues/552) <br/>
+  Duration: 1 hour <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Project Description [issue](https://github.com/bounswe/2021SpringGroup5/issues/551) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+* Task: Contributing to Group Final Milestone Report - Editing & Linking Wiki Page [issue](https://github.com/bounswe/2021SpringGroup5/issues/550) <br/>
+  Duration: 30 minutes <br/>
+  Type of work: Documentation <br/> 
+
+</details>
+
+<details>
+<summary>Weekly Effort (28.12.2021-03.01.2022)</summary>
+
+* Task: <br/>
+  Duration:  <br/>
+  Type of work: <br/> 
+
+</details>
+
+<details>
+<summary>Weekly Effort (21.12.2021-27.12.2021)</summary>
+
+* Task: <br/>
+  Duration:  <br/>
+  Type of work: <br/> 
+
+</details>
+
+<details>
 <summary>Weekly Effort (14.12.2021-20.12.2021)</summary>
 
 * Task: Attending Second Customer Meeting & Giving Feedback to 3 Groups <br/>
