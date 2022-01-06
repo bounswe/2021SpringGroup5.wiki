@@ -1,6 +1,7 @@
 # 451
 <details>
 <summary>Weekly effort (04.01.2022-11.01.2022)</summary>
+
 1. Task: I wrote backend part of the system manual. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/544)<br>
 
 2. Task: I wrote the status of requirements that I completed or not completed to our group report. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/664)<br>
@@ -9,7 +10,7 @@
 
 4. Task: I wrote the definitions of those functions in our API documentation wiki page. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/659)<br>
 
-5. Task: I wrote how to start runing docker to start the backend server in our system manual wiki page. Issue is[here](https://github.com/bounswe/2021SpringGroup5/issues/544)<br>
+5. Task: I wrote how to start running docker to start the backend server in our system manual wiki page. Issue is[here](https://github.com/bounswe/2021SpringGroup5/issues/544)<br>
 
 6. Task: I created event and equipment posts for our database dump. Issue is [here](https://github.com/bounswe/2021SpringGroup5/issues/661)<br>
 
