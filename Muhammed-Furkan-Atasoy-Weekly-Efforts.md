@@ -472,7 +472,246 @@ I filled the part:
 - I documented it according to Github issues.
 
 
+## Week 13 - 14.12.2021 / 21.12.2021
 
+---
+
+### Test deployed server after milestone 2
+
+- https://github.com/bounswe/2021SpringGroup5/issues/508
+
+**Description of my personal contribution:**
+
+- I and **[@salih997](https://github.com/salih997)** tested the connection for search pages between the frontend and the backend.
+
+### Take Frontend Meeting Note #5
+
+- https://github.com/bounswe/2021SpringGroup5/issues/513
+
+**Description of my personal contribution:**
+
+- I wrote frontend meeting note 5. It can be accessed from [here](https://github.com/bounswe/2021SpringGroup5/wiki/Frontend-Meeting-%235-Notes-24.12.2021). I added it to wiki sidebar.
+
+### Decide API calls for equipment search
+
+- https://github.com/bounswe/2021SpringGroup5/issues/565
+
+**Description of my personal contribution:**
+
+- I talked with **[@salih997](https://github.com/salih997)** and decided to fields of equipment search and save it to [google-docs](https://docs.google.com/spreadsheets/d/1nTP6YCbftro9izp67gA3ic5Sz3R2mvjUxVNsyxNVQIk/edit#gid=0).
+- Request will be POST request and frontend needs to send these information to backend:
+    - active
+    - searchQuery
+    - isSortedByLocation
+    - location
+    - date
+    - isNotActive
+
+### Correct Missing Fields of Event Search Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/566
+- https://github.com/bounswe/2021SpringGroup5/pull/586
+- https://github.com/bounswe/2021SpringGroup5/pull/586/commits/ca3638a07b9e4a148dd7dee99507621ad59f1a4d
+
+**Description of my personal contribution:**
+
+- I corrected the missing fields on the event search page. Now, instead of sport id, the frontend shows sports category and sport date correctly. I pushed the changes to the search-screen branch and I opened a pull request.
+
+### Implement Equipment Search Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/567
+- https://github.com/bounswe/2021SpringGroup5/pull/586
+- https://github.com/bounswe/2021SpringGroup5/pull/586/commits/ca3638a07b9e4a148dd7dee99507621ad59f1a4d
+
+**Description of my personal contribution:**
+
+- I implemented Sort Ui and Sort functionality. I used Menu component of the Material-ui.
+- I used the previous implementation of mine for the data component
+- I used the previous implementation of mine for the map component
+- I communicated with **[@salih997](https://github.com/salih997)** for the backend endpoint. We planned the API as we did last time for the event search page and I connected the frontend to the backend with these pieces of information.
+- I finished the overall layout and UI of search page and I created a pull request for the changes.
+
+## Week 14 - 21.12.2021 / 28.12.2021
+
+---
+
+### Implement Home Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/587
+- https://github.com/bounswe/2021SpringGroup5/pull/610
+- https://github.com/bounswe/2021SpringGroup5/pull/625
+- https://github.com/bounswe/2021SpringGroup5/pull/610/commits/e7b526630a6b24147a9bfde92fd6c33da029858d
+- https://github.com/bounswe/2021SpringGroup5/pull/610/commits/2e7b1090ee93f334fbe081f87f69f048dbeaa290
+- https://github.com/bounswe/2021SpringGroup5/pull/610/commits/37d61a2feea5f25ff9fcf3e6a4e3d16d3bb56e28
+- https://github.com/bounswe/2021SpringGroup5/pull/610/commits/272a1955414532449450d6860fdfce85e61012bc
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/35072feaa514f86a636231b7693df25078d11235
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/359a33b76ebf7ac7fcbe47a7c5fba5219a6c2a2e
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/e91ae91b8004cbdfa54348f119576c5cc564626c
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/339bd2a8d239465ed53cf4f7ff1c9ce615f74063
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/f1493f5b3d0fbb044cc78df909bb29dbf8b89eb2
+
+**Description of my personal contribution:**
+
+- I implemented UI of the home page. It includes the Cards layout and the title. the Cards layout consists of pieces of information as capacity, time, title, category, and photo.
+- I implemented navigation functionality and I wrote an effect hook to fetch upcoming events from the backend when the lifecycle of the component starts.
+- I communicated with **[@umutgun17](https://github.com/umutgun17)** for the missing part of the home page. Umut will implement the rest of the home page.
+- I resolved the conflicts caused by the **[@umutgun17](https://github.com/umutgun17)** last pull request on the same page.
+- I changed the UI of the home page: the part that Umut implemented. Because it was inconsistent with my UI.
+- I resolved the bug caused by incompatibility with the other branch.
+- I opened a new branch called home-screen-backend for the connection with the backend (the part I replaced the mock data with the real data)
+
+### Implement Send Badge Functionality
+
+- https://github.com/bounswe/2021SpringGroup5/issues/568
+- https://github.com/bounswe/2021SpringGroup5/pull/639
+- https://github.com/bounswe/2021SpringGroup5/pull/639/commits/63dab16bec6f6116f77ae67452d064d3392ca6ee
+- https://github.com/bounswe/2021SpringGroup5/pull/639/commits/c6b7e31ada7d46ac21ad9911170f3eba556f69a8
+
+**Description of my personal contribution:**
+
+- I implemented the UI of Badge. I used a menu to show badges and a button to open that menu.
+- I implemented the functionality to fetch all badges. I communicated with **[@e7hdk](https://github.com/e7hdk)** and sent get request to the endpoint. Then, I used the list to show the names of the badges. I also implemented a effect hook to fetch all badges at the beginning of lifecycle
+- I implemented the functionality to send a badge when the name is clicked. I sent a post request to the endpoint with the user id and badge name.
+- I implemented the functionality to check whether event time is passed or not. If it is passed, the badge buttons will not be shown.
+- I communicated with **[@zudiay](https://github.com/zudiay)** and I will add the badge component to participant list UI tomorrow.
+
+### Decide API Calls of Badge functionalities
+
+- https://github.com/bounswe/2021SpringGroup5/issues/569
+
+**Description of my personal contribution:**
+
+- @e7hdk, @cagin24, and I talked about API and we decided on necessary inputs and outputs and also request types for badge functionalities.
+    - sendBadge function is POST method and the frontend will send eventId, userId, and badgeWikiId to the backend. Then, the backend will return success or error.
+    - getAllBadges function is GET method and the frontend send authentication token to the backend and the backend will return lists of all available badges with name, description and id fields
+- The API call examples can be found in [google-docs](https://docs.google.com/spreadsheets/d/1nTP6YCbftro9izp67gA3ic5Sz3R2mvjUxVNsyxNVQIk/edit#gid=0)
+
+## Week 15 - 28.12.2021 / 05.12.2021
+
+---
+
+### Implement Map functionality and UI for Create Event and Equipment Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/570
+- https://github.com/bounswe/2021SpringGroup5/pull/615
+- https://github.com/bounswe/2021SpringGroup5/pull/615/commits/61aedfb2fa600fd152040b772243a5997365e992
+- https://github.com/bounswe/2021SpringGroup5/pull/615/commits/b670498dfb0979b293e5d7db35b1549da326a6e6
+
+**Description of my personal contribution:**
+
+- I implemented the functionality of choosing a location and saving it as a state.
+- I implemented a modal component of the map it will be shown when someone clicks to 'open map' button.
+- I communicated with **[@umutgun17](https://github.com/umutgun17)** about inserting components.
+- I edit the implementation of the state changes. Now, it is compatible with what Umut wrote on Create Event Page.
+- I created a pull request @umutgun17 will review it.
+
+### Writing Test for Send Badge functionalities
+
+- https://github.com/bounswe/2021SpringGroup5/issues/588
+- https://github.com/bounswe/2021SpringGroup5/pull/639
+- https://github.com/bounswe/2021SpringGroup5/pull/639/commits/63dab16bec6f6116f77ae67452d064d3392ca6ee
+
+**Description of my personal contribution:**
+
+- I wrote the unit test which checks that event date didn't pass and users are trying to send badges (in this case send badge button should not be seen)
+
+### Writing Test for Equipment Search Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/589
+- https://github.com/bounswe/2021SpringGroup5/pull/622
+- https://github.com/bounswe/2021SpringGroup5/pull/622/commits/ad6ccb60993ea73936485fbad19bb967b3197e0a
+
+**Description of my personal contribution:**
+
+- I wrote the test for date functionality and map radius functionality.
+
+### Writing Test for Map functionality of Create Event Page and Create Equipment Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/590
+- https://github.com/bounswe/2021SpringGroup5/pull/615
+- https://github.com/bounswe/2021SpringGroup5/pull/656
+- https://github.com/bounswe/2021SpringGroup5/pull/615/commits/b670498dfb0979b293e5d7db35b1549da326a6e6
+- https://github.com/bounswe/2021SpringGroup5/pull/656/commits/907afae64843ba4fee34d3e356b0558750f4f617
+
+**Description of my personal contribution:**
+
+- I wrote the test for the map can be seen properly and a marker will be shown when the map is clicked for Create Event Page and Create Equipment Page.
+
+### Writing Test for Home Page
+
+- https://github.com/bounswe/2021SpringGroup5/issues/591
+- https://github.com/bounswe/2021SpringGroup5/pull/625
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/35072feaa514f86a636231b7693df25078d11235
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/1aa0da8a50350179de466907d366bff581733f13
+
+**Description of my personal contribution:**
+
+- I wrote the unit test which checks that if there is any post from followed users it is shown correctly or not
+
+### Helping Authentication Token Issue
+
+- https://github.com/bounswe/2021SpringGroup5/issues/612
+- https://github.com/bounswe/2021SpringGroup5/pull/613
+- https://github.com/bounswe/2021SpringGroup5/pull/625
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/1c89de0193322754bb70948f5920c4109fe1fff6
+
+**Description of my personal contribution:**
+
+- I made a meeting with the backend team to help Didem. After two hours of trying to find what caused the problem, I proposed to change the token functionalities of the backend because that one was incompatible with React.
+- The backend team change the token functionalities but the problem couldn't be solved. After debugging, I proposed to change the Authentication header to Authorization which is a default name for the header.
+- I also added the authorization token to the local storage of the browser. In this way, a user doesn't need to log in every time he/she closes the browser.
+
+### Implement Logout functionality
+
+- https://github.com/bounswe/2021SpringGroup5/issues/634
+- https://github.com/bounswe/2021SpringGroup5/pull/625
+- https://github.com/bounswe/2021SpringGroup5/pull/625/commits/9f02202aab052f2de97dad4601a05b376c9b58a6
+
+**Description of my personal contribution:**
+
+- I implemented logout functionalities as described above.
+
+### Review pull request: feature/final-fixes
+
+- https://github.com/bounswe/2021SpringGroup5/issues/669
+- https://github.com/bounswe/2021SpringGroup5/pull/655
+- https://github.com/bounswe/2021SpringGroup5/pull/651
+- https://github.com/bounswe/2021SpringGroup5/pull/648
+
+**Description of my personal contribution:**
+
+There were three different pull requests concerning the same issue. I reviewed all of the pull requests by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+### Review pull request: mixed page, feature, bugs
+
+- https://github.com/bounswe/2021SpringGroup5/issues/670
+- https://github.com/bounswe/2021SpringGroup5/pull/643
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request. I also resolved the conflicts.
+
+### Review pull request: bugfix/tokens
+
+- https://github.com/bounswe/2021SpringGroup5/issues/671
+- https://github.com/bounswe/2021SpringGroup5/pull/613
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error. There was one conflict. I resolved it. The other things work as expected so I merged the pull request.
+
+### Review pull request: hompage implementation
+
+- https://github.com/bounswe/2021SpringGroup5/issues/672
+- https://github.com/bounswe/2021SpringGroup5/pull/606
+
+**Description of my personal contribution:**
+
+- I reviewed the pull request by running code in the local and reviewing the code to see if there are any missing parts. I couldn't find any error so I merged the pull request.
+
+## Week 16 - 05.12.2021 / 12.12.2021
+
+---
 
 
 
