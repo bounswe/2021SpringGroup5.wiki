@@ -3,6 +3,10 @@
 <details>
 <summary>Weekly Effort (04.01.2022-10.01.2022)</summary>
 
+* Task: Making Final Fixes on Frontend [issue](https://github.com/bounswe/2021SpringGroup5/issues/647) [PR1](https://github.com/bounswe/2021SpringGroup5/pull/648) [PR2](https://github.com/bounswe/2021SpringGroup5/pull/651) [PR3](https://github.com/bounswe/2021SpringGroup5/pull/655) <br/>
+  Duration: 45 minutes <br/>
+  Type of work: Development <br/> 
+
 * Task: Preparing and Performing Web App Demo [issue](https://github.com/bounswe/2021SpringGroup5/issues/657) <br/>
   Duration: 3 hours <br/>
   Type of work: Demo <br/> 
@@ -48,23 +52,32 @@
 <details>
 <summary>Weekly Effort (28.12.2021-03.01.2022)</summary>
 
-* Task: Reviewing PR 653[issue](https://github.com/bounswe/2021SpringGroup5/issues/654) <br/>
+
+* Task: Connecting Frontend App to Backend [issue](https://github.com/bounswe/2021SpringGroup5/issues/614) [PR](https://github.com/bounswe/2021SpringGroup5/pull/635) <br/>
+  Duration: 3 hours <br/>
+  Type of work: Development <br/> 
+
+* Task: Solving Token Issue [issue](https://github.com/bounswe/2021SpringGroup5/issues/611) [PR](https://github.com/bounswe/2021SpringGroup5/pull/613) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Bugfix, research, development <br/> 
+
+* Task: Reviewing PR 653 [issue](https://github.com/bounswe/2021SpringGroup5/issues/654) <br/>
   Duration: 10 minutes <br/>
   Type of work: Review <br/> 
 
-* Task: Reviewing PR 639[issue](https://github.com/bounswe/2021SpringGroup5/issues/640) <br/>
+* Task: Reviewing PR 639 [issue](https://github.com/bounswe/2021SpringGroup5/issues/640) <br/>
   Duration: 20 minutes <br/>
   Type of work: Review <br/> 
 
-* Task: Reviewing PR 625[issue](https://github.com/bounswe/2021SpringGroup5/issues/638) <br/>
+* Task: Reviewing PR 625 [issue](https://github.com/bounswe/2021SpringGroup5/issues/638) <br/>
   Duration: 15 minutes <br/>
   Type of work: Review <br/> 
 
-* Task: Reviewing PR 610[issue](https://github.com/bounswe/2021SpringGroup5/issues/617) <br/>
+* Task: Reviewing PR 610 [issue](https://github.com/bounswe/2021SpringGroup5/issues/617) <br/>
   Duration: 10 minutes <br/>
   Type of work: Review <br/> 
 
-* Task: Reviewing PR 586[issue](https://github.com/bounswe/2021SpringGroup5/issues/598) <br/>
+* Task: Reviewing PR 586 [issue](https://github.com/bounswe/2021SpringGroup5/issues/598) <br/>
   Duration: 5 minutes <br/>
   Type of work: Review <br/> 
 </details>
