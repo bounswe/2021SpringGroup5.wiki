@@ -14,3 +14,12 @@ System requirements: Linux, Windows or Macos operating system and a web browser 
 - Navigate to the frontend/app folder in the project folder.
 - Run the command: `npm install` which installs all required packages.
 - Run the command `npm start` which starts the application in the localhost:8000.
+
+## Android initialization
+- Download and install [Android Studio](https://developer.android.com/studio)
+- Open Android Studio and open AVD Manager
+- Click "Create Virtual Device", select "Pixel 4" and click "Next"
+- Download system image "S" if necessary, select it and click "Next" and "Finish"
+- Click "Launch AVD in the emulator" button under "Actions" column
+- Drag and drop "2021SpringGroup5-0.9/project/android/app/build/app/outputs/flutter-apk/app.apk" to the emulator
+- In the emulator, locate "ludo_app" and open it
