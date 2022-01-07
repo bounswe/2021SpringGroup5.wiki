@@ -21,5 +21,5 @@ System requirements: Linux, Windows or Macos operating system and a web browser 
 - Click "Create Virtual Device", select "Pixel 4" and click "Next"
 - Download system image "S" if necessary, select it and click "Next" and "Finish"
 - Click "Launch AVD in the emulator" button under "Actions" column
-- Drag and drop "2021SpringGroup5-0.9/project/android/app/build/app/outputs/flutter-apk/app.apk" to the emulator
+- Drag and drop "project/android/app/build/app/outputs/flutter-apk/app-release.apk" to the emulator
 - In the emulator, locate "ludo_app" and open it
