@@ -3,12 +3,12 @@
 ## (03.01.2022 - 09.01.2022)
 
 1. Task: I attended final milestone meeting and presented the final stage of android app.<br>
-   Duration: 1 hours<br>
+   Duration: 1 hour<br>
    Type of work: Meeting<br>
 
 1. Task: I arranged the scenario for the final presentation and reviewed it.<br>
    Duration: 2 hours<br>
-   Type of work: Presentation, Review<br>
+   Type of work: Presentation<br>
 
 1. Task: I fixed android request headers which had became obsolete by backend changes. Issue: [#626](https://github.com/bounswe/2021SpringGroup5/issues/626)<br>
    Duration: 4 hours<br>
@@ -23,12 +23,16 @@
    Type of work: Development<br>
 
 1. Task I contributed to final project deliverables. Issue: [#558](https://github.com/bounswe/2021SpringGroup5/issues/558)<br>
-   Duration: 1 hours<br>
+   Duration: 1 hour<br>
    Type of work: Documentation<br>
 
 1. Task I prepared individual milestone 3 report.<br>
    Duration: 2 hours<br>
    Type of work: Documentation<br>
+
+1. Task: I reviewed Kemal's pull request: [#650](https://github.com/bounswe/2021SpringGroup5/pull/650)<br>
+   Duration: 0.5 hour<br>
+   Type of work: Review<br>
 
 ## (27.12.2021 - 02.01.2022)
 
@@ -36,17 +40,22 @@
    Duration: 2 hours<br>
    Type of work: Meeting<br>
 
-2. Task: I finished search, filter page, user profile and main event pages. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
+1. Task: I finished search, filter page, user profile and main event pages. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
    Duration: 10 hours<br>
    Type of work: Development<br>
 
-2. Task: I finished event create page and added photo functionality. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
+1. Task: I finished event create page and added photo functionality. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
    Duration: 5 hours<br>
    Type of work: Development<br>
 
-3. Task: I implemented logout functionality. Issue: [#585](https://github.com/bounswe/2021SpringGroup5/issues/585)<br>
-   Duration: 1 hour<br>
+1. Task: I implemented logout functionality. Issue: [#585](https://github.com/bounswe/2021SpringGroup5/issues/585)<br>
+   Duration: 1.5 hour<br>
    Type of work: Development<br>
+
+1. Task: I reviewed Kemal's pull request: [#583](https://github.com/bounswe/2021SpringGroup5/pull/583)<br>
+   Duration: 1 hour<br>
+   Type of work: Review<br>
+
 
 ## (20.12.2021 - 26.12.2021)
 
