@@ -1,5 +1,71 @@
 # 451
 
+## (03.01.2022 - 09.01.2022)
+
+1. Task: I attended final milestone meeting and presented the final stage of android app.<br>
+   Duration: 1 hours<br>
+   Type of work: Meeting<br>
+
+1. Task: I arranged the scenario for the final presentation and reviewed it.<br>
+   Duration: 2 hours<br>
+   Type of work: Presentation, Review<br>
+
+1. Task: I fixed android request headers which had became obsolete by backend changes. Issue: [#626](https://github.com/bounswe/2021SpringGroup5/issues/626)<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+1. Task: I connected event post details to backend. Issue: [#641](https://github.com/bounswe/2021SpringGroup5/issues/641) PR: [#642](https://github.com/bounswe/2021SpringGroup5/pull/642)<br>
+   Duration: 6 hours<br>
+   Type of work: Development<br>
+
+1. Task I finished user profile screen. PR: [#632](https://github.com/bounswe/2021SpringGroup5/pull/632)<br>
+   Duration: 3 hours<br>
+   Type of work: Development<br>
+
+1. Task I contributed to final project deliverables. Issue: [#558](https://github.com/bounswe/2021SpringGroup5/issues/558)<br>
+   Duration: 1 hours<br>
+   Type of work: Documentation<br>
+
+1. Task I prepared individual milestone 3 report.<br>
+   Duration: 2 hours<br>
+   Type of work: Documentation<br>
+
+## (27.12.2021 - 02.01.2022)
+
+1. Task: We had a team meeting on the LAB session.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+2. Task: I finished search, filter page, user profile and main event pages. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
+   Duration: 10 hours<br>
+   Type of work: Development<br>
+
+2. Task: I finished event create page and added photo functionality. PR: [#602](https://github.com/bounswe/2021SpringGroup5/pull/602)<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
+
+3. Task: I implemented logout functionality. Issue: [#585](https://github.com/bounswe/2021SpringGroup5/issues/585)<br>
+   Duration: 1 hour<br>
+   Type of work: Development<br>
+
+## (20.12.2021 - 26.12.2021)
+
+1. Task: We had a team meeting on the LAB session.<br>
+   Duration: 2 hours<br>
+   Type of work: Meeting<br>
+
+1. Task: I started working on remaining features. Issue: [#559](https://github.com/bounswe/2021SpringGroup5/issues/559)<br>
+   Duration: 6 hours<br>
+   Type of work: Development<br>
+
+1. Task: I figured out how to pass data to parent widget.<br>
+   Duration: 4 hours<br>
+   Type of work: Development<br>
+
+1. Task: I worked on connecting filter page to the backend. Issue: [#534](https://github.com/bounswe/2021SpringGroup5/issues/534)<br>
+   Duration: 5 hours<br>
+   Type of work: Development<br>
+
 ## (13.12.2021 - 19.12.2021)
 
 1. Task: I attended customer milestone meeting and gave feedback to other groups.<br>
