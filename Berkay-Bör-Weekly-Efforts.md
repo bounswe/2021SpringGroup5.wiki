@@ -10,7 +10,7 @@
    Duration: 2 hours<br>
    Type of work: Presentation<br>
 
-1. Task: I fixed android request headers which had became obsolete by backend changes. Issue: [#626](https://github.com/bounswe/2021SpringGroup5/issues/626)<br>
+1. Task: I fixed android request headers which had became obsolete by backend changes. Issue: [#626](https://github.com/bounswe/2021SpringGroup5/issues/626) PR: [#623](https://github.com/bounswe/2021SpringGroup5/issues/626)<br>
    Duration: 4 hours<br>
    Type of work: Development<br>
 
