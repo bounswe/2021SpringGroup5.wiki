@@ -1,4 +1,70 @@
 # 451
+
+<details>
+<summary>Weekly Effort (04.01.2022-10.01.2022)</summary>
+
+* Task: [Write Individual Milestone 3 Report](https://github.com/bounswe/2021SpringGroup5/issues/684) <br/>
+  Duration: 3 hour <br/>
+  Type of work: Documentation <br/>
+
+* Task: Writing Group Report <br/>
+  Duration: 2.5 hours <br/>
+  Type of work: Documentation <br/>
+
+</details>
+
+
+<details>
+<summary>Weekly Effort (28.12.2021-03.01.2022)</summary>
+
+* Task: Reviewing Furkan and Didem Pull Requests <br/>
+  Duration: 1 hour <br/>
+  Type of work: Review <br/>
+
+* Task: [Implementing Equipment Post Detail Page ](https://github.com/bounswe/2021SpringGroup5/issues/687) <br/>
+  Duration: 3.5 hours <br/>
+  Type of work: Development <br/>
+
+* Task: [Unit Test for Equipment Post Detail Page ](https://github.com/bounswe/2021SpringGroup5/issues/681) <br/>
+  Duration: 1.5 hours <br/>
+  Type of work: Testing <br/>
+
+* Task: [Apply Feature on Event Page  ](https://github.com/bounswe/2021SpringGroup5/issues/688) <br/>
+  Duration: 2.5 hours <br/>
+  Type of work: Development <br/>
+
+* Task: [Unit Test for Apply Feature ](https://github.com/bounswe/2021SpringGroup5/issues/682) <br/>
+  Duration: 1 hours <br/>
+  Type of work: Testing <br/>
+
+* Task: [Attend Demo Presantation ](https://github.com/bounswe/2021SpringGroup5/issues/683) <br/>
+  Duration: 1 hours <br/>
+  Type of work: Meeting <br/>
+
+* Task: Fixed Bugs <br/>
+  Duration: 1 hours <br/>
+  Type of work: Development <br/>
+
+</details>
+
+
+<details>
+<summary>Weekly Effort (21.12.2021-27.12.2021)</summary>
+
+* Task: [Connect Event Detail Page with Backend ](https://github.com/bounswe/2021SpringGroup5/issues/685) <br/>
+  Duration: 5 hours <br/>
+  Type of work: Development <br/>
+
+* Task: [API Meeting ](https://github.com/bounswe/2021SpringGroup5/issues/680) <br/>
+  Duration: 45 minutes <br/>
+  Type of work: Meeting <br/>
+
+* Task: [Creating Equipment Post Page ](https://github.com/bounswe/2021SpringGroup5/issues/686) <br/>
+  Duration: 4 hours <br/>
+  Type of work: Development <br/>
+
+</details>
+
 <details>
 <summary>Weekly Effort (14.12.2021-20.12.2021)</summary>
 
