@@ -711,9 +711,87 @@ There were three different pull requests concerning the same issue. I reviewed a
 
 ## Week 16 - 05.12.2021 / 12.12.2021
 
----
+### 20) Write individual milestone 3 report
 
+- https://github.com/bounswe/2021SpringGroup5/issues/673
 
+**Description of my personal contribution:**
+
+- I wrote personal milestone report as described.
+
+### 21) Contribute Group Milestone: Individual Efforts
+
+- https://github.com/bounswe/2021SpringGroup5/issues/674
+
+**Description of my personal contribution:**
+
+- I filled the individual efforts.
+
+### 22) Contribute Group Milestone: System manual
+
+- https://github.com/bounswe/2021SpringGroup5/issues/675
+
+**Description of my personal contribution:**
+
+- I filled the system requirements and required packages for the react app.
+
+### 23) Contribute Group Milestone: Create Database Instances
+
+- https://github.com/bounswe/2021SpringGroup5/issues/676
+
+**Description of my personal contribution:**
+
+- I did the as described, it is as follow:
+    
+    events created and commented
+    
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/34](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/34)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/35](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/35)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/36](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/36)
+    
+    equipments created
+    
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/14](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/14)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/13](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/13)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/12](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/equipmentDetail/12)
+    
+    commented and applied
+    
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/24](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/24)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/28](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/28)
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/30](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/30)
+    - 
+    
+    commented
+    
+    - [http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/22](http://cmpe451-frontend.s3-website.us-east-2.amazonaws.com/eventDetail/22)
+
+### 24) Contribute Group Milestone: Create Readme file for the frontend
+
+- https://github.com/bounswe/2021SpringGroup5/issues/677
+- https://github.com/bounswe/2021SpringGroup5/commit/ae86c5238c66c60f33d39da62b1442b22edda8a6
+
+**Description of my personal contribution:**
+
+- I created readme file for the frontend. It can be found [here](https://github.com/bounswe/2021SpringGroup5/blob/master/project/README.md).
+
+### 25) Contribute Group Milestone: Status of requirements I completed, URI to the code in the project repository, Screenshots of all implemented Web interfaces
+
+- https://github.com/bounswe/2021SpringGroup5/issues/678
+
+**Description of my personal contribution:**
+
+- I wrote the status of requirements for the parts I did (search, header, sidebar, badge, homepage).
+- I inserted the URI to the report.
+- I added screenshots of the UI for the pages I did to the group milestone.
+
+### 26) Contribute Group Milestone: Describe the scenario with references for search part (frontend)
+
+- https://github.com/bounswe/2021SpringGroup5/issues/679
+
+**Description of my personal contribution:**
+
+I described the scenario as described above.
 
 
 
