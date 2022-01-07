@@ -106,3 +106,24 @@ Backend endpoint: http://3.122.41.188:8000/home/<br>
 ## Badges owned by a user
 This function returns the badges owned by the given user<br>
 Backend endpoint: http://3.122.41.188:8000/getBadgesOwnedByUser/<br>
+
+## Get all badges
+This function returns all badges that created<br>
+Backend endpoint: http://3.122.41.188:8000/post/get_all_badges/<br>
+
+## Send Badge
+This function sends badge from user to given user<br>
+Backend endpoint: http://3.122.41.188:8000/post/send_badge/<br>
+
+## Follow
+This function make user following to given user<br>
+Backend endpoint: http://3.122.41.188:8000/follow/<userId> <br>
+
+## Unfollow
+This function make user non-following to given user<br>
+Backend endpoint: http://3.122.41.188:8000/unfollow/<userId> <br>
+
+## Get Profile
+This function returns all events, equipments, badges, sports and credentials of given user<br>
+Backend endpoint: http://3.122.41.188:8000/profile/<userId> <br>
+
