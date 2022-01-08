@@ -213,6 +213,63 @@ Duration: 3 hours<br>
 Type of work: Documentation<br>
 </details>
 
+<details>
+<summary>  Week 11 (21.11.2021-28.12.2021)</summary>
+
+1.Task: I tried to get information about authentication methods<br>
+Duration: 2 hours<br>
+Type of work: Studying<br>
+
+</details>
+
+<details>
+<summary>  Week 12 (28.11.2021-04.01.2022)</summary>
+
+1.Task: Implementing Get Event and Get Equipment Post Of user Functions<br>
+Duration: 1 hour<br>
+Type of work: Development<br>
+
+2.Task: Implementing send Badge and get All Badges Functions#2 Report<br>
+Duration: 1 hour<br>
+Type of work: Development<br>
+
+3.Task: Implementing Follow Function<br>
+Duration: 1 hour<br>
+Type of work: Development<br>
+
+4.Task: Resolving Bugs in Project<br>
+Duration: 2 hours<br>
+Type of work: Development<br>
+
+5.Task: Changing Authentication<br>
+Duration: 2 hours<br>
+Type of work: Development<br>
+
+6.Task: Review Pull requests<br>
+Duration: 1 hour<br>
+Type of work: Review<br>
+
+6.Task: Review Pull requests<br>
+Duration: 1 hour<br>
+Type of work: Review<br>
+</details>
+
+<details>
+<summary>  Week 13 (04.01.2022-11.01.2022)</summary>
+
+1.Task: Wrote 3 Most Important API calls<br>
+Duration: 1 hour<br>
+Type of work: Documentation<br>
+
+2.Task: Wrote personal effort to group report<br>
+Duration: 1 hour<br>
+Type of work: Documentation<br>
+
+3.Task: Wrote API documentation<br>
+Duration: 1 hour<br>
+Type of work: Documentation<br>
+</details>
+
 # 352
 <details>
  <summary>Week 1 (22.03.2021 - 28.03.2021)</summary>
