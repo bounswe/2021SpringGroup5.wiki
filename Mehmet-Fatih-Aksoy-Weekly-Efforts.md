@@ -249,7 +249,7 @@ Type of work: Development<br>
 Duration: 1 hour<br>
 Type of work: Review<br>
 
-6.Task: Review Pull requests<br>
+7.Task: Review Pull requests<br>
 Duration: 1 hour<br>
 Type of work: Review<br>
 </details>
