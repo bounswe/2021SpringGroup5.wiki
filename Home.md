@@ -32,7 +32,7 @@ We are senior students at Boğaziçi University. We are CMPE 451/352 Group 5.
 * [Zuhal Didem Aytaç](https://github.com/zudiay)
 
 ## Documentation
-* [User Manual]()
+* [User Manual](https://github.com/bounswe/2021SpringGroup5/wiki/User-Manual)
 * [System Manual](https://github.com/bounswe/2021SpringGroup5/wiki/System-manual)
 * [Project plan](https://github.com/bounswe/2021SpringGroup5/blob/master/deliverables/cmpe451-project-plan.jpg)
 * [Issues](https://github.com/bounswe/2021SpringGroup5/issues)
