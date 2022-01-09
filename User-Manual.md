@@ -54,34 +54,34 @@
 
 ### Search
 
-- After login, navigate to `/search` to search events and equipments.
-- To search equipments, you can navigate with help of the button group which is on the upper center of the page.
-- You can search an event from the search bar. It will search categories and names of the events with given query. Please note that events will be shown according to default filters such as date. Therefore, you need to change interval of the date if you want to see more events.
+- After login, navigate to `/search` to search event and equipment posts.
+- To search equipment posts, you can navigate with help of the button group which is on the upper center of the page.
+- You can search for an event from the search bar. It will search categories and names of the events with a given query. Please note that events will be shown according to default filters such as date. Therefore, you need to change the interval of the date if you want to see more events.
 
 ### Sort
 
-- After login, navigate to `/search` to search events and equipments.
-- To sort equipments, you can navigate with help of the button group which is on the upper center of the page.
+- After login, navigate to `/search` to search events and equipment posts.
+- To sort equipment posts, you can navigate with help of the button group which is on the upper center of the page.
 - You can sort the results with the icon button on the upper left of the page.
 
 ### Filter
 
-- After login, navigate to `/search` to search events and equipments.
-- To filter equipments, you can navigate with help of the button group which is on the upper center of the page.
+- After login, navigate to `/search` to search events and equipment posts.
+- To filter equipment posts, you can navigate with help of the button group which is on the upper center of the page.
 - You can filter the results by clicking the icon button on the upper right of the page.
 - After clicking, a sidebar will be shown.
 - You can use input bars to filter results.
-- You can open a map component by clicking to location button. In the map component, you can click anywhere of the map to choose location and you can change the radius with input bar on the bottom left of the map modal.
+- You can open a map component by clicking to location button. In the map component, you can click anywhere on the map to choose a location and you can change the radius with the input bar on the bottom left of the map modal.
 
 ### Homepage
 
 - After login, navigate to `/home`. (You can also navigate from the user icon on the sidebar)
 - You will see the logo of the application and also a description.
-- You can scroll the page and you will see generic favourite sport categories.
-- You can scroll the page and you will see upcoming events of the followed users. You can click to one of the cards to navigate to event, if there is any.
+- You can scroll the page and you will see generic favorite sports categories.
+- You can scroll the page and you will see upcoming events of the followed users. You can click on one of the cards to navigate to an event if there is any.
 
 ### Send Badge
 
-- After login, navigate to `/eventParticipants/<event_id>` to view an events participants. (You can also navigate from event detail page using the Event Participations button)
-- You can see an icon button to send a badge on the top of the accepted users, if the event time passed.
-- You can click to one of the icon buttons. Then, a menu component will be shown and you can select a badge to send to the clicked user.
+- After login, navigate to `/eventParticipants/<event_id>` to view an events participants. (You can also navigate from the event detail page using the Event Participations button)
+- You can see an icon button to send a badge on the top of the accepted users if the event time passed.
+- You can click on one of the icon buttons. Then, a menu component will be shown and you can select a badge to send to the clicked user.
