@@ -38,3 +38,9 @@
 
 
 ### Comment
+- After login, navigate to ``` /eventDetail/<event_id> ``` to view an event.
+- On the bottom of the page, you can see the comment section.
+- The comment section contains previous comments about that event, with user avatar, username, comment text and comment date.
+- On the bottom of the comment section, you can see a text box. You can type your comment here.
+- You can send your comment using the Submit button. The page will be updated as soon as you click the submit button and your comment will be listed.
+- Same applies to equipment posts, you can navigate via ``` /equipmentDetail/<equipment_post_id> ```
