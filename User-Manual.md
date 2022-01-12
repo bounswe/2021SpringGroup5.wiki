@@ -85,3 +85,72 @@
 - After login, navigate to `/eventParticipants/<event_id>` to view an events participants. (You can also navigate from the event detail page using the Event Participations button)
 - You can see an icon button to send a badge on the top of the accepted users if the event time passed.
 - You can click on one of the icon buttons. Then, a menu component will be shown and you can select a badge to send to the clicked user.
+
+## Android
+
+### Register
+
+- Click `Sign Up` button on the welcome screen.
+- Enter your Name, Surname, Email and click `Sign Up` button.
+- Set Username, Password(twice) and click `Next` button.
+- Enter 2 favorite sports you interested in and corresponding skill levels, then click `Complete Sign Up` button.
+- Validate your account via the link sent to your email.
+
+### Login
+
+- Click `Login` button on the welcome screen.
+- Enter Username and Password.
+- Click `Login` button.
+
+### Profile
+
+- After login, click `Profile` button on the homepage.
+- On the top of profile screen, you can see your profile picture, name, surname, email address, number of followers and followings.
+- Below that, you can see your badges which are earned in previously joined events.
+- Below that, you can see your previously joined events.
+- On the bottom of profile screen, you can click `Logout` button to exit the app.
+
+### Event Details
+
+- On the home page, you can simply access event details by clicking to the `Event Cards`.
+- On the opened page, you can see following details: Event Participants, Owner of Event, Sport Name, Created Date, Description, Lat-Long, Event Date, Participation Limit, Spectator Limit, Event Rules, Equipment Requirements, Status of Event, Capacity of Event, Location Requirement, Contact Information, Skill Requirement, Number of Accepted Players, Number of Accepted Spectators, Comments.
+- On the bottom of the event details page, you can simply click `Apply Event` button to join the event.
+
+### Search
+
+- On the top of the homepage, you can see the `Search` bar with hint text 'Search For An Event'.
+- To search an event, you can you can simply write what you looking for.
+
+
+### Sort by Name
+
+- On the top of the homepage, next to the `Search` bar, `AZ Button` is sorting events by their first letters.
+- To sort events according to the names, simply click the `AZ Button`.
+
+### Sort by Date
+
+- On the top of the homepage, next to the `AZ Button`, `Calendar Button` is sorting events by their event dates.
+- To sort events according to the event dates, simply click the `Calendar Button`.
+
+
+### Filter
+
+- On the top of the homepage, next to the `Calendar Button`, there is `Filter Button` to specify the listed events.
+- You can simply click the `Filter Button` and can see the following fields to be filled: Event Date, Sport Type, Capacity, Location.
+- To select location, first you can tap on the point, and then long press to another point to determine radius. You can also change the marked point and radius by the same way which is done in the previous step.
+- After filling all the fields, and selecting location, you can simply click `Filter` to list the events.
+- After clicking `Filter`, you can see the filtered results on the home page.
+
+### Homepage
+
+- After login, you will be directed to the `home page`.
+- You can scroll the page to see the created events.
+- You can also use 'Search, Filter, Sort by Date, Sort by Name' functions.
+- With the help of `Profile` and `Create Event` buttons you can redirect to the related pages.
+
+### Create Event
+
+- On the right bottom of the homepage, you will see the `Create Event Button`.
+- You can simply click the `Create Event Button` and fill the following fields to create event: 'Event Image, Event Name, Event Description, Sport Name, Skill Level Requirement, Location of Event, Date and Time of Event, Participant Limit, Spectator Limit, Event Rules, Equipment Requirements, and Contact Info. 
+- After filling all the fields, you can simply click `Create` to create your event.
+- You will be redirected to the home page and you can see your created event there.
