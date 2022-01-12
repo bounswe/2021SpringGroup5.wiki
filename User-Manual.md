@@ -86,6 +86,31 @@
 - You can see an icon button to send a badge on the top of the accepted users if the event time passed.
 - You can click on one of the icon buttons. Then, a menu component will be shown and you can select a badge to send to the clicked user.
 
+### Create Event
+
+- After login, navigate to `/createEvent` to view an form.
+- You can see many inputs such as input, selectbox, selection of the map, datepicker, file. 
+- You can enter all requirement inputs via form.
+- After clicking submit, the event will be published.
+
+### Detail Event
+
+- Navigate to `/eventDetail/<event_id>` to view an event details. (You can navigate it from the search basically.)
+- You can see all detail of the event.
+- You can click the apply event link. Then, a new page will be shown and you can apply event succesfully.
+
+### Create Equipment Post
+
+- After login, navigate to `/createEquipment` to view an form.
+- You can see many inputs.
+- You can enter all requirement inputs via form.
+- After clicking submit, the equipment post will be published.
+
+### Detail Equipment Post
+
+- Navigate to `/equipmentDetail/<event_id>` to view an equipment post details. (You can navigate it from the search basically.)
+- You can see all detail of the equipment post.
+
 ## Android
 
 ### Register
