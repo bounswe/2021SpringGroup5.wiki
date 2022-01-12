@@ -1,6 +1,15 @@
 # Weekly Efforts 451
 
 <details>
+<summary>Weekly Effort (8.12.2021-15.12.2021)</summary>
+
+* Task: Prepared Android User Manual [here](https://github.com/bounswe/2021SpringGroup5/wiki/User-Manual) <br/> 
+  Duration: 1 Hours <br/>
+  Type of work: Documentation <br/> 
+
+
+</details>
+<details>
 <summary>Weekly Effort (1.12.2021-7.12.2021)</summary>
 
 * Task: I created pr #650. Last version of android app. [PR #650](https://github.com/bounswe/2021SpringGroup5/pull/650) <br/> 
